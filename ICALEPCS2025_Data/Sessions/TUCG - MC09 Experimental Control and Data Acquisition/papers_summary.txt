@@ -1,0 +1,32 @@
+Session: TUCG - MC09 Experimental Control and Data Acquisition
+Session ID: 1250-tucg
+URL: https://meow.elettra.eu/86/session/1250-tucg/index.html
+Scrape time: 2025-09-27 11:18:05
+Paper count: 3
+Available PDFs: 3/3
+================================================================================
+
+1. Paper ID: TUCG001
+   Title: EPICS areaDetector overview and update
+   Page: 254
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUCG001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUCG001
+   Abstract: areaDetector is an EPICS framework for 2-D and other types of detectors that is widely used in synchrotron and neutron facilities. An overview of areaDetector and enhancements since the last ICALEPCS presentation in 2017 will be presented. These include: - HDF5 file writing plugin: o Support for Blo...
+------------------------------------------------------------
+2. Paper ID: TUCG002
+   Title: Data acquisition and on-the-fly processing from high rate detectors at MAX IV
+   Page: 261
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUCG002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUCG002
+   Abstract: At MAX IV, we have developed a high-performance data acquisition (DAQ) system to handle the high rate detectors exploiting the brightness of the fourth-generation source. This system integrates multiple detector types, including photon counting and charge integrating detectors as well as sCMOS camer...
+------------------------------------------------------------
+3. Paper ID: TUCG003
+   Title: A motion control system for fly scans synchronized to X-ray pulses
+   Page: 267
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUCG003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUCG003
+   Abstract: With the High Energy Upgrade project in the installation phase at the SLAC National Accelerator Laboratory Linac Coherent Light Source (LCLS), soon the repetition rate of the X-ray beam will exceed the capability of the present motion control system to reliably deliver samples. We describe the desig...
+------------------------------------------------------------

@@ -1,0 +1,77 @@
+{
+  "session_info": {
+    "id": "1258-thar",
+    "name": "THAR - MC02 Control System Upgrades",
+    "url": "https://meow.elettra.eu/86/session/1258-thar/index.html",
+    "prefix": "THAR"
+  },
+  "papers": [
+    {
+      "paper_id": "THAR001",
+      "title": "The integration of custom radiation tolerant electronics in industrial control systems",
+      "authors": [],
+      "institutions": [],
+      "abstract": "In the CERN accelerator complex, the conventional magnets are protected against overheating and power converter failures by a PLC-based system, the so-called Warm magnet Interlock Controller (WIC). In 2026, the systems installed in the LHC-SPS transfer lines will reach end-of-life after 20 years of successful operation. Furthermore, Siemens' announcement regarding the phase-out of the S7-300 series necessitates development of a second-generation magnet protection system. Initially, a solution based on the existing purely industrial configuration was considered, involving a simple upgrade of the PLC modules to the new Siemens S7-1500 series. However, due to the susceptibility of this new series to radiation-induced electronic effects, this approach was deemed unfeasible. As a result, a new control system architecture was explored, integrating both an industrial control processor and custom in-house designed radiation-tolerant electronics. To maintain overall system integrity and ensure seamless interfacing with the existing SCADA layer, it was decided to retain the industrial CPU – Siemens S7-1516 PLC – as the process control master. For the slave units, operating in radiation-prone environments, a CERN-developed platform, Distributed I/O Tier, was chosen. The new system is presently being installed in the beam transfer lines. The technical challenges and chosen solutions are described in this paper.M. Kalinowski, A. Arias Vazquez, M. Bes, E. Blanco Vinuela, G. Daniluk, J. Dumerger, A. Dutruel, B. Guncic, P. Klasa, A. Kostopoulos, R. Mompo, J. Palluel, S. Pennock, I. Romera, J. Uythoven  European Organization for Nuclear Research",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THAR001.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THAR001",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1092",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THAR002",
+      "title": "Upgrading hard X-ray experimental instruments controls for LCLS-II-HE: enabling high repetition rate scienceThe Linac Coherent Light Source (LCLS) at SLAC National Accelerator Laboratory has been undertaking a major project that builds on the foundation of the LCLS-II project. The LCLS-II High Energy (LCLS-II-HE) upgrade is designed to push the capabilities of LCLS-II even further by increasing the energy of its superconducting accelerator to",
+      "authors": [],
+      "institutions": [],
+      "abstract": "GeV (up from ~4 GeV), enabling the production of even shorter and more intense X-ray pulses for cutting-edge scientific experiments. One of the project’s Key Performance Parameters is the delivery of a high-repetition-rate capable Hard X-ray (HXR) experimental instrument that can perform experiments with the LCLS-II-HE beam. Meeting this requirement has driven the need to upgrade the existing HXR experimental control system. This talk will focus on the scope and progress of that upgrade effort, which builds on the LCLS-II controls architecture integrating new hardware and software components. A major part of the upgrade includes the implementation of the Preemptive Machine Protection System (PMPS), which is integrated across all key control subsystems including motion, optics and vacuum to ensure safe beam delivery. The upgraded system is also designed to support dual-mode operation and beamline multiplexing to meet evolving experimental demands. In addition, as the project approaches installation and transitions into its final phase, the challenges encountered and mitigation implemented to ensure successful delivery will be presented.M. Ghaly  SLAC National Accelerator Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THAR002.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THAR002",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "8",
+      "pdf_available": false
+    },
+    {
+      "paper_id": "THAR003",
+      "title": "Upgrade of the LHC vacuum control system towards the High Luminosity LHC era",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The HL-LHC project has initiated a comprehensive upgrade of the LHC vacuum control system. Much of the vacuum control hardware, installed at the beginning of the LHC in 2008 or even dating back to the LEP era in the 1990s, was becoming obsolete and required modernization. Additionally, the new HL-LHC operating conditions will induce higher radiation levels; therefore, new radiation-tolerant electronics are required in the arcs and dispersion suppressor areas, as well as radiation-hard equipment in the matching sections. Moreover, during the third long shutdown (2026-2030), the matching sections around the ATLAS and CMS experiments will need to be extensively modified with the insertion of new systems. The vacuum control system will be relocated to new underground galleries, with a significant increase in vacuum control equipment. This upgrade, progressively implemented during each year-end technical stop and long shutdown, spans from 2019 to 2030. Hundreds of controllers are involved, along with significant control software design and refactoring, while keeping the vacuum control system fully operational. This paper provides an overview of the new designs and technological solutions chosen, the radiation hardness assurance applied, the evolution of the vacuum control system architecture, and the main control software upgrades to ensure decades of reliable operation. Furthermore, it presents the current progress, challenges, and outlines future activities planned until 2030.G. Pigny, A. Gutierrez, A. Giannoulas, A. Rocha, B. Bayliss, I. Lobato, J. Rebelo, J. de la Gama, L. Zygaropoulos, L. Cantu, N. Chatzigeorgiou, R. Ferreira, S. Soares  European Organization for Nuclear Research",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THAR003.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THAR003",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1099",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THAR004",
+      "title": "Integration of new cryogenic plants into an existing control system: a scalable and standardized approach",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The High-Luminosity upgrade of the Large Hadron Collider (HL-LHC) requires integrating new cryogenic plants while ensuring uninterrupted operation of the existing infrastructure. This paper presents a scalable and standardized approach to upgrading the control system, ensuring flexibility, interoperability, and long-term maintainability. The approach utilizes commercial off-the-shelf (COTS) components, including PLCs and standard programming languages compliant with IEC-1131, to enable modular deployment and minimize development complexity. Additionally, the use of a control framework (UNICOS) streamlines implementation, enhances system coherence, and ensures efficient interaction between new and legacy subsystems. We provide an overview of the control system architecture, highlighting design decisions that enhance scalability and adaptability. Challenges such as maintaining a seamless integration with the operational constraints, reliability assurance, and automation consistency were addressed through structured methodologies. This work serves as a reference for large-scale cryogenic system upgrades, demonstrating how industry standards and COTS solutions facilitate integration while ensuring long-term sustainability.J. Fernandez Cortes, E. Blanco Vinuela  European Organization for Nuclear Research",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THAR004.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THAR004",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1107",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THAR006",
+      "title": "Beamline controls experiences under the APS upgrade project",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The upgrade of the Advanced Photon Source included the design and construction of eight brand new beamlines and significant reconstruction of an additional fifteen existing beamlines. With such a significant amount of new support being required, the APS Beamline Controls group took the opportunity to evaluate the hardware we were using and the ways in which we develop and deploy beamline support. This is an overview of the outcomes of those discussions, alongside lessons learned during the actual implementation of such planning. We discuss the hardware chosen, changes in IOC configuration and management, support development challenges, and the setup of data acquisition to fully take advantage of our new beam.K. Lang  Argonne National Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THAR006.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THAR006",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1113",
+      "pdf_available": true
+    }
+  ],
+  "paper_count": 5,
+  "scrape_time": "2025-09-27 11:27:04"
+}

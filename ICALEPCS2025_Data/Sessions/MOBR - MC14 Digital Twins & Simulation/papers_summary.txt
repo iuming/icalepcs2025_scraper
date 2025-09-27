@@ -1,0 +1,48 @@
+Session: MOBR - MC14 Digital Twins & Simulation
+Session ID: 1231-mobr
+URL: https://meow.elettra.eu/86/session/1231-mobr/index.html
+Scrape time: 2025-09-27 11:15:55
+Paper count: 5
+Available PDFs: 4/5
+================================================================================
+
+1. Paper ID: MOBR001
+   Title: Development of a digital twin towards enhanced monitoring of the SF
+   Page: 6
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOBR001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOBR001
+   Abstract: subsystem on the Z Machine45In this work, we develop a digital twin of the Sulfur Hexafluoride (SF6) subsystem on the Z Machine at Sandia National Laboratories. The Z Machine is a premier pulsed power research facility for studying high energy density science. Z’s SF6 subsystem provides centralized ...
+------------------------------------------------------------
+2. Paper ID: MOBR002
+   Title: Accelerator Commissioning Tools: Architectural Proposals and Design Patterns
+   Page: 53
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOBR002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOBR002
+   Abstract: Particle accelerators are expensive machine complexes. Newer generation machines (e.g. synchrotron light sources) are more challenging to control. These will be only reasonably controllable with a dedicated software stack providing commissioning and tuning applications. This software stack is develo...
+------------------------------------------------------------
+3. Paper ID: MOBR003
+   Title: VBL++: Accelerating the design of high-energy, next generation laser architectures
+   Page: 60
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOBR003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOBR003
+   Abstract: Virtual Beam Line++ (VBL++) is an advanced nonlinear optical beam propagation code used for the design and operation of high-energy and high-power laser systems. It is the latest tool employed to precisely setup the National Ignition Facility’s (NIF) laser beams and support a broad range of missions...
+------------------------------------------------------------
+4. Paper ID: MOBR004
+   Title: Leveraging software simulators in SKA Dish LMC development and testing
+   Page: 65
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOBR004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOBR004
+   Abstract: The Square Kilometre Array (SKA) project employs the TANGO Controls framework to manage its telescopes. Within SKA MID, the Dish Local Monitoring and Control (LMC) software integrates dish sub-components into the overall control system. Because hardware availability is often limited, Dish LMC develo...
+------------------------------------------------------------
+5. Paper ID: MOBR005
+   Title: Twinac: initiation of a community-driven accelerator digital twin frameworkWe present the initiation of a community-driven framework for the integration of accelerator digital twins into control systems: Twinac. Few facilities have fully integrated accelerator digital twins like at Cornell’s CHESS. Many facilities have active research to employ surrogate models to aid in operational decisions like at Argonne’s ALS, MSU’s FRIB, SLAC’s LCLS-II, and Fermilab’s FAST/IOTA, PIP-II, and main complex. To lower the barrier to entry for all accelerator facilities to build and benefit from a digital twin of their own accelerators, we propose the following software framework. Twinac will provide the capability to compose one’s own digital twin using reusable components engineered at other facilities. With this model in place, Twinac will also support tools for (
+   Page: 1
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOBR005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOBR005
+   Abstract: ) predictive maintenance systems; (2) discovery of correlated but uncontrolled environmental factors, like seasonal temperature variations causing performance changes on power supplies, magnets, etc.; and (3) prototyping and updating sophisticated optimization and controls algorithms. The Twinac fra...
+------------------------------------------------------------

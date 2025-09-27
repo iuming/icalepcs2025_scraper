@@ -1,0 +1,73 @@
+
+
+
+
+
+
+
+
+
+        WECR MC03 Control System Sustainment and Management
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ICALEPCS2025 - ProceedingsChicago
+
+
+Home
+        — Session
+        — Classification
+        — Authors 
+Institutes
+        — DOI of Institutes
+        — Keywords
+
+
+
+
+
+
+
+
+
+WECR
+
+
+                -
+            
+
+                WECR MC03 Control System Sustainment and Management
+            
+
+                24 Sep 2025, 14:15 -
+                15:00
+            
+
+
+            Chair: Denise Finstrom (Fermi National Accelerator Laboratory)
+        
+
+WECR001Development of accelerator controls for FAIR - the management aspectAs the works at FAIR (Facility for Antiproton and Ion Research) progress deeper into the installation and near the commissioning phase, FAIR control system gets closer to its final shape. With many software parts for the accelerator controls completed, valuable experience has been gained from the encountered managerial challenges. In this paper, we present the best practices and lessons learned from tackling challenges in the scopes of managing contributions from in-kind partners, consortia and other contractors, project planning, establishing effective communication and coordination between in-house teams and outside partners, applying agile concepts, dealing with dynamics at FAIR and others.R. Baer, F. Ameil, J. Fitzek  GSI Helmholtz Centre for Heavy Ion ResearchG. Čuk, Š. Šimec  CosylabCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+WECR002The MAX IV KITOS experience: organising rapid response operation support in a user facility753To enhance operational stability and user satisfaction, the ICT groups at MAX IV Laboratory (formerly KITS) have implemented a structured support model inspired by the European XFEL's Data Department Operations Centre (DOC). The KITOS (KITS Operation Support) initiative ensures expert coverage during working hours and a best-effort support model during evenings and weekends, staffed by a rotating team of two on-duty specialists. The team leverages proactive system monitoring and dedicated on-duty time for cross-training and knowledge sharing. KITOS supports all critical phases of user operation—including accelerator operations, beamline commissioning, experiment setup, and active beamtime—through a combination of real-time response and structured on-call coverage. Central to its success is detailed issue logging, which enables the identification and resolution of recurring problems, whether technical, procedural, or related to documentation and training gaps. Since its inception in 2022, the KITOS model has demonstrably improved control system reliability. This presentation will share our implementation approach, key lessons learned, and impact metrics with the broader scientific facility community.M. Lindberg, D. Ermakov, J. Brudvik, J. Forsberg, J. Lidon-Simon, M. Alcocer, M. Leorato, M. Yazdi, S. Soltani, Á. Freitas  MAX IV LaboratoryPaper: WECR002DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-WECR002About:  Received: 06 Sep 2025 — Revised: 23 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+WECR003Achieving sustainment: from daily operations to long-term strategic planning758Particle accelerator facilities support a wide array of applications and vary greatly in type, purpose, size, construction cost, and both the sources and levels of operational funding. While the lifespan of each accelerator is shaped by a range of technical and organizational factors, many continue to operate well beyond their originally projected lifetimes. Sustaining long-term operations requires organizations to bridge the gap between the immediate demands of daily activities and broader strategic goals. This includes aligning short-term actions with long-term objectives, fostering a culture of continuous improvement, and implementing a clear, well-communicated strategic plan. Although each facility faces its own unique challenges, this article offers an initial framework for supporting operational sustainability. It also seeks to inspire facilities to define and pursue their own paths toward lasting success in beam delivery—while encouraging collaboration and knowledge exchange across the accelerator community. The framework presented here draws on ongoing efforts within the Accelerator Operations & Technology Division, which oversees the operation and maintenance of the Los Alamos Neutron Science Center (LANSCE) accelerator and is further illustrated through examples from Control and Instrumentation systems.M. Pieck, C. Lindenbaum, E. Kerstiens, G. Dale, H. Watkins, M. Gulley, M. McMillen, W. Peck  Los Alamos National LaboratoryPaper: WECR003DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-WECR003About:  Received: 15 Sep 2025 — Revised: 25 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+
+
+

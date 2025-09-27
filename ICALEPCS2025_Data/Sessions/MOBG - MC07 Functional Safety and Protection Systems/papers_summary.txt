@@ -1,0 +1,24 @@
+Session: MOBG - MC07 Functional Safety and Protection Systems
+Session ID: 1230-mobg
+URL: https://meow.elettra.eu/86/session/1230-mobg/index.html
+Scrape time: 2025-09-27 11:15:46
+Paper count: 2
+Available PDFs: 2/2
+================================================================================
+
+1. Paper ID: MOBG004
+   Title: Current state and improvements of the luminescent screen protection system in the Karabo control system at the European XFEL
+   Page: 35
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOBG004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOBG004
+   Abstract: During the startup, maintenance and user program a stable beam conditions are crucial for smooth operation of beamlines and instruments at many light sources, including European XFEL. For visual verification of the beam position and jitter, mostly invasive luminescent screens are used. These screens...
+------------------------------------------------------------
+2. Paper ID: MOBG005
+   Title: Architecture of the personnel protection systems for Spallation Neutron Source Second Target Station
+   Page: 40
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOBG005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOBG005
+   Abstract: Oak Ridge National Laboratory (ORNL) is implementing a major upgrade to the Spallation Neutron Source (SNS) facility, encompassing the addition of the Second Target Station (STS). Preliminary design reviews have been conducted on several STS Personnel Protection Systems (PPS). The reviews focused pr...
+------------------------------------------------------------

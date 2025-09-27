@@ -1,0 +1,56 @@
+Session: TUBR - MC03 Control System Sustainment and Management
+Session ID: 1249-tubr
+URL: https://meow.elettra.eu/86/session/1249-tubr/index.html
+Scrape time: 2025-09-27 11:17:49
+Paper count: 6
+Available PDFs: 5/6
+================================================================================
+
+1. Paper ID: TUBR001
+   Title: Squeezing every last drop: life extension of the LHC and PS access safety systems
+   Page: 223
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUBR001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUBR001
+   Abstract: The LHC Access Safety System (LASS) was commissioned in 2008 for the initial launch of the LHC, while the current PS Access Safety System (PASS) entered in operation in 2015 after a full multi-year revision. By the end of the upcoming LHC Long Shutdown 3 in 2030, LASS will have accumulated over 20 y...
+------------------------------------------------------------
+2. Paper ID: TUBR002
+   Title: Managing technical debt across large-scale control systems
+   Page: 231
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUBR002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUBR002
+   Abstract: This presentation provides a comprehensive overview of technical debt in the context of control systems for large-scale physics facilities. We will explore its various forms, common causes, and potential consequences on system reliability, maintainability, and upgradability. Drawing on experiences f...
+------------------------------------------------------------
+3. Paper ID: TUBR003
+   Title: Managing obsolescence of alignment control system on the Laser Megajoule facility
+   Page: 237
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUBR003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUBR003
+   Abstract: The Laser MegaJoule, a 176-beam laser facility developed by CEA, is located near Bordeaux. It is part of the French Simulation Program, which combines improvement of theoretical models used in various domains of physics and high performance numerical simulation. It is designed to deliver about 1.4 M...
+------------------------------------------------------------
+4. Paper ID: TUBR004
+   Title: Operational experience and optimization techniques for large EPICS control system environments
+   Page: 242
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUBR004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUBR004
+   Abstract: The Spallation Neutron Source (SNS) utilizes the EPICS control system to manage the main accelerator, multiple test stands, and most neutron scattering instruments. The control system environment for the main accelerator alone includes approximately 300 Input/Output Controllers (IOCs), 200 soft IOCs...
+------------------------------------------------------------
+5. Paper ID: TUBR005
+   Title: Leaving agile island: using Flight Levels at the ALBA Synchrotron
+   Page: 248
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUBR005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUBR005
+   Abstract: Integrating agile methodologies within large, non-agile organizations often results in isolated agile islands and inefficient Water-Agile-Fall models. This work outlines the practical approach adopted by ALBA Synchrotron's Computing Division to embed agile practices effectively within a traditional,...
+------------------------------------------------------------
+6. Paper ID: TUBR006
+   Title: Maintaining control system viability and reliability amidst declining budgets, resources and sanity (or: How I learned to stop worrying and love saying no).Jefferson Lab’s CEBAF electron accelerator has been in operation for over
+   Page: 30
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUBR006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUBR006
+   Abstract: years. The first 4 GeV beam was delivered in 1994. Machine energy increased to 6 GeV, then 12 GeV by 2014. CEBAF has made significant contributions to nuclear physics, refining our understanding of QCD, making precision tests of the Standard Model, and identifying the internal dynamics of protons an...
+------------------------------------------------------------

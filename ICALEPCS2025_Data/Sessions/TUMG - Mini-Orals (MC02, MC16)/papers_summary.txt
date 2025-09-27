@@ -1,0 +1,136 @@
+Session: TUMG - Mini-Orals (MC02, MC16)
+Session ID: 1252-tumg
+URL: https://meow.elettra.eu/86/session/1252-tumg/index.html
+Scrape time: 2025-09-27 11:18:26
+Paper count: 16
+Available PDFs: 12/16
+================================================================================
+
+1. Paper ID: TUMG001
+   Title: Upgrade of the Los Alamos Neutron Science Center (LANSCE) Beam Chopper Pattern Generator
+   Page: 293
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG001
+   Abstract: LANSCE delivers macropulses of beam, hundreds of microseconds in duration and at a nominal repetition rate of 120 Hz, to five experiment areas. These macropulses are distributed to four H⁻ areas and one H⁺ area. Each of the H⁻ experiment areas require a unique beam time structure within the macropul...
+------------------------------------------------------------
+2. Paper ID: TUMG002
+   Title: Accelerator Process Water Upgrade at ANL/APS
+   Page: 298
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG002
+   Abstract: This presentation will describe recent hardware & software updates to the Accelerator Process Water System of the Advanced Photon Source at Argonne National Laboratory. The topics covered include replacing outdated PLC hardware, updating EPICS software (deploying a python application called ‘plcepic...
+------------------------------------------------------------
+3. Paper ID: TUMG003
+   Title: The IRRAD Proton Irradiation Facility Data Management, Analytics, Control and Beam Diagnostic systems: current performance and outlook beyond the CERN Long Shutdown
+   Page: 3302
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG003
+   Abstract: The proton irradiation facility (IRRAD) at the CERN East Area was built in 2014 during the Long Shutdown 1 (LS1), and later improved during the LS2 (2019), to address the needs of the HL-LHC accelerator and detector upgrade projects. IRRAD, together with the CHARM facility on the same beamline, expl...
+------------------------------------------------------------
+4. Paper ID: TUMG004
+   Title: Development of an EtherCAT-based control system for an In-Vacuum Undulator for SPring-
+   Page: 8
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG004
+   Abstract: -II308SPring-8, a third-generation light source, has operated for nearly three decades. Recently, light source accelerators have transitioned towards fourth-generation light sources, which implement low-emittance storage rings. Therefore, SPring-8 will upgrade its storage ring to a new one named SPr...
+------------------------------------------------------------
+5. Paper ID: TUMG005
+   Title: Continuous integration of control systems in parallel to the existing systems of LIPAc, for a radio-frequency conditioning test bench.
+   Page: 312
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG005
+   Abstract: Under the Broader Approach agreement between Japan and Europe, the Linear IFMIF Prototype Accelerator (LIPAc) aims the validation of the International Fusion Materials Irradiation Facility (IFMIF) accelerator design, to produce a deuteron beam of 125 mA at 9 MeV in continuous wave. In parallel to th...
+------------------------------------------------------------
+6. Paper ID: TUMG007
+   Title: Development of GigE vision camera control system and application to beam diagnostics for SPring-
+   Page: 8
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG007.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG007
+   Abstract: and NanoTerasu318As an imaging system supporting beam diagnostics using screen monitors (SCMs) at the SPring-8 site, we have continuously developed and improved a GigE Vision camera control system and expanded its adoption. By adopting the versatile open-source library Aravis, we eliminated vendor d...
+------------------------------------------------------------
+7. Paper ID: TUMG009
+   Title: Update on migration to EPICS at the ISIS accelerators
+   Page: 323
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG009.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG009
+   Abstract: The ISIS Neutron and Muon Facility accelerators are migrating to an EPICS control system. The tools developed to run two control systems in parallel and to automate the migration of hardware and user interfaces to EPICS have been previously presented. We now detail our emerging EPICS setup. Hardware...
+------------------------------------------------------------
+8. Paper ID: TUMG010
+   Title: SOLARIS synchrotron control system upgrade: addressing challenges and implementing solutionsThe National Synchrotron Radiation Centre SOLARIS*, a
+   Page: 3
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG010.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG010
+   Abstract: rd Generation Synchrotron Light Source, stands as the most advanced research infrastructure in Poland. Since its commencement of operation in 2015, SOLARIS has undergone significant expansions. Initially, system upgrades were straightforward to implement. However, as the facility matured, new beamli...
+------------------------------------------------------------
+9. Paper ID: TUMG011
+   Title: MAPS vacuum control system upgrade at ISIS neutron and muon sourceThe control system, based on Schneider Quantum PLC and HMI, had been in operation for over
+   Page: 2
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG011.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG011
+   Abstract: decades and faced increasing reliability and support challenges due to hardware obsolescence, lack of OEM support, and limited compatibility with modern protocols. To address these issues, the system was upgraded using Omron NX-series PLC and NA5 HMI, along with a complete redesign of control cabine...
+------------------------------------------------------------
+10. Paper ID: TUMG012
+   Title: Embracing the accelerator computing revolution at SLACWe face a number of challenges in planning future controls and computing for large accelerator facilities. Online tuning increasingly requires
+   Page: 6
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG012.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG012
+   Abstract: -d phase space customization, fast numerical estimation methods, and space-charge modeling in timescales relevant to operations. The needs are being met by advances in machine learning, artificial intelligence and the proximity of multi-particle methods to accelerator operations, whose outcomes must...
+------------------------------------------------------------
+11. Paper ID: TUMG013
+   Title: Control software and technology choices for the electron-ion collider
+   Page: 329
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG013.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG013
+   Abstract: The Electron-Ion Collider (EIC) will succeed the current Relativistic Heavy Ion Collider (RHIC) at Brookhaven National Laboratory. For over two decades, RHIC and its injectors have relied on a homegrown Accelerator Device Object (ADO)-based control system, which has provided a reliable and efficient...
+------------------------------------------------------------
+12. Paper ID: TUMG014
+   Title: New L
+   Page: 2
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG014.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG014
+   Abstract: SI dynamic reaction microscope endstation in TMO: control system design, installation and integrationTo take advantage of the world's most powerful X-ray beam delivered by the LCLS-II project, the former Atomic, Molecular & Optical Science (AMO) instrument at the SLAC Linac Coherent Light Source (LC...
+------------------------------------------------------------
+13. Paper ID: TUMG015
+   Title: Towards the implementation of a new European XFEL scientific data policy – challenges and chances.
+   Page: 333
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG015.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG015
+   Abstract: As data volumes at European XFEL continue to grow rapidly, the need for sustainable storage, access, and preservation has become increasingly critical. In response, and despite operating within an established data management environment, the facility has introduced a new scientific data policy to ad...
+------------------------------------------------------------
+14. Paper ID: TUMG016
+   Title: Universal LIMS for Diamond
+   Page: 338
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG016.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG016
+   Abstract: Universal LIMS is a new set of web services being developed at Diamond, as part of the Diamond-II upgrade. It will provide users and beamline scientists with tools to manage the logistics and scientific metadata for their experiments. For scientific samples it will allow users to ship them to Diamon...
+------------------------------------------------------------
+15. Paper ID: TUMG017
+   Title: Adaptive approach to spatial interpolation and visualization of scattered monitoring data at CERN
+   Page: 343
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG017.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG017
+   Abstract: In order to ensure safe operations, CERN leverages an extensive SCADA system to monitor radiation levels and collect environmental measurements across its premises. The Health & Safety and Environmental Protection (HSE) Unit addressed the challenge of visualizing radiation fields from non-uniformly ...
+------------------------------------------------------------
+16. Paper ID: TUMG018
+   Title: The ESS Synchronous Data Service (SDS) development and first results
+   Page: 348
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMG018.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMG018
+   Abstract: The 5 MW proton linear accelerator of the European Spallation Source ERIC is designed to accelerate the beam at a repetition rate of 14 Hz, which dictates the refresh rate of most of the relevant data produced by acquisition systems. Each cycle of the 14 Hz timing structure receives a unique cycle I...
+------------------------------------------------------------

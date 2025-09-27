@@ -1,0 +1,67 @@
+
+
+
+
+
+
+
+
+
+        THKG Keynote
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ICALEPCS2025 - ProceedingsChicago
+
+
+Home
+        — Session
+        — Classification
+        — Authors 
+Institutes
+        — DOI of Institutes
+        — Keywords
+
+
+
+
+
+
+
+
+
+THKG
+
+
+                -
+            
+
+                THKG Keynote
+            
+
+                25 Sep 2025, 08:30 -
+                09:00
+            
+
+
+            Chair: Karen White (Oak Ridge National Laboratory)
+        
+
+THKG001Trillion-Parameter Foundation Models as Discovery Accelerators: Toward a Scientific Discovery PlatformTrillion-parameter, science-tuned foundation models can speed discovery, but only inside an AI-native Scientific Discovery Platform (SDP) that connects models to tools, data, HPC, and robotics. I argue for community co-development of the SDP, via open interfaces, shared schedulers, knowledge substrates, provenance, and evaluation, alongside shared models. Early results suggest that such a co-designed stack can boost throughput and reliability in materials and bio workflows, enabling human–AI teams to turn knowledge into experiments and experiments into insight.I. Foster  Argonne National LaboratoryCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+
+
+

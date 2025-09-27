@@ -1,0 +1,144 @@
+Session: TUMR - Mini-Orals (MC03, MC04, MC08)
+Session ID: 1253-tumr
+URL: https://meow.elettra.eu/86/session/1253-tumr/index.html
+Scrape time: 2025-09-27 11:19:17
+Paper count: 17
+Available PDFs: 16/17
+================================================================================
+
+1. Paper ID: TUMR001
+   Title: A shared virtual machine framework for EPICS hands-on training
+   Page: 354
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR001
+   Abstract: Facilities relying on collaboratively developed software projects, like the Experimental Physics and Industrial Control System (EPICS), often face challenges in ensuring consistent skill levels and efficient onboarding of staff. This paper introduces a new framework for creating reproducible pre-con...
+------------------------------------------------------------
+2. Paper ID: TUMR002
+   Title: Automated test execution framework for experiment control systems at LCLS
+   Page: 358
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR002
+   Abstract: At the Linear Coherent Light Source (LCLS), maintaining the health and correct configuration of the control system is essential to ensuring successful experimental operations. ATEF (Automated Testing and Evaluation Framework) supports this goal by enabling the development and execution of automated ...
+------------------------------------------------------------
+3. Paper ID: TUMR003
+   Title: No child left behind: managing requirements, interfaces, and communication in high-impact projects
+   Page: 362
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR003
+   Abstract: The Linac Coherent Light Source (LCLS) is a world-leading facility located at the SLAC National Accelerator Laboratory that constantly pushes the boundaries of science and technology. To stay at the frontier, we must continuously upgrade and evolve our instruments and control systems — which means t...
+------------------------------------------------------------
+4. Paper ID: TUMR004
+   Title: HDB++, a retrospective on
+   Page: 5
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR004
+   Abstract: + years using Timescale364The Tango HDB++ project is a high-performance, event-driven archiving system that stores data with microsecond resolution timestamps. HDB++ supports various backend databases to accommodate any infrastructure choice, with Timescale as the default option. Timescale, an exten...
+------------------------------------------------------------
+5. Paper ID: TUMR005
+   Title: EPICS Summer School: training future scientific control system experts
+   Page: 369
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR005
+   Abstract: The EPICS Summer School addresses the persistent demand for expertise in control systems for advanced scientific facilities by providing a crucial training platform for university students and young professionals. The highly successful inaugural event at BESSY II in Berlin offered an effective learn...
+------------------------------------------------------------
+6. Paper ID: TUMR006
+   Title: The Enhanced Liquid Interface Spectroscopy and Analysis (ELISA) beamline control system prototype
+   Page: 372
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR006
+   Abstract: The Enhanced Liquid Interface Spectroscopy and Analysis (ELISA) beamline is a new instrument at BESSY II focusing on a novel, integrated approach for the high-fidelity preparation and investigation of liquid interfaces using soft x-ray radiation and infrared radiation light generated simultaneously ...
+------------------------------------------------------------
+7. Paper ID: TUMR007
+   Title: Towards sustainable work management in scientific facilities: applying Kanban at ALBA Controls
+   Page: 376
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR007.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR007
+   Abstract: Controls engineers in scientific facilities manage numerous projects, support multiple Customer Units (CUs), and balance operational demands with new initiatives. This often leads to growing backlogs and staff stress. Meanwhile, managers struggle to allocate resources across CUs, frequently prioriti...
+------------------------------------------------------------
+8. Paper ID: TUMR008
+   Title: Trigger synchronization unit consolidation for SPS and LHC beam dumping kickers systems
+   Page: 382
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR008.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR008
+   Abstract: The TSU's (Trigger Synchronization Unit ) purpose is to synchronize beam dump requests with the Beam Abort Gap (BAG) upon request from clients, primarily the Beam Interlock System (BIS). Synchronization is crucial to prevent damaging absorbers/collimators and cryo ring magnets. The TSU system, per b...
+------------------------------------------------------------
+9. Paper ID: TUMR009
+   Title: Advanced controls infrastructure for Diamond Light Source
+   Page: 387
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR009.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR009
+   Abstract: Full utility of Diamond II’s increased brilliance and coherence will require next generation scanning, capable of operating at high speed in the nano-scale regime. At this level, motion systems can become highly non-linear and under actuated creating challenges beyond the capabilities of traditional...
+------------------------------------------------------------
+10. Paper ID: TUMR010
+   Title: Beam Synchronized Acquisition and enhancements to associated services
+   Page: 389
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR010.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR010
+   Abstract: The Linac Coherent Light Source (LCLS) has developed a pulse-by-pulse data acquisition system, Beam-Synchronized Acquisition (BSA). BSA evolved from a 360 Hz software-based system to a 1 MHz firmware-based architecture tightly integrated with the LCLS timing system and beam rate. Alongside this tran...
+------------------------------------------------------------
+11. Paper ID: TUMR011
+   Title: Building the backbone: cable plant planning, design, and progress for LCLS
+   Page: 393
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR011.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR011
+   Abstract: The Matter in Extreme Conditions Upgrade (MEC-U) is a Department of Energy (DOE) Fusion Energy Sciences (FES) funded project slated for construction at the SLAC National Accelerator Laboratory later this decade. The facility will deliver the Linac Coherent Light Source (LCLS) X-ray Free Electron Las...
+------------------------------------------------------------
+12. Paper ID: TUMR012
+   Title: Novel distributed fast controls architecture for the consolidation of CERN's PS kickers
+   Page: 395
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR012.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR012
+   Abstract: The control of fast pulsed magnet systems at CERN requires often a common set of fast digital electronics sub-systems to perform tight timing control and fast protection of high-voltage pulse generators. Although the generators architecture is mainly modular, these control systems were until now mos...
+------------------------------------------------------------
+13. Paper ID: TUMR013
+   Title: Automatic bunch targeting for single-bunch beam position monitors
+   Page: 400
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR013.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR013
+   Abstract: Single-bunch beam position monitors (BPM) are used to track the trajectory and measure turn-by-turn positions of a single bunch of electrons while multiple bunches are present in the storage ring. In the Advanced Photon Source Upgrade (APS-U), 20 single-bunch BPMs have been installed in the first th...
+------------------------------------------------------------
+14. Paper ID: TUMR014
+   Title: Time served - a look at the past, present, and future of timing at FermilabThis presentation covers the history of Fermilab's Tevatron Clock (TCLK) timing system and how it has served to regulate the facility over the past
+   Page: 40
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR014.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR014
+   Abstract: years. The presentation provides an overview of beamlines at Fermilab, the challenges of timing in a Rapid Cycling Synchrotron, and the transfer scenarios utilized to generate megawatt-class beam at America's "premier" high energy physics laboratory! The PIP-II project introduces additional challeng...
+------------------------------------------------------------
+15. Paper ID: TUMR015
+   Title: Modernization of PLC-based control systems at SNS
+   Page: 405
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR015.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR015
+   Abstract: When the SNS site was built around 20 years ago, the Conventional Facilities (CF) control systems were designed using 2 communication protocols to allow programmable logic controllers (PLCs) to interface with motors, variable frequency drives (VFDs), and distributed inputs and outputs (I/O). The pro...
+------------------------------------------------------------
+16. Paper ID: TUMR016
+   Title: RTST vacuum control system design
+   Page: 409
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR016.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR016
+   Abstract: This paper presents the design and implementation of the Integrated Control Systems (ICS) vacuum control system for the Second Target Station (STS) within the Ring-to-Second Target Beam Transport Line (RTST) of the Spallation Neutron Source (SNS). The RTST vacuum system is crucial for maintaining a ...
+------------------------------------------------------------
+17. Paper ID: TUMR019
+   Title: Proof of concept of a PLC based emittance meter for the NEWGAIN project
+   Page: 413
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUMR019.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUMR019
+   Abstract: The SPIRAL2 accelerator features several diagnostic devices used to characterize, adjust, and monitor the beam. As part of its NEWGAIN (New GANIL Injector) upgrade project, SPIRAL2 will be equipped with a new source and a new injector. Therefore, new diagnostic tools will be developed, including an ...
+------------------------------------------------------------

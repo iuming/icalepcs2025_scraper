@@ -1,0 +1,24 @@
+Session: WEBG - MC06 Infrastructure and Cyber Security
+Session ID: 1238-webg
+URL: https://meow.elettra.eu/86/session/1238-webg/index.html
+Scrape time: 2025-09-27 11:23:14
+Paper count: 2
+Available PDFs: 1/2
+================================================================================
+
+1. Paper ID: WEBG004
+   Title: TIPPSS for navigating a changing cybersecurity landscape at the Electron-Ion Collider and other scientific research facilities
+   Page: 706
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEBG004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEBG004
+   Abstract: The Electron-Ion Collider (EIC) aims to unlock the secrets of the strong nuclear force and revolutionize our understanding of the fundamental structure of visible matter. It is being built at Brookhaven National Laboratory (BNL) and could possibly be the only large collider built in the world in the...
+------------------------------------------------------------
+2. Paper ID: WEBG005
+   Title: Cyber Secure Experimental Physics and Industrial Control SystemSecure PVAccess (SPVA) brings production-grade cybersecurity to the Experimental Physics and Industrial Control System (EPICS) framework by encapsulating the PVAccess protocol within Transport Layer Security (TLS). It integrates X.
+   Page: 509
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEBG005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEBG005
+   Abstract: certificate-based authentication with common laboratory-wide services such as Kerberos and LDAP, and delivers a full certificate authority, management, and distribution solution. Leveraging this robust authentication layer, Secure PVAccess extends the existing EPICS Security model to enforce true Pr...
+------------------------------------------------------------

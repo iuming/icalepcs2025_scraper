@@ -1,0 +1,828 @@
+Session: TUPD - Posters
+Session ID: 1254-tupd
+URL: https://meow.elettra.eu/86/session/1254-tupd/index.html
+Scrape time: 2025-09-27 11:20:25
+Paper count: 99
+Available PDFs: 51/99
+================================================================================
+
+1. Paper ID: TUPD001
+   Title: Modernizing the RF control systems at the Advanced Photon Source
+   Page: 418
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD001
+   Abstract: The Advanced Photon Source (APS) recently completed a significant upgrade to its storage ring, replacing all existing components with new ones. However, the RF systems and their control mechanisms were not part of this upgrade. The APS operates four RF systems: the Linac, the Particle Accumulator Ri...
+------------------------------------------------------------
+2. Paper ID: TUPD002
+   Title: APS-U storage ring power supply interlock and temperature monitoring control system
+   Page: 422
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD002
+   Abstract: The Advanced Photon Source (APS) is a third-generation synchrotron light source at Argonne National Laboratory. The APS Upgrade (APS-U) storage ring power supply interlock and temperature monitoring system plays an important role for personal and equipment safety. The system utilizes the Experimenta...
+------------------------------------------------------------
+3. Paper ID: TUPD003
+   Title: Control system upgrade of Argonne Wakefield Accelerator facility
+   Page: 426
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD003
+   Abstract: As the Argonne Wakefield Accelerator (AWA) facility expanded, its original in-house control software could not keep up with the increasing complexity and scale of operations. To improve maintainability, reliability, and support future development, the AWA controls group undertook a major upgrade by ...
+------------------------------------------------------------
+4. Paper ID: TUPD004
+   Title: Accelerator Process Water Upgrade at ANL/APSTUMG
+   Page: 002
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD004
+   Received: 06 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThis presentation will describe recent hardware & software updates to the Accelerator Process Water System of the Advanced Photon Source at Argonne National Laboratory. The topics covered include replacing outdated PLC hardware, updating...
+------------------------------------------------------------
+5. Paper ID: TUPD005
+   Title: Control software and technology choices for the electron-ion colliderTUMG
+   Page: 013
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD005
+   Received: 06 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe Electron-Ion Collider (EIC) will succeed the current Relativistic Heavy Ion Collider (RHIC) at Brookhaven National Laboratory. For over two decades, RHIC and its injectors have relied on a homegrown Accelerator Device Object (ADO)-ba...
+------------------------------------------------------------
+6. Paper ID: TUPD006
+   Title: Technical design concept and development of the new accelerator control and timing systems for PETRA IV
+   Page: 429
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD006
+   Abstract: At DESY, extensive technical design and prototyping work is currently underway to upgrade the PETRA III synchrotron light source to PETRA IV, a fourth-generation low-emittance machine. The realization of the new machine necessitates a redesign of the accelerator’s control and timing systems. The pri...
+------------------------------------------------------------
+7. Paper ID: TUPD007
+   Title: Design and performance of a novel data acquisition and processing system for the APS Upgrade front end XBPM
+   Page: 434
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD007.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD007
+   Abstract: The APS-Upgrade (APS-U) ID beamline front ends are equipped with next-generation X-ray beam position monitors (XBPMs). Each XBPM utilizes 16-element array detectors to simultaneously capture beam distribution information from undulator and bend magnet (BM) sources. A novel IOC has been designed to h...
+------------------------------------------------------------
+8. Paper ID: TUPD008
+   Title: Motion control systems for insertion devices in Diamond-II
+   Page: 438
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD008.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD008
+   Abstract: Diamond light source has been operating since 2007, and currently has 26 motion-controlled insertion devices that produce synchrotron light for the majority of the 36 beamlines in operation. The Diamond-II upgrade will reduce the emittance, increase the energy of the electron beam, increase the numb...
+------------------------------------------------------------
+9. Paper ID: TUPD009
+   Title: Integrated data acquisition and processing pipelines for users at Elettra
+   Page: 2
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD009.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD009
+   Abstract: .0: a case study at SYRMEP, the μCT beamline443Elettra, the Italian Synchrotron in Trieste, is about to undergo a major upgrade of the facility. To effectively exploit such improvement, data acquisition and processing are being integrated into single automated pipelines, subject to a facility-wide s...
+------------------------------------------------------------
+10. Paper ID: TUPD010
+   Title: Upgrade of the control systems for the CERN LHC gas system distribution modules
+   Page: 447
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD010.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD010
+   Abstract: At the experiments of the CERN Large Hadron Collider (LHC), 31 gas systems are used to deliver a precise gas mixture to the corresponding detectors with high reliability and availability*. The Distribution Modules of these gas systems control and monitor gas flow and pressure across thousands of cha...
+------------------------------------------------------------
+11. Paper ID: TUPD011
+   Title: Active magnetic bearings electronic system upgrade for CERN’s (HL)-LHC cryogenic
+   Page: 1
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD011.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD011
+   Abstract: .8 K cold compressor units452The Large Hadron Collider (LHC) at CERN relies on superfluid helium, supplied by eight large refrigeration units, each providing 2.4 kW at 1.8 K. These units, developed by specialized cryogenic industrial suppliers, consist of serial hydrodynamic cold compressors equippe...
+------------------------------------------------------------
+12. Paper ID: TUPD012
+   Title: A new PLC based control system to orchestrate the PS main power converters
+   Page: 456
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD012.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD012
+   Abstract: The Power for the PS (POPS) system supplies the Proton Synchrotron (PS) magnets by exchanging energy between capacitor banks and magnet loads, minimizing direct power draw from the electrical network. The POPS+ upgrade improves availability through redundancy by integrating additional power converte...
+------------------------------------------------------------
+13. Paper ID: TUPD013
+   Title: The IRRAD Proton Irradiation Facility Data Management, Analytics, Control and Beam Diagnostic systems: current performance and outlook beyond the CERN Long Shutdown
+   Page: 3
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD013.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD013
+   Received: 09 Sep 2025
+   Abstract: TUMG003use link to access more material from this paper's primary codeThe proton irradiation facility (IRRAD) at the CERN East Area was built in 2014 during the Long Shutdown 1 (LS1), and later improved during the LS2 (2019), to address the needs of the HL-LHC accelerator and detector upgrade projec...
+------------------------------------------------------------
+14. Paper ID: TUPD014
+   Title: Installation and commissioning progress of the
+   Page: 2
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD014.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD014
+   Abstract: PACL CO2 cooling control systems for Phase II upgrade of the ATLAS and CMS experiments462In the scope of the High Luminosity Program of the Large Hadron Collider at CERN, the ATLAS and CMS experiments are progressing in the installation and commissioning of their environmentally friendly low tempera...
+------------------------------------------------------------
+15. Paper ID: TUPD015
+   Title: Consolidation of the state control and surveillance system of the LHC Beam Dump system
+   Page: 467
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD015.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD015
+   Abstract: The Large Hadron Collider (LHC) Beam Dump System (LBDS) includes 15 extraction kickers (MKD) and 10 dilution kickers (MKB), each powered by a High Voltage Pulse Generator (HVPG), controlled by the State Control and Surveillance System (SCSS) based on industrial PLC technology. After almost 20 years ...
+------------------------------------------------------------
+16. Paper ID: TUPD016
+   Title: Online analysis for kicker missing pulse diagnosis
+   Page: 472
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD016.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD016
+   Abstract: The PS beam extraction system includes 12 kicker magnet modules, nine in section 71 and three in section 79, designed to deliver full kick strength for ejecting a 28 GeV/c beam. Since 2020, sporadic missing pulses caused by aging HV generators linked to old electronic control equipment have reduced ...
+------------------------------------------------------------
+17. Paper ID: TUPD017
+   Title: Real Time control system upgrade of the CERN Linac
+   Page: 4
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD017.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD017
+   Abstract: pre-chopper478The CERN Linac4 pre-chopper, installed right after the H- ion source in the Low Energy Beam Transport (LEBT) section, plays a crucial role in providing the 45 keV H- beam to the first accelerating structure, the Radio Frequency Quadrupole (RFQ). By applying a pulsed electric field of -...
+------------------------------------------------------------
+18. Paper ID: TUPD018
+   Title: Novel distributed fast controls architecture for the consolidation of CERN's PS kickersTUMR
+   Page: 012
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD018.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD018
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe control of fast pulsed magnet systems at CERN requires often a common set of fast digital electronics sub-systems to perform tight timing control and fast protection of high-voltage pulse generators. Although the generators architect...
+------------------------------------------------------------
+19. Paper ID: TUPD019
+   Title: Controls of the new eddy current septum for the CERN PS fast extraction
+   Page: 483
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD019.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD019
+   Abstract: The CERN PS fast extraction septum deflects protons and ions towards the experimental areas of the PS complex and the SPS. With the increased number of extractions per year since it was first put into service in 1994, the magnet lifetime is nowadays estimated at two years, implying bi-annual rebuild...
+------------------------------------------------------------
+20. Paper ID: TUPD020
+   Title: Trigger synchronization unit consolidation for SPS and LHC beam dumping kickers systemsTUMR
+   Page: 008
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD020.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD020
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe TSU's (Trigger Synchronization Unit ) purpose is to synchronize beam dump requests with the Beam Abort Gap (BAG) upon request from clients, primarily the Beam Interlock System (BIS). Synchronization is crucial to prevent damaging abs...
+------------------------------------------------------------
+21. Paper ID: TUPD021
+   Title: CERN SCADA systems
+   Page: 2024
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD021.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD021
+   Abstract: large upgrade campaign retrospective487This paper presents a recent upgrade campaign of supervisory control systems within CERN's Accelerator and Technologies Sector. The effort covered over 240 WinCC OA SCADA applications across more than 120 servers, spanning core accelerator systems such as Power...
+------------------------------------------------------------
+22. Paper ID: TUPD022
+   Title: Progress update on the superconducting undulator control system for the European XFEL
+   Page: 491
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD022.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD022
+   Abstract: This paper presents an update to the work previously published in [1]. Since the initial report, significant progress has been made within the European XFEL development program. The control rack for the first superconducting undulator (SCU) prototype, known as the S-PRESSO (S-PRE-SerieS Prototype), ...
+------------------------------------------------------------
+23. Paper ID: TUPD023
+   Title: Supporting injector operation with the FAIR settings management system
+   Page: 496
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD023.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD023
+   Abstract: The FAIR Settings Management System is in productive use at the GSI accelerator facility. The core of the system is developed in collaboration with CERN and is based on CERN’s Software Architecture (LSA) framework. It is currently used at GSI for operating the synchrotrons, storage rings, and transf...
+------------------------------------------------------------
+24. Paper ID: TUPD024
+   Title: A Python-based serial communication framework for legacy PMAC controllers
+   Page: 502
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD024.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD024
+   Abstract: Many beamlines at BESSY-II still operate using VME-crate-based PMAC motor controllers that rely on proprietary Windows software for communication and configuration. However, these programs often require old licenses and are not compatible with modern operating systems, making maintenance increasingl...
+------------------------------------------------------------
+25. Paper ID: TUPD025
+   Title: Continuous integration of control systems in parallel to the existing systems of LIPAc, for a radio-frequency conditioning test bench.TUMG
+   Page: 005
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD025.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD025
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeUnder the Broader Approach agreement between Japan and Europe, the Linear IFMIF Prototype Accelerator (LIPAc) aims the validation of the International Fusion Materials Irradiation Facility (IFMIF) accelerator design, to produce a deutero...
+------------------------------------------------------------
+26. Paper ID: TUPD026
+   Title: MAPS vacuum control system upgrade at ISIS neutron and muon sourceTUMG
+   Page: 011
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD026.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD026
+   Abstract: use link to access more material from this paper's primary codeThe control system, based on Schneider Quantum PLC and HMI, had been in operation for over 2 decades and faced increasing reliability and support challenges due to hardware obsolescence, lack of OEM support, and limited compatibility wit...
+------------------------------------------------------------
+27. Paper ID: TUPD027
+   Title: SOLARIS synchrotron control system upgrade: addressing challenges and implementing solutionsTUMG
+   Page: 010
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD027.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD027
+   Abstract: use link to access more material from this paper's primary codeThe National Synchrotron Radiation Centre SOLARIS*, a 3rd Generation Synchrotron Light Source, stands as the most advanced research infrastructure in Poland. Since its commencement of operation in 2015, SOLARIS has undergone significant ...
+------------------------------------------------------------
+28. Paper ID: TUPD028
+   Title: Development of GigE vision camera control system and application to beam diagnostics for SPring-
+   Page: 8
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD028.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD028
+   Received: 06 Sep 2025
+   Abstract: and NanoTerasuTUMG007use link to access more material from this paper's primary codeAs an imaging system supporting beam diagnostics using screen monitors (SCMs) at the SPring-8 site, we have continuously developed and improved a GigE Vision camera control system and expanded its adoption. By adopti...
+------------------------------------------------------------
+29. Paper ID: TUPD029
+   Title: Development of an EtherCAT-based control system for an In-Vacuum Undulator for SPring-
+   Page: 8
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD029.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD029
+   Received: 09 Sep 2025
+   Abstract: -IITUMG004use link to access more material from this paper's primary codeSPring-8, a third-generation light source, has operated for nearly three decades. Recently, light source accelerators have transitioned towards fourth-generation light sources, which implement low-emittance storage rings. There...
+------------------------------------------------------------
+30. Paper ID: TUPD030
+   Title: Design and commissioning of the upgraded ALS SR RF cavity water control system
+   Page: 507
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD030.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD030
+   Abstract: The Advanced Light Source (ALS) at Lawrence Berkeley National Laboratory, a pioneering third-generation synchrotron light source, has been operational since 1992. The ALS storage ring RF cavity water control system, originally a 30-year-old relay-based chassis system, regulated the temperature of th...
+------------------------------------------------------------
+31. Paper ID: TUPD031
+   Title: ALS storage ring RF control system upgrade plan and status
+   Page: 510
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD031.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD031
+   Abstract: The Advanced Light Source (ALS) at Lawrence Berkeley National Laboratory, a third-generation synchrotron light source operational since 1992, is undergoing a comprehensive upgrade of its storage ring RF control system. The legacy Horner PLC controllers and remote I/O modules, now at end-of-life, are...
+------------------------------------------------------------
+32. Paper ID: TUPD032
+   Title: Upgrading the ALS beamline equipment protection system: software development and implementation
+   Page: 514
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD032.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD032
+   Abstract: The Advanced Light Source (ALS) at Lawrence Berkeley National Laboratory, a third-generation synchrotron light source, has been in continuous operation since 1992. The ALS beamline equipment protection system is being upgraded by replacing legacy end-of-life Modicon PLCs with Allen-Bradley PLCs. Thi...
+------------------------------------------------------------
+33. Paper ID: TUPD033
+   Title: Upgrading hardware and software for the LANSCE PSR ExBPM with FPGA based high speed digitizers
+   Page: 517
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD033.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD033
+   Abstract: This paper presents the current approach to upgrade the readout instrumentation for the Proton Storage Ring (PSR) Extraction Line Beam Position Monitor System (ExBPMs) that are located between PSR and Lujan center Target at the Los Alamos Neutron Science center (LANSCE) accelerator. National Instrum...
+------------------------------------------------------------
+34. Paper ID: TUPD034
+   Title: Homogenizing a control system with a long history
+   Page: 522
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD034.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD034
+   Abstract: The LANSCE Accelerator is over 50 years old, the original control system was fully replaced with an EPICS control system a few years ago. However, the upgrade process was slow, and the "new" control system has processor boards that are 30 years old, as well as new soft-core FPGA processors. We have ...
+------------------------------------------------------------
+35. Paper ID: TUPD036
+   Title: Upgrade of the Los Alamos Neutron Science Center (LANSCE) Beam Chopper Pattern GeneratorTUMG
+   Page: 001
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD036.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD036
+   Received: 12 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeLANSCE delivers macropulses of beam, hundreds of microseconds in duration and at a nominal repetition rate of 120 Hz, to five experiment areas. These macropulses are distributed to four H⁻ areas and one H⁺ area. Each of the H⁻ experiment...
+------------------------------------------------------------
+36. Paper ID: TUPD037
+   Title: Modernizing control system for klystron test stand at LANSCE
+   Page: 525
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD037.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD037
+   Abstract: Modernizing scientific test stands is essential for improving data acquisition, control precision, and integration with contemporary research workflows. This paper presents our approach to upgrading the legacy klystron test stand at Los Alamos Neutron Science Center (LANSCE) by implementing EPICS (E...
+------------------------------------------------------------
+37. Paper ID: TUPD038
+   Title: EPICS Archiver Appliance at Los Alamos Neutron Science Center
+   Page: 529
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD038.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD038
+   Abstract: The Accelerator Operations and Technology Instrumentation and Controls (AOT-IC) group has made the decision to adopt the EPICS Archiver Appliance as its primary archiver system. The ability to archive millions of PVs has been a topic of interest at Los Alamos Neutron Science Center (LANSCE) as the d...
+------------------------------------------------------------
+38. Paper ID: TUPD039
+   Title: Assessing WinCC OA project limits to guide DCS architecture for the Phase-II ATLAS upgrade
+   Page: 532
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD039.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD039
+   Abstract: In preparation for the Phase-2 upgrade of the ATLAS experiment, the detector subsystems that will be upgraded to cope with the new operational conditions imposed by the High-Luminosity LHC are required to develop a Detector Control System (DCS) tailored to their specific needs. A key consideration f...
+------------------------------------------------------------
+39. Paper ID: TUPD041
+   Title: New L
+   Page: 2
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD041.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD041
+   Abstract: SI dynamic reaction microscope endstation in TMO: control system design, installation and integrationTUMG014use link to access more material from this paper's primary codeTo take advantage of the world's most powerful X-ray beam delivered by the LCLS-II project, the former Atomic, Molecular & Optica...
+------------------------------------------------------------
+40. Paper ID: TUPD042
+   Title: EPICS
+   Page: 7
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD042.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD042
+   Abstract: upgrade for LCLS-II undulator motion control systemUndulators are essential components of the new LCLS-II X-ray Free-Electron Laser (XFEL) facility, providing highly bright and coherent X-ray light for researchers. The LCLS-II includes two undulator lines: the hard X-ray (HXR) line and the soft X-ra...
+------------------------------------------------------------
+41. Paper ID: TUPD044
+   Title: Embracing the accelerator computing revolution at SLACTUMG
+   Page: 012
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD044.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD044
+   Abstract: use link to access more material from this paper's primary codeWe face a number of challenges in planning future controls and computing for large accelerator facilities. Online tuning increasingly requires 6-d phase space customization, fast numerical estimation methods, and space-charge modeling in...
+------------------------------------------------------------
+42. Paper ID: TUPD047
+   Title: Update on migration to EPICS at the ISIS acceleratorsTUMG
+   Page: 009
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD047.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD047
+   Received: 09 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe ISIS Neutron and Muon Facility accelerators are migrating to an EPICS control system. The tools developed to run two control systems in parallel and to automate the migration of hardware and user interfaces to EPICS have been previou...
+------------------------------------------------------------
+43. Paper ID: TUPD048
+   Title: The control system of sub-cooled liquid nitrogen cooling system for C
+   Page: 11
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD048.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD048
+   Abstract: CPMU at SSRFCryogenic Permanent Magnet Undulator (CPMU) is an important kind of insert device at the synchrotron radiation facilities. The magnets of CPMU have a better magnetic performance than a conventional In-vacuum Undulator. The work temperature of CPMU magnets in C11 CPMU is below 80K. The cr...
+------------------------------------------------------------
+44. Paper ID: TUPD049
+   Title: SSRF superconducting wiggler control & coil voltage monitoring system and quench monitoring results
+   Page: 536
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD049.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD049
+   Abstract: The SSRF (Shanghai Synchrotron Radiation Facility) superconducting wiggler consists of three parts: a superconducting multipole magnet, a cryostat system and magnet power & control system. Superconducting multipole magnets can generate a strong magnetic field with a peak of 4.2T, and the generated m...
+------------------------------------------------------------
+45. Paper ID: TUPD050
+   Title: Status of the control system for the DELTA synchrotron light source
+   Page: 540
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD050.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD050
+   Abstract: The 1.5 GeV electron storage ring DELTA, operated by the University of Dortmund in Germany, celebrated its 30th anniversary last fall. Over the past three decades, the control system has undergone many different IT infrastructure development cycles. It was commissioned between 1994 and 1998, utilizi...
+------------------------------------------------------------
+46. Paper ID: TUPD051
+   Title: Towards sustainable work management in scientific facilities: applying Kanban at ALBA ControlsTUMR
+   Page: 007
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD051.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD051
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeControls engineers in scientific facilities manage numerous projects, support multiple Customer Units (CUs), and balance operational demands with new initiatives. This often leads to growing backlogs and staff stress. Meanwhile, managers...
+------------------------------------------------------------
+47. Paper ID: TUPD052
+   Title: The White Rabbit Collaboration: An innovative model of public-private partnership
+   Page: 546
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD052.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD052
+   Abstract: White Rabbit (WR) is an open-source synchronisation technology developed at CERN in collaboration with other institutes and industry. It is commercially available from multiple vendors, and its adoption in industry and academia grew significantly after its standardisation as part of the Precision Ti...
+------------------------------------------------------------
+48. Paper ID: TUPD053
+   Title: Development of MTCA.
+   Page: 4
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD053.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD053
+   Abstract: at ESS551As commissioning activities for the Linear accelerator continues at the European Spallation Source (ESS), it is highlighting important issues and development features for the MTCA.4 systems used in several key subsystems. With over 300 MTCA.4 systems deployed for Low Level Radio Frequency (...
+------------------------------------------------------------
+49. Paper ID: TUPD054
+   Title: HDB++, a retrospective on
+   Page: 5
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD054.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD054
+   Received: 04 Sep 2025
+   Abstract: + years using TimescaleTUMR004use link to access more material from this paper's primary codeThe Tango HDB++ project is a high-performance, event-driven archiving system that stores data with microsecond resolution timestamps. HDB++ supports various backend databases to accommodate any infrastructur...
+------------------------------------------------------------
+50. Paper ID: TUPD055
+   Title: Refurbishment strategy of the GANIL cyclotrons control system
+   Page: 556
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD055.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD055
+   Abstract: The Grand Accelerateur National d'Ions Lourds (GANIL) began operating in 1983, since the scientific demand is still there, a wide renovation project called Cyclotrons Renovation (CYREN) is ongoing, aiming at maintaining the accelerator up and running for at least two more decades. One of the work pa...
+------------------------------------------------------------
+51. Paper ID: TUPD056
+   Title: The Enhanced Liquid Interface Spectroscopy and Analysis (ELISA) beamline control system prototypeTUMR
+   Page: 006
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD056.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD056
+   Received: 16 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe Enhanced Liquid Interface Spectroscopy and Analysis (ELISA) beamline is a new instrument at BESSY II focusing on a novel, integrated approach for the high-fidelity preparation and investigation of liquid interfaces using soft x-ray r...
+------------------------------------------------------------
+52. Paper ID: TUPD057
+   Title: EPICS Summer School: training future scientific control system expertsTUMR
+   Page: 005
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD057.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD057
+   Received: 06 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe EPICS Summer School addresses the persistent demand for expertise in control systems for advanced scientific facilities by providing a crucial training platform for university students and young professionals. The highly successful i...
+------------------------------------------------------------
+53. Paper ID: TUPD058
+   Title: KEK electron/positron injector LINAC control system
+   Page: 561
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD058.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD058
+   Abstract: Since May 2019, the KEK electron/positron injector LINAC has successfully conducted simultaneous top-up injections into four independent storage rings and a positron damping ring. To ensure long-term stable beam operation under such a complex operational scheme, maintaining high availability of the ...
+------------------------------------------------------------
+54. Paper ID: TUPD059
+   Title: A shared virtual machine framework for EPICS hands-on trainingTUMR
+   Page: 001
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD059.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD059
+   Received: 06 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeFacilities relying on collaboratively developed software projects, like the Experimental Physics and Industrial Control System (EPICS), often face challenges in ensuring consistent skill levels and efficient onboarding of staff. This pap...
+------------------------------------------------------------
+55. Paper ID: TUPD060
+   Title: Federated PV management and cross-network data archiving framework for distributed EPICS systems in Korea-
+   Page: 4
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD060.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD060
+   Abstract: GSRThe Korea-4GSR project involves the development of a distributed EPICS control infrastructure where each subsystem—ranging from the accelerator core to beamlines and utility stations—is independently operated. To enhance unified control and monitoring across these segmented environments, we devel...
+------------------------------------------------------------
+56. Paper ID: TUPD061
+   Title: Ensuring reliability and feasibility of software alarms with PHOEBUS in EPICS network for ALS-U
+   Page: 567
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD061.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD061
+   Abstract: The Advanced Light Source Upgrade (ALS-U) project requires a reliable and efficient alarm system. This presentation examines the reliability and feasibility of a software alarm system implemented using PHOEBUS within the EPICS network. We will discuss its architecture, configuration strategies, and ...
+------------------------------------------------------------
+57. Paper ID: TUPD062
+   Title: No child left behind: managing requirements, interfaces, and communication in high-impact projectsTUMR
+   Page: 003
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD062.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD062
+   Received: 17 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe Linac Coherent Light Source (LCLS) is a world-leading facility located at the SLAC National Accelerator Laboratory that constantly pushes the boundaries of science and technology. To stay at the frontier, we must continuously upgrade...
+------------------------------------------------------------
+58. Paper ID: TUPD063
+   Title: Building the backbone: cable plant planning, design, and progress for SLAC’s MEC-U projectTUMR
+   Page: 011
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD063.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD063
+   Received: 17 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe Matter in Extreme Conditions Upgrade (MEC-U) is a Department of Energy (DOE) Fusion Energy Sciences (FES) funded project slated for construction at the SLAC National Accelerator Laboratory later this decade. The facility will deliver...
+------------------------------------------------------------
+59. Paper ID: TUPD064
+   Title: Automated test execution framework for experiment control systems at LCLSTUMR
+   Page: 002
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD064.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD064
+   Received: 12 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeAt the Linear Coherent Light Source (LCLS), maintaining the health and correct configuration of the control system is essential to ensuring successful experimental operations. ATEF (Automated Testing and Evaluation Framework) supports th...
+------------------------------------------------------------
+60. Paper ID: TUPD065
+   Title: Leveraging agile methodologies for efficient conference delivery: a case study from ICALEPCS
+   Page: 2023
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD065.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD065
+   Abstract: AfricaThe ICALEPCS 2023 conference was a milestone event as the first to take place on the African continent. With intricate interdependencies, aggressive timelines, distributed authors and organizers, and high-stakes expectations, the Local Organizing Committee (LOC) borrowed the agile delivery mod...
+------------------------------------------------------------
+61. Paper ID: TUPD066
+   Title: Automatic bunch targeting for single-bunch beam position monitorsTUMR
+   Page: 013
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD066.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD066
+   Received: 08 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeSingle-bunch beam position monitors (BPM) are used to track the trajectory and measure turn-by-turn positions of a single bunch of electrons while multiple bunches are present in the storage ring. In the Advanced Photon Source Upgrade (A...
+------------------------------------------------------------
+62. Paper ID: TUPD067
+   Title: A remote-controlled high voltage power supply using open source firmware modules
+   Page: 571
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD067.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD067
+   Abstract: The HVPS (High Voltage Power Supply) is a programmable, precision power supply developed at the Brazilian Synchrotron Light Laboratory (LNLS) for use in beamline instrumentation and laboratory setups. Specifically designed for integration with ionization chambers, the HVPS provides a stable unipolar...
+------------------------------------------------------------
+63. Paper ID: TUPD068
+   Title: First diagnostic of the Laser Megajoule timing system
+   Page: 576
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD068.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD068
+   Abstract: The Laser MegaJoule (LMJ), a 176-beam laser facility developed by CEA, is located at the CEA CESTA site near Bordeaux. The LMJ facility is part of the French Simulation Program, which combines improvement of theoretical models and data used in various domains of physics, high performance numerical s...
+------------------------------------------------------------
+64. Paper ID: TUPD069
+   Title: Advanced controls infrastructure for Diamond Light SourceTUMR
+   Page: 009
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD069.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD069
+   Received: 24 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeFull utility of Diamond II’s increased brilliance and coherence will require next generation scanning, capable of operating at high speed in the nano-scale regime. At this level, motion systems can become highly non-linear and under actu...
+------------------------------------------------------------
+65. Paper ID: TUPD070
+   Title: Evolution of White Rabbit network for large-scale deployment at CERN
+   Page: 580
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD070.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD070
+   Abstract: The White Rabbit (WR) network at CERN is undergoing a significant expansion with the introduction of a new branch dedicated to General Machine Timing (GMT), Beam Synchronous Timing (BST), Safe Machine Parameters (SMP) and Radio Frequency (RF) distribution. Prior to 2024, the WR network counted appro...
+------------------------------------------------------------
+66. Paper ID: TUPD071
+   Title: Time served - a look at the past, present, and future of timing at FermilabTUMR
+   Page: 014
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD071.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD071
+   Abstract: use link to access more material from this paper's primary codeThis presentation covers the history of Fermilab's Tevatron Clock (TCLK) timing system and how it has served to regulate the facility over the past 40 years. The presentation provides an overview of beamlines at Fermilab, the challenges ...
+------------------------------------------------------------
+67. Paper ID: TUPD072
+   Title: The hardware and software architecture of the MTCA.
+   Page: 4
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD072.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD072
+   Abstract: BPM electronics for the DESY’s PETRA IV accelerator585The PETRA IV accelerator at DESY represents the forefront of synchrotron radiation science, demanding advanced instrumentation to deliver the requested beam quality. This paper describes the hardware and software architecture of the MicroTCA.4-ba...
+------------------------------------------------------------
+68. Paper ID: TUPD075
+   Title: Design of the Korea-
+   Page: 4
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD075.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD075
+   Abstract: GSR Timing system594The event timing system is a system that coordinates and synchronizes events in a precise sequence over time and provides precise timing to local devices. The system consists of an event master (EVM), an event fanout (EVF), and an event receiver (EVR), and each local device recei...
+------------------------------------------------------------
+69. Paper ID: TUPD076
+   Title: Fiber signal attenuation due to temperature
+   Page: 596
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD076.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD076
+   Abstract: The SLAC National Accelerator Laboratory distributes its timing signal throughout the beam via a mix of fiber cables. It is known the RF over fiber signal is affected by temperature fluctuations causing a phase shift in the signal. That is why special consideration was taken in the design for the ty...
+------------------------------------------------------------
+70. Paper ID: TUPD077
+   Title: Overview of the LCLS-II superconducting timing system designSLAC successfully delivered beam through the in-house firmware and software developed
+   Page: 1
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD077.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD077
+   Abstract: MHz Timing System for the new superconducting LINAC (SC-LINAC) LCLS-II. The SC Timing System hardware is ATCA based, the firmware and software architecture developed at SLAC, will be discussed in this poster. SLAC has now the capability of delivering electron beam to the SC-LINAC and undulators up t...
+------------------------------------------------------------
+71. Paper ID: TUPD078
+   Title: Beam Synchronized Acquisition and enhancements to associated servicesTUMR
+   Page: 010
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD078.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD078
+   Received: 08 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe Liac Coherent Light Source (LCLS) has developed a pulse-by-pulse data acquisition system, Beam-Synchronized Acquisition (BSA). BSA evolved from a 360 Hz software-based system to a 1 MHz firmware-based architecture tightly integrated ...
+------------------------------------------------------------
+72. Paper ID: TUPD079
+   Title: EPICS driver for Universal Robots e-Series robot arms
+   Page: 598
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD079.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD079
+   Abstract: The integration of modern robots into large-scale control systems, such as synchrotron beamlines, has traditionally required custom, installation-specific solutions, hindering collaboration and reusability. This work presents an EPICS support library for controlling Universal Robots (UR) e-Series ro...
+------------------------------------------------------------
+73. Paper ID: TUPD080
+   Title: DCCT controls at the Advanced Photon Source
+   Page: 600
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD080.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD080
+   Abstract: The Direct Current Current Transformer (DCCT) in the Advanced Photon Source (APS) Storage Ring is used to measure the storage ring current. This measurement is digitized using an HP3458A Multimeter and synchronized with beam injection through the Micro-Research Finland (MRF) event system. This paper...
+------------------------------------------------------------
+74. Paper ID: TUPD081
+   Title: Nanoprobe diffraction and scattering method - BCDI, ptychography, roboticsTUSV
+   Page: 001
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD081.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD081
+   Abstract: use link to access more material from this paper's primary codeA new Nanoprobe beamline is under construction at the ANSTO Australian Synchrotron. The 100 m-long beamline aims to achieve 60 nm-resolution X-ray fluorescence microscopy and correlated 10 nm-ptychography. In addition, the Nanoprobe will...
+------------------------------------------------------------
+75. Paper ID: TUPD082
+   Title: LabVIEW-based modular control system for the Novel Electron Window Test Stand
+   Page: 603
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD082.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD082
+   Abstract: Electron Beam Flue Gas Treatment (EBFGT) offers a solution to reduce SOx and NOx emissions coming from the maritime industry. The accelerator setup must be compact and energy-efficient enough to fit onboard a ship. To study EBFGT efficiency, a membrane window has to be placed between the electron gu...
+------------------------------------------------------------
+76. Paper ID: TUPD083
+   Title: Beam position monitor control system at the European Spallation SourceThe European Spallation Source facility is divided in three main parts: linear accelerator (LINAC), target and neutron instruments. The Beam Position Monitor (BPM) system is installed along the LINAC and enables accelerator teams to characterize the proton beam properties and optimize the phase tuning of the RF cavities, among other diagnostics. A total of
+   Page: 98
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD083.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD083
+   Abstract: BPM sensors are distributed along the machine, with data acquisition and processing handled by 49 AMC digitizer cards housed in 18 MicroTCA crates. This paper describes the control system architecture surrounding the BPM system, including the EPICS integration alongside the graphical user interface ...
+------------------------------------------------------------
+77. Paper ID: TUPD084
+   Title: Proof of concept of a PLC based emittance meter for the NEWGAIN projectTUMR
+   Page: 019
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD084.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD084
+   Received: 12 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe SPIRAL2 accelerator features several diagnostic devices used to characterize, adjust, and monitor the beam. As part of its NEWGAIN (New GANIL Injector) upgrade project, SPIRAL2 will be equipped with a new source and a new injector. T...
+------------------------------------------------------------
+78. Paper ID: TUPD085
+   Title: Design and implementation of control system for ion source of Proton Radiation Effects FacilityProton Radiation Effects Facility (PREF) is a
+   Page: 10
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD085.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD085
+   Abstract: ~60MeV proton accelerator applied to ion irradiation, using a combination of proton source, linear injector, and synchrotron, among which, the proton source can provide a proton beam of up to 3mA. In this paper, the control system of PREF ion source is reported, and the whole system is constructed u...
+------------------------------------------------------------
+79. Paper ID: TUPD086
+   Title: Development of a beam gate control system for proton beam irradiation at KOMAC LINACA total of ten beamlines have been designed for the KOMAC
+   Page: 100
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD086.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD086
+   Abstract: -MeV proton linear accelerator (LINAC), among which five are currently operational and delivering beams to users. The LINAC system comprises an ion source, radio frequency (RF) system, high voltage converter modulator (HVCM), and a beam diagnostic system, all synchronized through a timing system to ...
+------------------------------------------------------------
+80. Paper ID: TUPD087
+   Title: Driving fusion success: target diagnostics software control at National Ignition Facility (NIF)Achieving controlled nuclear fusion at the National Ignition Facility (NIF) depends not only on precision lasers and target engineering, but also on a robust suite of target diagnostics systems. These diagnostics capture critical physics data—including neutron yield, burn width, symmetry, and x-ray emissions—essential for guiding the path to ignition. Central to this capability is the target diagnostics software control system synchronized to within tens of picoseconds of each laser shot. It coordinates nearly
+   Page: 100
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD087.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD087
+   Abstract: diagnostics and over 600 software-controlled instruments, including high-speed sensors and radiation-hardened devices operating in extreme environments. A major challenge is supporting diverse, evolving hardware from multiple vendors using protocols like serial, Ethernet, GPIB, and proprietary APIs....
+------------------------------------------------------------
+81. Paper ID: TUPD090
+   Title: Power PMAC drive current case study
+   Page: 609
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD090.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD090
+   Abstract: This paper presents a detailed case study of the Power PMAC motor controller deployed at the NSLS-II facility. Designed to support a wide range of motors and encoder types, the Power PMAC controller performs sophisticated software-based calculations to optimize key operational parameters, including ...
+------------------------------------------------------------
+82. Paper ID: TUPD091
+   Title: Modernization of PLC-based control systems at SNSTUMR
+   Page: 015
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD091.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD091
+   Received: 11 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeWhen the SNS site was built around 20 years ago, the Conventional Facilities (CF) control systems were designed using 2 communication protocols to allow programmable logic controllers (PLCs) to interface with motors, variable frequency d...
+------------------------------------------------------------
+83. Paper ID: TUPD092
+   Title: RTST vacuum control system designTUMR
+   Page: 016
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD092.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD092
+   Received: 03 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThis paper presents the design and implementation of the Integrated Control Systems (ICS) vacuum control system for the Second Target Station (STS) within the Ring-to-Second Target Beam Transport Line (RTST) of the Spallation Neutron Sou...
+------------------------------------------------------------
+84. Paper ID: TUPD094
+   Title: Nanoscale precision multi-axis motion control for the CBXFEL project
+   Page: 612
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD094.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD094
+   Abstract: The Cavity-Based Free Electron Laser (CBXFEL) project is proposing to produce a recirculating X-ray cavity and deploy it to the SLAC LCLS (Linac Coherent Light Source) Hard X-ray (HXR) undulator line. The shape of the cavity is defined by four diamond crystals which must be positioned with nanometer...
+------------------------------------------------------------
+85. Paper ID: TUPD095
+   Title: Control system implementation for temperature monitoring and control for CBXFEL project
+   Page: 617
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD095.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD095
+   Abstract: The Cavity-Based Free Electron Laser (CBXFEL) project, a collaboration between Argonne National Laboratory (ANL) and SLAC National Accelerator Laboratory, aims to produce a recirculating X-ray cavity for SLAC Linac Coherent Light Source (LCLS) Hard X-ray (HXR) undulator line. The cavity formed by cr...
+------------------------------------------------------------
+86. Paper ID: TUPD096
+   Title: EPICS-based X-ray beam intensity monitoring for the CBXFEL project at SLAC LCLSTUMR
+   Page: 020
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD096.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD096
+   Abstract: use link to access more material from this paper's primary codeThe Cavity-Based X-ray Free-Electron Laser (CBXFEL) project, to be deployed in the Linac Coherent Light Source (LCLS) Hard X-ray (HXR) undulator line, aims to produce a highly coherent X-ray beam by recirculating X-ray pulses within a ca...
+------------------------------------------------------------
+87. Paper ID: TUPD097
+   Title: Vacuum monitoring and controls acceptance testing for LCLS-II HE cryomodules at SLAC
+   Page: 621
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD097.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD097
+   Abstract: The LCLS-II High Energy (LCLS-II HE) upgrade at SLAC National Accelerator Laboratory involves the delivery and long-term storage of superconducting cryomodules, manufactured at partner laboratories and shipped to SLAC. To maintain their performance, these cryomodules must preserve ultra-high vacuum ...
+------------------------------------------------------------
+88. Paper ID: TUPD098
+   Title: Building the foundations of mechatronic and robotic systems for SOLEIL II automationThe SOLEIL multidisciplinary environment involves a broad variety of scientific techniques, methods and instruments. This diversity claims a wider perspective in the design of the control system and automation, moving beyond collection of single-loop (axis-based) controllers to manage complex system(s) with multiple interdependent variables and axis to control. To address this challenge, SOLEIL has begun integrating new technical "bricks" or modular components in both software and hardware and advanced control design methodologies into its process automation framework. Examples of these "bricks" include, robotic arms used to automate common synchrotron tasks such as detector positioning and sample handling [
+   Page: 1
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD098.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD098
+   Abstract: ], a TANGO device developed for configurable image processing. Indeed, this device allows the implementation of sequences of classic image processing algorithms and Deep Neural Network (DNN) models can be included in the sequence. These two bricks enable automatic sample positioning and self-centrin...
+------------------------------------------------------------
+89. Paper ID: TUPD099
+   Title: Standardizing MicroTCA integration into the TANGO control system via ChimeraTK and OPC UA at SOLEILIntegration of MicroTCA systems into TANGO using ChimeraTK at SOLEIL Twenty years ago, standard electronic systems such as cPCI, motion controllers, and the S
+   Page: 7
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD099.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD099
+   Abstract: 300 PLC were chosen to build the SOLEIL control system. Although fully operational since 2006, many of these technologies are now obsolete. As SOLEIL undergoes a major upgrade with the SOLEIL II project—aimed at constructing a 4th-generation synchrotron light source—modernizing the control system wi...
+------------------------------------------------------------
+90. Paper ID: TUPD100
+   Title: Development of EPICS device support on the MELSEC iQ-R embedded Linux controller
+   Page: 626
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD100.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD100
+   Abstract: At the RIKEN Radioactive Isotope Beam Factory (RIBF), commercial PLCs are used in various accelerator subsystems. Among them, the Yokogawa FA-M3 series with a Linux CPU module running EPICS IOC has been successfully adopted. Following this model, and in response to user requests, we implemented a si...
+------------------------------------------------------------
+91. Paper ID: TUPD101
+   Title: Universal LIMS for DiamondTUMG
+   Page: 016
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD101.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD101
+   Received: 12 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeUniversal LIMS is a new set of web services being developed at Diamond, as part of the Diamond-II upgrade. It will provide users and beamline scientists with tools to manage the logistics and scientific metadata for their experiments. Fo...
+------------------------------------------------------------
+92. Paper ID: TUPD102
+   Title: SIBERIA -- Stitcher, Integrated in Beamline Environment, Rigid, Infallible and AlacritousHere we present a recent highlight at the high throughput tomography setup at the P
+   Page: 14
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD102.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD102
+   Abstract: EMBL beamline on Petra III (Hamburg, Germany) [1,2]: an automatically executed fast stitching of 3D volumes triggered on the completion of the last reconstruction in a series of scans acquired in a raster pattern. SIBERIA has been developed to allow the beamline user to explore the stitched reconstr...
+------------------------------------------------------------
+93. Paper ID: TUPD103
+   Title: A TimescaleDB and Grafana framework for ATLAS DCS data flow
+   Page: 630
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD103.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD103
+   Abstract: Atlas DCS Data Tools (DDT) offers a complementary data flow alongside the existing Oracle-based infrastructure, providing easy access to Detector Control System (DCS) data. Its architecture comprises a TimescaleDB database for efficient storage of both live and historical data (including a bridge to...
+------------------------------------------------------------
+94. Paper ID: TUPD104
+   Title: Seven years of progress: Optimising controls hardware data management at CERN for enhanced efficiency and reliability
+   Page: 635
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD104.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD104
+   Abstract: The CERN Controls Hardware Data Management (CHDM) initiative was launched in 2018 with the goal of improving the efficiency of the hardware installation team and equipment groups by allowing them to easily manage and exploit their data when installing, maintaining and dismantling large-scale electro...
+------------------------------------------------------------
+95. Paper ID: TUPD105
+   Title: Adaptive approach to spatial interpolation and visualization of scattered monitoring data at CERNTUMG
+   Page: 017
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD105.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD105
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeIn order to ensure safe operations, CERN leverages an extensive SCADA system to monitor radiation levels and collect environmental measurements across its premises. The Health & Safety and Environmental Protection (HSE) Unit addressed th...
+------------------------------------------------------------
+96. Paper ID: TUPD106
+   Title: The ESS Synchronous Data Service (SDS) development and first resultsTUMG
+   Page: 018
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD106.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD106
+   Received: 20 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe 5 MW proton linear accelerator of the European Spallation Source ERIC is designed to accelerate the beam at a repetition rate of 14 Hz, which dictates the refresh rate of most of the relevant data produced by acquisition systems. Eac...
+------------------------------------------------------------
+97. Paper ID: TUPD107
+   Title: Towards the implementation of a new European XFEL scientific data policy – challenges and chances.TUMG
+   Page: 015
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD107.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD107
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeAs data volumes at European XFEL continue to grow rapidly, the need for sustainable storage, access, and preservation has become increasingly critical. In response, and despite operating within an established data management environment,...
+------------------------------------------------------------
+98. Paper ID: TUPD110
+   Title: Bluesky NeXus: a solution for NeXus-compliant data acquisition in Bluesky
+   Page: 645
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD110.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD110
+   Abstract: Modern scientific experiments require rich, standardized metadata to ensure data is Findable, Accessible, Interoperable, and Reusable (FAIR). The NeXus format—a hierarchical data standard used in neutron, x-ray, and muon science—provides a structured way to organize such metadata, but integrating it...
+------------------------------------------------------------
+99. Paper ID: TUPD111
+   Title: Converting experiment data to NeXus application definitions at BESSY IIIn our efforts to achieve FAIR data practices at BESSY II, we are leveraging the NeXus standard [
+   Page: 1
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUPD111.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUPD111
+   Abstract: ], a common data exchange format for data obtained in the fields of neutron, muon, and X-ray science. Two core components of this standard are its base classes and application definitions. NeXus base classes serve as building blocks, offering community-agreed names and data structures for all device...
+------------------------------------------------------------

@@ -1,0 +1,64 @@
+Session: MODR - MC05 FPGA and Embedded Systems
+Session ID: 1235-modr
+URL: https://meow.elettra.eu/86/session/1235-modr/index.html
+Scrape time: 2025-09-27 11:16:59
+Paper count: 7
+Available PDFs: 5/7
+================================================================================
+
+1. Paper ID: MODR001
+   Title: Readout of the FPGA-based global trigger system of the ATLAS experiment
+   Page: 151
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MODR001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MODR001
+   Abstract: A new FPGA-based Global Trigger system is intended for the Phase-II Upgrade of the ATLAS experiment at the High-Luminosity Large Hadron Collider (HL-LHC). The system will process data from the experiment with fixed latency to allow the selection of individual collisions of proton bunches with physic...
+------------------------------------------------------------
+2. Paper ID: MODR002
+   Title: PandABox II: A collaborative platform designed for future upgradesTen years ago, the PandABox platform was first introduced in Melbourne during the MOCRAF workshop. Originally developed through a collaboration between Synchrotron SOLEIL and Diamond Light Source, PandABox was designed to support multi-technique scanning and feedback applications. Since then, the platform has been widely adopted across synchrotron facilities worldwide—including SOLEIL, DIAMOND, MAX IV, and DESY in Europe; NSLS-II in the United States; HEPS in Asia; and SESAME in Middle-East. With the fourth-generation light sources, there is an increasing need for high-performance, multi-channel encoder processing to enable synchronized data acquisition and motion control during continuous scanning experiments—now a critical feature for automation. In response to these evolving demands, and following discussions within the LEAPS-INNOV WP
+   Page: 5
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/MODR002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MODR002
+   Abstract: .3 project, the opportunity to jointly develop a new state-of-the-art equipment became evident. This effort has since expanded into a broader collaboration that now includes MAX IV, ALBA, and DESY alongside the original partners. This paper presents the new generation of the PandABox platform, offer...
+------------------------------------------------------------
+3. Paper ID: MODR003
+   Title: Modernizing embedded controllers at the NIF
+   Page: 157
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MODR003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MODR003
+   Abstract: As the world’s most energetic laser, the National Ignition Facility (NIF) plays a critical role in advancing high energy density physics and inertial confinement fusion research. The NIF relies on a distributed control system to automate setup and execution of experiments. This includes over 1,000 e...
+------------------------------------------------------------
+4. Paper ID: MODR004
+   Title: Distributed I/O Tier as a reference platform for harnessing system-on-chips in CERN’s control system: gateware design, build system, and software services
+   Page: 163
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MODR004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MODR004
+   Abstract: The Distributed I/O Tier (DI/OT) project was initially launched to develop a common, modular hardware platform for custom electronics at the lowest layer of the CERN control system. With the adoption of the AMD Zynq UltraScale+ MPSoC for the high-performance System Board, DI/OT has also become a ref...
+------------------------------------------------------------
+5. Paper ID: MODR005
+   Title: Next generation direct RF sampling LLRF control and monitoring system for linear accelerators
+   Page: 169
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MODR005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MODR005
+   Abstract: The low-level RF (LLRF) systems for linear accelerating structures are typically based on heterodyne architectures. The linear accelerators normally have many RF stations and multiple RF inputs and outputs for each station, so the complexity and size of the LLRF system grows rapidly when scaling up....
+------------------------------------------------------------
+6. Paper ID: MODR006
+   Title: Real-time FPGA-based control architecture for high-dynamic mechatronic systems at SIRIUSA
+   Page: 4
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/MODR006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MODR006
+   Abstract: th-generation synchrotron light source demands high-performance mechatronic systems to meet stringent requirements for optical focusing, energy filtering, beam stability, sample positioning, and scanning. SIRIUS*, the facility the Brazilian Synchrotron Light Laboratory (LNLS), has achieved exception...
+------------------------------------------------------------
+7. Paper ID: MODR007
+   Title: Design of a standardized FPGA architecture for EIC common platform daughtercards
+   Page: 175
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MODR007.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MODR007
+   Abstract: The EIC Common Platform is a modular system architecture which will serve as the basis for the EIC Controls Systems. It consists of a SoC based carrier board with up to two independent pluggable FPGA based Daughtercards. Different types of Daughtercards have custom electronics catering to the specif...
+------------------------------------------------------------

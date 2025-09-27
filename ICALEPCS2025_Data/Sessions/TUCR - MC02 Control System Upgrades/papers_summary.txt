@@ -1,0 +1,24 @@
+Session: TUCR - MC02 Control System Upgrades
+Session ID: 1251-tucr
+URL: https://meow.elettra.eu/86/session/1251-tucr/index.html
+Scrape time: 2025-09-27 11:18:15
+Paper count: 2
+Available PDFs: 2/2
+================================================================================
+
+1. Paper ID: TUCR003
+   Title: Parallel control systems: an efficient and low risk approach for a migration from Vsystem to EPICS
+   Page: 282
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUCR003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUCR003
+   Abstract: For over 30 years, the AGOR cyclotron control system at UMCG PARTREC has relied on Vsystem. However, the limitations of Vsystem's aging technology stack hinder efforts to improve reliability. To address this, we have decided to migrate to EPICS. Given the limited IT resources at PARTREC, a cost-effe...
+------------------------------------------------------------
+2. Paper ID: TUCR004
+   Title: Control system considerations for LANSCE modernization and integration of the LAMP front-end
+   Page: 289
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUCR004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUCR004
+   Abstract: The Los Alamos Neutron Science Center (LANSCE) has embarked on a major modernization effort through the LANSCE Modernization Project (LAMP), which has recently received approval for mission need. LAMP proposes a new 100 MeV front end to replace aging components, including the proton sources, Cockcro...
+------------------------------------------------------------

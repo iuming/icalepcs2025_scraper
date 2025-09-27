@@ -1,0 +1,85 @@
+
+
+
+
+
+
+
+
+
+        MODR MC05 FPGA and Embedded Systems
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ICALEPCS2025 - ProceedingsChicago
+
+
+Home
+        — Session
+        — Classification
+        — Authors 
+Institutes
+        — DOI of Institutes
+        — Keywords
+
+
+
+
+
+
+
+
+
+MODR
+
+
+                -
+            
+
+                MODR MC05 FPGA and Embedded Systems
+            
+
+                22 Sep 2025, 16:00 -
+                17:45
+            
+
+
+            Chair: Scott Cogan (Facility for Rare Isotope Beams)
+        
+
+MODR001Readout of the FPGA-based global trigger system of the ATLAS experiment151A new FPGA-based Global Trigger system is intended for the Phase-II Upgrade of the ATLAS experiment at the High-Luminosity Large Hadron Collider (HL-LHC). The system will process data from the experiment with fixed latency to allow the selection of individual collisions of proton bunches with physical potential. Intermediate data from the Global Trigger system are read out for the collisions of interest for trigger decision verification with commodity computing. The readout of the Global Trigger is handled by the readout firmware, which interfaces with the ATLAS readout system. The firmware receives trigger decisions, timing and control signals via the 9.6 Gb/s ATLAS Local Trigger Interface (LTI) link and outputs data via the 25 Gb/s Interlaken link. A prototype of this readout firmware has been designed and tested on the Global Common Module (GCM) boards equipped with AMD Versal Premium FPGAs.T. Xu  Argonne National LaboratoryPaper: MODR001DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-MODR001About:  Received: 05 Sep 2025 — Revised: 22 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+MODR002PandABox II: A collaborative platform designed for future upgradesTen years ago, the PandABox platform was first introduced in Melbourne during the MOCRAF workshop. Originally developed through a collaboration between Synchrotron SOLEIL and Diamond Light Source, PandABox was designed to support multi-technique scanning and feedback applications. Since then, the platform has been widely adopted across synchrotron facilities worldwide—including SOLEIL, DIAMOND, MAX IV, and DESY in Europe; NSLS-II in the United States; HEPS in Asia; and SESAME in Middle-East. With the fourth-generation light sources, there is an increasing need for high-performance, multi-channel encoder processing to enable synchronized data acquisition and motion control during continuous scanning experiments—now a critical feature for automation. In response to these evolving demands, and following discussions within the LEAPS-INNOV WP5.3 project, the opportunity to jointly develop a new state-of-the-art equipment became evident. This effort has since expanded into a broader collaboration that now includes MAX IV, ALBA, and DESY alongside the original partners. This paper presents the new generation of the PandABox platform, offering a comprehensive overview of its integration within EPICS and TANGO control systems. It also outlines future functionalities and the framework of the ongoing international collaboration driving its development.A. Ammar, Y. Abiven, J. Bisou  Synchrotron soleilA. Cousins, G. Christian, T. Cobb, T. Trafford  Diamond Light SourceI. Schwark, L. Pithan, o. Seeck  Deutsches Elektronen-Synchrotron DESYP. Sjöblom  MAX IV LaboratoryJ. Avila Abellan, V. Main, X. Serra Gallifa  ALBA Synchrotron (Spain)Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+MODR003Modernizing embedded controllers at the NIF157As the world’s most energetic laser, the National Ignition Facility (NIF) plays a critical role in advancing high energy density physics and inertial confinement fusion research. The NIF relies on a distributed control system to automate setup and execution of experiments. This includes over 1,000 embedded controllers split between 17 distinct types. Most of these controllers were designed in the late 1990s to early 2000s, using platforms ranging from Lontalk microcontrollers to STD Bus single board computers. Over the decades, many of our chosen software technologies, hardware components, and platforms have reached end of life. Therefore, we have begun a modernization effort for the NIF embedded controllers. Modern hardware/software will allow us to procure additional units in order to maintain adequate spares and support upcoming upgrades to the NIF. It will also allow us to tackle incompatibilities developing between our existing firmware and modern IT infrastructures. This paper will provide an overview of our embedded controller strategy. It will focus on component selection, minimizing risk during the transition using an automated test bench, and firmware/hardware upgrades to minimize on-going maintenance costs.A. Barnes, A. Pao, B. Hackel, K. Yu, P. Singh, T. Hillard, V. Gopalan, W. Massey  Lawrence Livermore National LaboratoryPaper: MODR003DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-MODR003About:  Received: 04 Sep 2025 — Revised: 25 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+MODR004Distributed I/O Tier as a reference platform for harnessing system-on-chips in CERN’s control system: gateware design, build system, and software services163The Distributed I/O Tier (DI/OT) project was initially launched to develop a common, modular hardware platform for custom electronics at the lowest layer of the CERN control system. With the adoption of the AMD Zynq UltraScale+ MPSoC for the high-performance System Board, DI/OT has also become a reference platform for integrating System-on-Chip (SoC) technology into CERN’s control system. This paper presents two key aspects of DI/OT’s role as a SoC reference platform: (1) tools and methodologies to streamline end-application development and (2) integration of DI/OT into CERN’s control system as a Front-End platform. The first aspect includes a user-friendly build system and reference design that enable seamless integration of custom FPGA IP cores and Linux device tree entries while providing the reference design with essential DI/OT functionality and monitoring interfaces for local crate peripherals. This build system also automates synthesis and low-level software compilation to generate a complete bootable binary. The second aspect covers a fail-safe and reliable SoC boot mechanism, network booting of FECOS (a Debian-based CERN Linux image for Front-End Computers), and integration with standard monitoring services. Keywords: System-On-Chip, DI/OT, integration, build-system, fail-safe, monitoringA. Arias Vazquez, V. Amoiridis, B. Guncic, G. Daniluk, M. Lettrich, A. Pinho, F. Vaga  European Organization for Nuclear ResearchPaper: MODR004DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-MODR004About:  Received: 03 Sep 2025 — Revised: 25 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+MODR005Next generation direct RF sampling LLRF control and monitoring system for linear accelerators169The low-level RF (LLRF) systems for linear accelerating structures are typically based on heterodyne architectures. The linear accelerators normally have many RF stations and multiple RF inputs and outputs for each station, so the complexity and size of the LLRF system grows rapidly when scaling up. To meet the design goals of being compact and affordable for future accelerators, or upgrade of existing ones, we have developed and characterized the next generation LLRF (NG-LLRF) platform based on the RF system-on-chip (RFSoC) for S-band and C-band accelerating structures. The integrated RF data converters in RFSoC sample and generate the RF signals directly without any analogue mixing circuits, which significantly simplified the architecture compared with the conventional LLRF systems. We have performed high-power tests for the NG-LLRF with the S-band accelerating structure in the Next Linear Collider Test Accelerator (NLCTA) test facility at SLAC National Accelerator Laboratory and a C-band structure prototyped for Cool Cooper Collider (CCC). The NG-LLRF platform demonstrated pulse-to-pulse fluctuation levels considerably better than the requirements of the targeted applications and high precision and flexibility in generating and measuring the RF pulses. In this paper, the characterization results of the platform with different system architectures will be summarized and a selection of high-power test results of the NG-LLRF will be presented and analyzed.C. Liu, E. Nanni, E. Snively, K. Kim, R. Herbst  SLAC National Accelerator LaboratoryPaper: MODR005DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-MODR005About:  Received: 10 Sep 2025 — Revised: 23 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+MODR006Real-time FPGA-based control architecture for high-dynamic mechatronic systems at SIRIUSA 4th-generation synchrotron light source demands high-performance mechatronic systems to meet stringent requirements for optical focusing, energy filtering, beam stability, sample positioning, and scanning. SIRIUS*, the facility the Brazilian Synchrotron Light Laboratory (LNLS), has achieved exceptional beam quality, supporting advanced scientific experiments through the continuous development of state-of-the-art mechatronic systems** at its beamlines. A flexible, scalable, and high-performance FPGA-based real-time control architecture has been developed to meet the demanding requirements. It is capable of handling high-dynamic systems with control bandwidth on the order of hundreds of hertz, as well as stable motions at the sub-nanometer scale. This work focuses on the embedded code architecture and implementation, reviewing the hardware topology and its seamless integration enabling the full mechanical capabilities. The design principles, implementation strategies, and performance evaluations demonstrate its effectiveness and potential applicability to advanced control applications. The scalable design has also led to significant improvements in beamline development and deployment throughput, enabling harmonious integration and customization towards a reliable system.T. Silva Soares, J. Silva Furtado, G. Oehlmeyer Brunheira, J. Evangelista Matoso, L. Sanfelici  Brazilian Synchrotron Light LaboratoryCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+MODR007Design of a standardized FPGA architecture for EIC common platform daughtercards175The EIC Common Platform is a modular system architecture which will serve as the basis for the EIC Controls Systems. It consists of a SoC based carrier board with up to two independent pluggable FPGA based Daughtercards. Different types of Daughtercards have custom electronics catering to the specific needs of an application. All types of Daughtercards will have FPGA logic to support a common protocol for communication with the carrier board as well as a basic set of features for programming and telemetry. Logic to support Daughtercard specific functionality will be implemented in the same FPGA. Daughtercard FPGA projects will be organized with a common modular structure to facilitate reuse of IP cores while allowing for flexibility within the Daughtercard specific logic design. The FPGA Firmware Framework (FWK) developed at DESY will be leveraged for managing the generation and building of FPGA projects. The basic functionality and organizational structure of EIC Common Platform Daughtercard FPGA projects is presented.P. Bachek, G. Narayan, K. Mernick, M. Costanzo, S. Mai  Brookhaven National LaboratoryPaper: MODR007DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-MODR007About:  Received: 30 Aug 2025 — Revised: 25 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+
+
+

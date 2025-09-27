@@ -1,0 +1,56 @@
+Session: WEAG - MC10 Software Architecture and Technology Evolution
+Session ID: 1237-weag
+URL: https://meow.elettra.eu/86/session/1237-weag/index.html
+Scrape time: 2025-09-27 11:22:55
+Paper count: 6
+Available PDFs: 6/6
+================================================================================
+
+1. Paper ID: WEAG001
+   Title: The Tango Controls Collaboration status in
+   Page: 2025657
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEAG001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEAG001
+   Abstract: Since last status update in 2023, the Tango Controls collaboration has undertaken a major effort to add new features to cppTango, the core of Tango Controls, and two other official language bindings, JTango and PyTango. Significant development efforts have been dedicated to the implementation and pr...
+------------------------------------------------------------
+2. Paper ID: WEAG002
+   Title: Next-gen middleware for Fermilab beam instrumentation DAQ systems
+   Page: 665
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEAG002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEAG002
+   Abstract: The Fermilab Accelerator Division, Instrumentation Department is always adopting modern and current software methodologies for complex DAQ architectures. This presentation highlights the Redis Adapter (RA) as the key software component enabling high-performance, modular communication between digitiz...
+------------------------------------------------------------
+3. Paper ID: WEAG003
+   Title: Introducing web based technologies at GANIL SPIRAL
+   Page: 2
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEAG003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEAG003
+   Abstract: control system.670The SPIRAL2 accelerator began operating in 2021. One of the key applications of the control system is the management of all devices' parameters (magnets, RF …), roughly 80000 EPICS variables. That application is fundamental for optimizing the setup time of the accelerator and for e...
+------------------------------------------------------------
+4. Paper ID: WEAG004
+   Title: Robust and maintainable operation using behavior tree semantics
+   Page: 677
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEAG004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEAG004
+   Abstract: The ITER machine's inherent complexity and the diverse operational phases, such as commissioning and engineering operations, present significant challenges in balancing operability, integration, and automation. The open-source software framework oac-tree* was designed to create, maintain, and execut...
+------------------------------------------------------------
+5. Paper ID: WEAG005
+   Title: Facilitating user code inclusion in a supported environment to enhance the flexibility of beamline control frameworks
+   Page: 684
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEAG005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEAG005
+   Abstract: Beamline control system software is complex: it provides a common interface to a diverse range of hardware components, data services, and output file formats, any of which may not have been designed for ease of software integration. It should provide both simple and expert operation levels. End user...
+------------------------------------------------------------
+6. Paper ID: WEAG006
+   Title: Better software observability using Tango Controls with OpenTelemetry - experience at MAX IV
+   Page: 689
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEAG006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEAG006
+   Abstract: Distributed software systems are complex and the interactions across multiple machines can be difficult to debug and monitor. Log messages are not enough for observability. We need more information about the communication between applications, how each one is executing, and its internal state. In pr...
+------------------------------------------------------------

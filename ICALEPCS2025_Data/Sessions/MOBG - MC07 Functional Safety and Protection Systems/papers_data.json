@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "id": "1230-mobg",
+    "name": "MOBG - MC07 Functional Safety and Protection Systems",
+    "url": "https://meow.elettra.eu/86/session/1230-mobg/index.html",
+    "prefix": "MOBG"
+  },
+  "papers": [
+    {
+      "paper_id": "MOBG004",
+      "title": "Current state and improvements of the luminescent screen protection system in the Karabo control system at the European XFEL",
+      "authors": [],
+      "institutions": [],
+      "abstract": "During the startup, maintenance and user program a stable beam conditions are crucial for smooth operation of beamlines and instruments at many light sources, including European XFEL. For visual verification of the beam position and jitter, mostly invasive luminescent screens are used. These screens made of various materials are located at several locations along the beam path and can withstand particular photon intensity and flux. Excessive intensity within few x-ray pulses may damage the screen resulting in increased maintenance costs and operational down time. At the European XFEL to protect these screens a set of Karabo control system services are deployed. The main functionality of these services includes calculation of screen damage thresholds and estimation of actual photon flux. In the case of an overdose the user is warned, the screen is retracted and moved to a predefined safe position. In the contribution the current protection system and upcoming improvements of the optical luminescent screens in the Karabo control system at the European XFEL is presented.I. Karpics, A. Koch, A. García-Tabarés Valdivieso  European X-Ray Free-Electron Laser",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/MOBG004.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-MOBG004",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "35",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "MOBG005",
+      "title": "Architecture of the personnel protection systems for Spallation Neutron Source Second Target Station",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Oak Ridge National Laboratory (ORNL) is implementing a major upgrade to the Spallation Neutron Source (SNS) facility, encompassing the addition of the Second Target Station (STS). Preliminary design reviews have been conducted on several STS Personnel Protection Systems (PPS). The reviews focused primarily on the integration with the existing SNS PPS, the new proton transport tunnel, and the target areas. Development of the PPS is ongoing, to ensure a coherent safety system with the mission of protecting users and workers from prompt radiation hazards while providing high beam availability to operations. The STS PPS element in the Integrated Control System (ICS) is a facility-wide system composed of multiple safety subsystems, including the Ring to Second Target (RTST) beam transport tunnel, Target, Bunker and Instruments. Personnel working in all these geographic areas are protected by modular reliable PPS solutions. The safety system enforces access controls, radiation monitoring, beam destination control, and application of critical device inhibit upon detection of abnormal condition. It utilizes well-documented process, Common Industrial Protocol (CIP) safety, pulsed test, and redundancy to achieve the desire Safety Integrity Level (SIL). This paper gives an architectural overview of the STS PPS and a detailed safety plan for the SNS facility, addressing safety solutions and human factors.C. Michaelides, S. Hartman  Oak Ridge National Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/MOBG005.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-MOBG005",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "40",
+      "pdf_available": true
+    }
+  ],
+  "paper_count": 2,
+  "scrape_time": "2025-09-27 11:15:46"
+}

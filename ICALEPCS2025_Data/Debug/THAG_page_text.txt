@@ -1,0 +1,79 @@
+
+
+
+
+
+
+
+
+
+        THAG MC09 Experimental Control and Data Acquisition
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ICALEPCS2025 - ProceedingsChicago
+
+
+Home
+        — Session
+        — Classification
+        — Authors 
+Institutes
+        — DOI of Institutes
+        — Keywords
+
+
+
+
+
+
+
+
+
+THAG
+
+
+                -
+            
+
+                THAG MC09 Experimental Control and Data Acquisition
+            
+
+                25 Sep 2025, 09:00 -
+                10:15
+            
+
+
+            Chair: Mark Rivers (Consortium for Advanced Radiation Sources)
+        
+
+THAG002Multimodal data acquisition system at MAX IV1066The Balder beamline at MAX IV Laboratory, a state-of-the-art 4th generation synchrotron, is designed for X-ray absorption and emission spectroscopy. Delivering a high photon flux (10¹³ ph/s), it supports in situ experiments, which require fast, high-quality data acquisition and support for sequential multi-technique measurements. This work presents a data acquisition (DAQ) system that combines X-ray absorption spectroscopy (XAS) and X-ray diffraction (XRD) within a single, synchronized experiment. At the core of the system is a Double Crystal Monochromator, operated by ACS SPiiPlusEC motion controller. This controller enables stable and rapid energy scanning via programmable motion trajectories, allowing sequential acquisition of energy spectra and diffraction patterns. Experiment synchronization is achieved via FPGA-based PandABox, which generates TTL signals based on the real-time motor position, enabling technique-specific pulse trains to be sent to the respective XAS and XRD detectors, precisely gated to the energy scan. The entire experiment workflow is orchestrated using Sardana through dedicated macros and controllers. User interaction is streamlined through a Taurus GUI, providing an intuitive drag-and-drop interface for sequencing and configuring each technique. This contribution outlines the system architecture, integration challenges, and benchmarking results, highlighting the enhanced experimental capabilities made possible by this advanced DAQ system at MAX IV.V. Da Silva, J. Just, Á. Freitas, K. Klementiev, M. Lindberg, M. Alcocer  MAX IV LaboratoryPaper: THAG002DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-THAG002About:  Received: 05 Sep 2025 — Revised: 23 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+THAG003ADTimePix3 controls for neutron detection1072The TimePix3 detector, developed by the Medipix collaboration, has emerged as a powerful tool for neutron detection applications at Department of Energy (DOE) National User Facilities, including the Spallation Neutron Source (SNS) and High Flux Isotope Reactor (HFIR). This presentation introduces new features and improvements in the EPICS area detector driver (ADTimePix3), specifically designed for neutron detection experiments. We will discuss the status of controls for the Timepix3 detector. Computations of Time-of-Flight (ToF) histograms and advanced hardware triggering acquisition modes will be presented. Advanced Mask Generation is an innovative feature that provides an arbitrary shape through circular and rectangular elements for both single-chip and quad-chip detector configurations. Radiation affects Timepix3 chips, and mitigation techniques have emerged as a critical need in neutron experiments. This work represents a significant step in integrating advanced detector technologies into the EPICS control system framework. Future improvement plans with the use of advanced timing detectors will be discussed to optimize timing detector performance in DOE's Scientific User Facilities.K. Gofron  Oak Ridge National LaboratoryPaper: THAG003DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-THAG003About:  Received: 11 Sep 2025 — Revised: 18 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+THAG004HASMI: A configurable EPICS-based framework for automated optimization of undulator-monochromator coordination1079We present HASMI (Harmonic Analyzer State Machine Interface), a highly configurable Python framework designed to automate data acquisition and analytical tasks for optimizing coordinated undulator and monochromator movements at synchrotron beamlines. Built upon EPICS, HASMI features a comprehensive scan library and a command-line interface for managing multi-actuator scans. The framework offers extensive customization through a user-configurable database for defining scan types, actual scan parameters, and user preferences. Integrated analytical tools enable precise identification of undulator harmonic positions using advanced techniques such as convolution and customized cross-correlation. Beamline operations are automated and parameterized through a generalized state machine, which provides both an intuitive command-line interface and a dedicated EPICS interface. The state machine operates efficiently as a continuous background service alongside the monochromator IOC. By integrating multiple alignment scans, visualization, and automated data analysis into a streamlined 'one-button' procedure, HASMI significantly enhances the speed, performance, and reliability of beamline operations for users of the four hard X-ray CPMU17-DCM branches at EMIL.A. Balzer, A. Efimenko, K. Holldack, P. Sreelatha Devi  Helmholtz-Zentrum Berlin für Materialien und EnergiePaper: THAG004DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-THAG004About:  Received: 02 Sep 2025 — Revised: 24 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+THAG005Data acquisition monitoring and real-time analysis at LCLSX-ray experiments at the Linac Coherent Light Source (LCLS) at SLAC National Accelerator Laboratory require rapid analysis and feedback to optimize experimental conditions and maximize data quality. To address this need, the Data Systems team has developed a real-time monitoring and data analysis software tool, facilitating timely decision-making and improving experimental efficiency. In this talk, we will present the design and capabilities of this software tool, including its intuitive parallelized, flowchart-based user interface and graph-based backend, with an overview of the pre-defined operations that can be combined into full workflows. We will also mention the software's scalability through its use of ZeroMQ (zmq) sockets, as well as its modular design, which enable easy integration of new data formats or functionalities. This flexibility and scalability make the software a valuable resource for x-ray experiments at LCLS, with the potential to improve experimental efficiency and productivity.D. Damiani, P. O'Grady, S. Yamajala  SLAC National Accelerator LaboratoryV. Esposito  Linac Coherent Light SourceCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+THAG006Advancing position-based continuous energy scans at MAX IV: expanded beamline coverage and enhanced control integration1086The position-based continuous energy scanning system at MAX IV continues to evolve, delivering significantly faster and more consistent data acquisition for X-ray beamlines. Since its initial implementation on BioMAX, FlexPES, and FinEstBeAMS, the system has now been successfully deployed on three additional beamlines: SPECIES, HIPPIE, and NanoMAX. Integration efforts are also underway for SoftiMAX and MAXPEEM. A major recent advancement includes the implementation of non-linear motion trajectories for both APPLE-II and IVU undulators, supporting coupled-axis scanning in both soft and hard X-ray regimes. In addition to its native compatibility with Sardana/TANGO-based orchestration, the system now offers broader integration capabilities, allowing for seamless operation within alternative experimental control environments such as Contrast. These developments further underline the system’s modularity, flexibility, and potential to become a facility-wide standard for efficient, low-dose, and high-resolution scanning.L. Zhu, B. Bertrand, J. LIDON SIMON, M. Lindberg, N. Al-Habib, Á. Freitas  MAX IV LaboratoryPaper: THAG006DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-THAG006About:  Received: 06 Sep 2025 — Revised: 21 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+
+
+

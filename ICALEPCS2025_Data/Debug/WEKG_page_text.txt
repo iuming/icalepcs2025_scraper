@@ -1,0 +1,67 @@
+
+
+
+
+
+
+
+
+
+        WEKG Keynote
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ICALEPCS2025 - ProceedingsChicago
+
+
+Home
+        — Session
+        — Classification
+        — Authors 
+Institutes
+        — DOI of Institutes
+        — Keywords
+
+
+
+
+
+
+
+
+
+WEKG
+
+
+                -
+            
+
+                WEKG Keynote
+            
+
+                24 Sep 2025, 08:30 -
+                09:00
+            
+
+
+            Chair: Anton Venter (South African Radio Astronomy Observatory)
+        
+
+WEKG001Alternative Forms of Intelligence for Resource-Constrained RobotsRecent breakthroughs in artificial intelligence have greatly increased the capabilities of robots. These methods, however, require large amounts of memory, computation, and training data. These resources are not always available or accessible. In this talk I discuss three examples of alternative forms of robotic intelligence. In the first example, low-level intelligence is built into the physical structure of the robot while the high-level planning is handled by a human operator. In the second example, a robot dog learns to correct a physics-based control law using a linear policy. The final example shows a swarm of low-capability agents collectively estimating environmental quantities without any individual being required to maintain a global picture of the estimate or data.M. Elwin  Northwestern UniversityCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+
+
+

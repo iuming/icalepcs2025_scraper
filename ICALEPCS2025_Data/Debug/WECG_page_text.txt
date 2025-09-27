@@ -1,0 +1,73 @@
+
+
+
+
+
+
+
+
+
+        WECG MC12 Software Development and Management Tools
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ICALEPCS2025 - ProceedingsChicago
+
+
+Home
+        — Session
+        — Classification
+        — Authors 
+Institutes
+        — DOI of Institutes
+        — Keywords
+
+
+
+
+
+
+
+
+
+WECG
+
+
+                -
+            
+
+                WECG MC12 Software Development and Management Tools
+            
+
+                24 Sep 2025, 14:15 -
+                15:00
+            
+
+
+            Chair: Gianluca Chiozzi (European Organisation for Astronomical Research in the Southern Hemisphere)
+        
+
+WECG001Behavior tree sequencing and automation framework at LCLS744BEAMS is a sequencing framework in development at the Linac Coherent Light Source (LCLS) that uses behavior trees to meet diverse automation goals. LCLS is implemented with a distributed array of control systems operating in concert to deliver bright, coherent x-ray lasers to a variety of experimental endstations. The automation systems at these endstations have different goals and maturity levels, which has resulted in a diverse set of sequencing and automation needs. In order to optimize uptime and flexibility, we are leveraging behavior trees as an automation framework. Proven in industry, behavior trees provide a comprehensive, shared no-code language that invested parties can communicate and iterate upon. This system concretizes operator experience in a formalized, version controlled document, and gives system owners a structured way to induce state transformation or react to off nominal events.R. Tang-Kong, J. Cohen, Z. Lentz  Linac Coherent Light SourcePaper: WECG001DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-WECG001About:  Received: 05 Sep 2025 — Revised: 25 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+WECG002Native Golang client for EPICS Channel AccessThe Experimental Physics and Industrial Control System (EPICS) provides essential control infrastructure in large scientific research facilities worldwide. Currently, EPICS Channel Access (CA) clients are primarily implemented in languages such as C/C++, Python, or Java, each with specific strengths but also certain limitations. To address these challenges, I have developed a native CA client entirely in Golang, a modern programming language known for clear syntax and built-in concurrency support. In this presentation, I will explain the key design principles behind this new client, highlighting how Golang’s asynchronous programming capabilities naturally align with EPICS’s communication model. I will also present preliminary benchmark results illustrating the client’s practical performance and discuss ways Golang simplifies integration within complex accelerator control environments. Finally, I will outline future plans and identify specific opportunities for community collaboration, ensuring this client meets the evolving needs of EPICS users.M. Lukaszewski  Control Systems Marcin LukaszewskiCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+WECG003Lessons learned refactoring the EuXFEL’s central data acquisition system747The European XFEL, a world-leading X-ray light source, boasts high brilliance and fast burst repetition rates supported by bespoke MHz-imaging detectors, resulting in data rates close to 20 GB/s. Correlating auxiliary data from various sources with these images requires a centralized Data Acquisition (DAQ) system that ingests data from Karabo, and outputs aggregated data into a common HDF5 format. Facility-side calibration and processing rely on the stability of this data format. We discuss refactoring this major, mission-critical software to scale for future data reduction needs. The system transitioned from a blackboard to a pipelined design modeling unidirectional dataflows. Refactoring was prepared with extensive tests for verification. Unit tests, often following test-driven development, accompanied refactoring and new features. A high continuous integration coverage is enhanced by system-level tests. The refactored system was introduced incrementally over 3 months, following a „test early, fail early“ philosophy. The new system successfully implements critical petabyte-scale data reduction, and enhanced status monitoring capabilities.S. Hauf, A. Silenzi, A. Klimovskaia, D. Goeries, D. Boukhelef, G. Flucke, J. Vazquez-Garcia, K. Wrona, N. Al-Qudami, P. Schmidt, S. Esenov  European X-Ray Free-Electron LaserPaper: WECG003DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-WECG003About:  Received: 26 Aug 2025 — Revised: 28 Aug 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+
+
+

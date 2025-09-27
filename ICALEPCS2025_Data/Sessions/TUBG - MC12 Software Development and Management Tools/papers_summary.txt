@@ -1,0 +1,48 @@
+Session: TUBG - MC12 Software Development and Management Tools
+Session ID: 1248-tubg
+URL: https://meow.elettra.eu/86/session/1248-tubg/index.html
+Scrape time: 2025-09-27 11:17:35
+Paper count: 5
+Available PDFs: 4/5
+================================================================================
+
+1. Paper ID: TUBG002
+   Title: Leveraging IT-inspired workflows for PLC software
+   Page: 198
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUBG002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUBG002
+   Abstract: PLCs play a crucial role in operating, controlling, and interlocking high-power distributed systems at CERN, including main magnet power supplies and static var compensators. The increasing number, complexity, scale, and specialization of these critical applications make development and maintenance ...
+------------------------------------------------------------
+2. Paper ID: TUBG003
+   Title: Accelerating Control Systems with GitOps: a path to automation and reliability
+   Page: 206
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUBG003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUBG003
+   Abstract: GitOps is a foundational approach for modernizing infrastructure by leveraging Git as the single source of truth for declarative configurations. This paper explores how GitOps transforms traditional control system infrastructure, services and applications by enabling fully automated, auditable, and ...
+------------------------------------------------------------
+3. Paper ID: TUBG004
+   Title: Software Release and Integration Verification for the SKA ObservatoryThe Square Kilometre Array Observatory (SKAO) is an international effort to construct word's largest radio telescope in South Africa and Australia, managed as a single observatory from the global headquarters in the UK. SKAO software encompasses the full suite of software products required for telescope operations, developed using the Scaled Agile Framework (SAFe) by over
+   Page: 35
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUBG004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUBG004
+   Abstract: teams across 5 Agile Release Trains. Every 3 months, teams plan and co-ordinate their work to meet observatory milestones through continuous integration and continuous delivery (CI-CD) pipelines. Maintaining high quality software is critical, as released artefacts are verified by Assembly, Integrati...
+------------------------------------------------------------
+4. Paper ID: TUBG005
+   Title: Team Red: Experiences of an agile task force supporting multiple software products
+   Page: 211
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUBG005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUBG005
+   Abstract: Controlling CERN’s accelerator complex requires a significant number of domain specific applications. Typically these are developed by small teams comprised of a staff member with essential domain knowledge, and 1 or 2 students or graduates staying for 1-to-3 years. Developments may span over months...
+------------------------------------------------------------
+5. Paper ID: TUBG006
+   Title: Hunting for hidden bugs: dealing with test flakiness in SKA control software
+   Page: 216
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUBG006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUBG006
+   Abstract: Test flakiness—when a test intermittently passes or fails without changes to the code—poses a significant challenge in the validation of distributed control systems. This paper presents an investigation into test flakiness in CSP.LMC (Local Monitoring and Control for the Central Signal Processor), a...
+------------------------------------------------------------

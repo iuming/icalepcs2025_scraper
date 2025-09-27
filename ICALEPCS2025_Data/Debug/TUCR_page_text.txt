@@ -1,0 +1,76 @@
+
+
+
+
+
+
+
+
+
+        TUCR MC02 Control System Upgrades
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ICALEPCS2025 - ProceedingsChicago
+
+
+Home
+        — Session
+        — Classification
+        — Authors 
+Institutes
+        — DOI of Institutes
+        — Keywords
+
+
+
+
+
+
+
+
+
+TUCR
+
+
+                -
+            
+
+                TUCR MC02 Control System Upgrades
+            
+
+                23 Sep 2025, 13:30 -
+                14:30
+            
+
+
+            Chair: Misaki Komiyama (The Institute of Physical and Chemical Research)
+        
+
+TUCR001Integrating EPICS, OPC UA, and TSN: A Unified, AI-Ready Control Architecture for Particle Accelerators and Large Research Facilities.The increasing complexity and data demands of modern particle accelerator and large research facilities necessitate a paradigm shift towards unified, intelligent control system architectures. This paper proposes a study to enhance a particle accelerator control framework architecture in order to develop an AI-ready control system, drawing upon the strengths of both open-source and commercial control frameworks, on the basis of the IFMIF-DONES control design experience. By integrating the widely adopted Experimental Physics and Industrial Control System (EPICS) with industrial Supervisory Control and Data Acquisition (SCADA) systems via a key component –an OPC UA server for EPICS pvAccess– a seamless and standardized communication layer is established. This hybrid approach enhances flexibility, scalability, and long-term maintainability while leveraging the benefits of both ecosystems. Furthermore, the proposed architecture explores the potential of unifying traditionally separate networks, such as Timing, Control/Monitoring, and Interlock, through Time-Sensitive Networking (TSN) to simplify infrastructure and improve bandwidth utilization. This paper outlines the architectural design, discusses the advantages of this integrated approach in achieving AI readiness and improved interoperability, and highlights the role of a EPICS - OPC UA Gateway as a cornerstone for future advancements in accelerator control.J. Cruz Miranda, E. Al-Soliman Fuentes, C. Megías Núñez, M. Damas Hermoso, J. Diaz Alonso  Universidad de GranadaM. Cappelli  ENEA Frascati Research CentreCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+TUCR002Control system upgrades at the National Ignition Facility for higher laser energy and higher fusion yields275Following the landmark achievement of fusion ignition in December 2022, the National Ignition Facility (NIF) has now repeated ignition multiple times, reaching record yields and fusion gains. To further advance fusion research into new experimental regimes, NIF is currently planning the Enhanced Yield Capability (EYC) upgrade, raising laser energy to 2.6 MJ by fully utilizing the laser amplification potential of its design. Simulations predict EYC yields exceeding 30 MJ, enabling transformative opportunities for Inertial Confinement Fusion (ICF) and High-Energy-Density (HED) sciences. This paper focuses on the dual challenge of implementing EYC while sustaining aging control systems nearly two decades old. While the data-driven NIF control system architecture requires only modest modifications for higher laser energy, these still demand coordination with the sustainment of the pulse shaping, amplification, and optical damage mitigation subsystems. Upgrades must remain compatible with legacy interfaces and hybrid legacy-modern components while delivering enhanced performance for higher energies. We detail the technical approaches and operational strategies for integrating capability enhancement and component renewal in a facility with ongoing experiments, highlighting how well-planned design synergies minimize conflicts between major upgrades and sustainment efforts.M. Fedorov, A. Barnes, A. Casey, B. Patel, C. Estes, J. Dixon, J. Castro-Morales, L. Beaulac, M. Paul, R. Lacuata, S. Heerey  Lawrence Livermore National LaboratoryPaper: TUCR002DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-TUCR002About:  Received: 07 Sep 2025 — Revised: 22 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+TUCR003Parallel control systems: an efficient and low risk approach for a migration from Vsystem to EPICS282For over 30 years, the AGOR cyclotron control system at UMCG PARTREC has relied on Vsystem. However, the limitations of Vsystem's aging technology stack hinder efforts to improve reliability. To address this, we have decided to migrate to EPICS. Given the limited IT resources at PARTREC, a cost-effective migration strategy is essential. Additionally, planned and unplanned accelerator downtime must be kept to an absolute minimum. Instead of the conventional approach of a gradual transition, we have opted for a different method: running both Vsystem and EPICS concurrently as fully configured control systems. During migration, all controllers will communicate with both systems simultaneously, ensuring continuity and minimizing downtime. This paper outlines the feasibility of this approach, its cost-effectiveness, and the proofs of concept conducted to validate its implementation.K. Winter, A. Gerbershagen, M. Niemand, O. Kuiken  University Medical Center GroningenPaper: TUCR003DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-TUCR003About:  Received: 05 Sep 2025 — Revised: 11 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+TUCR004Control system considerations for LANSCE modernization and integration of the LAMP front-end289The Los Alamos Neutron Science Center (LANSCE) has embarked on a major modernization effort through the LANSCE Modernization Project (LAMP), which has recently received approval for mission need. LAMP proposes a new 100 MeV front end to replace aging components, including the proton sources, Cockcroft-Walton generators, and 100MeV drift tube linac. This new design will integrate with the existing cavity-coupled linac to reach the facility’s full design energy of 800 MeV, with full deployment anticipated by 2030. The modernization project introduces significant control system challenges, particularly in integrating new high-performance subsystems while maintaining full operability of the legacy infrastructure, which will remain responsible for approximately 85% of the accelerator complex. This paper discusses control system strategies for timing synchronization, high-speed data acquisition, and software integration. Key topics include compatibility between legacy and modern control protocols, deployment of real-time data systems, and software development to ensure operational continuity. The LANSCE control system must provide seamless support for both existing and modernized hardware, enabling efficient operation and long-term sustainability.H. Watkins, C. Hatch, D. Dimitrov, E. Westbrook  Los Alamos National LaboratoryPaper: TUCR004DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-TUCR004About:  Received: 15 Sep 2025 — Revised: 16 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+
+
+

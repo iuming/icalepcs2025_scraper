@@ -1,0 +1,56 @@
+Session: MOCR - MC11 User Interfaces and User Experience
+Session ID: 1233-mocr
+URL: https://meow.elettra.eu/86/session/1233-mocr/index.html
+Scrape time: 2025-09-27 11:16:15
+Paper count: 6
+Available PDFs: 6/6
+================================================================================
+
+1. Paper ID: MOCR001
+   Title: Redesigning the MeerKAT archive: more than meets the UI
+   Page: 85
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOCR001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOCR001
+   Abstract: The South African Radio Astronomy Observatory (SARAO) recently completed a major redevelopment effort to modernize the web-based archive of MeerKAT telescope data. This included resolving long-standing bugs, introducing new features, and realigning the system with current technologies. Although init...
+------------------------------------------------------------
+2. Paper ID: MOCR002
+   Title: Phoebus: An open ecosystem for control system applications and services
+   Page: 92
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOCR002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOCR002
+   Abstract: The Phoebus toolkit continues to evolve as a modern, extensible platform for control system user applications and middle-layer services. As the next generation of the Eclipse-based Control System Studio, Phoebus retains the familiar, integrated toolset experience while replacing the Eclipse RCP fram...
+------------------------------------------------------------
+3. Paper ID: MOCR004
+   Title: Implementing design principles in the ROCK-IT GUIs: A UI/UX development case
+   Page: 98
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOCR004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOCR004
+   Abstract: Effective UI/UX design is essential for scientific GUIs, especially when complex workflows and time constraints challenge usability. By grounding GUI development in UI/UX design principles, accessibility, and user feedback; one can implement user-centered improvements in experimental physics control...
+------------------------------------------------------------
+4. Paper ID: MOCR005
+   Title: Beyond like-for-like: A user-centered approach to modernizing legacy applications
+   Page: 102
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOCR005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOCR005
+   Abstract: When modernizing a legacy application, it is easy to fall back on a like-for-like replica with new tools and updated design stylings, but this is an opportunity to explore making a more intuitive application that supports user tasks and efficiency. Rather than having a blank canvas--unburdened by le...
+------------------------------------------------------------
+5. Paper ID: MOCR006
+   Title: Developments of PAnTHer:
+   Page: 2
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOCR006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOCR006
+   Abstract: D and 3D web maps106PAnTHer (Particle Accelerator on THree.js) is an innovative visualization tool designed to create interactive 2D and 3D maps for particle accelerators, leveraging advanced web and touch technologies. These dynamic maps are seamlessly integrated with real-time data sourced from ac...
+------------------------------------------------------------
+6. Paper ID: MOCR007
+   Title: Modern control system applications at Fermilab with Dart and Flutter
+   Page: 113
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOCR007.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOCR007
+   Abstract: The control system at Fermilab is undergoing an unprecedented modernization effort. Hundreds of legacy applications originally developed with technology from the early nineties will be replaced with a suite of modern web applications. The selection of an user interface framework is a key technology ...
+------------------------------------------------------------

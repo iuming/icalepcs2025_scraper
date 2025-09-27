@@ -1,0 +1,76 @@
+
+
+
+
+
+
+
+
+
+        TUAG MC01 Status Reports
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ICALEPCS2025 - ProceedingsChicago
+
+
+Home
+        — Session
+        — Classification
+        — Authors 
+Institutes
+        — DOI of Institutes
+        — Keywords
+
+
+
+
+
+
+
+
+
+TUAG
+
+
+                -
+            
+
+                TUAG MC01 Status Reports
+            
+
+                23 Sep 2025, 09:00 -
+                10:00
+            
+
+
+            Chair: Martin Pieck (Los Alamos National Laboratory)
+        
+
+TUAG001Electron Ion Collider project and control system updates for 2025178As the Relativistic Heavy Ion Collider (RHIC) completes its final physics run in 2025, design activities for the future Electron Ion Collider (EIC) that will probe the building blocks of nuclear physics for decades to come have made critical advances.  Recent improvements including a new Electron Injector System and updated Low Energy Cooler for electron-based cooling of hadron beams will be described.  Advancements in the planning and demonstration activities for accelerator controls elements such as the Common Platform front-end computer designs and related infrastructure, EPICS-based software infrastructure, bridging tools to controls for legacy systems required to support hadron injector systems, and networking and computing infrastructure designs will be highlighted.  Our analysis of potential scope of AI/ML integration with controls for the EIC accelerator and detector systems will be introduced.J. Jamilkowski, C. De Silva, C. Montag, K. Mernick, K. Smith, K. Shroff, K. Kulmatycski, L. Nguyen, M. Kabir, M. Costanzo, S. Nagaitsev, S. Nemesure, T. D'Ottavio, V. Ptitsyn, V. Ranjbar, W. Halbig  Brookhaven National LaboratoryPaper: TUAG001DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-TUAG001About:  Received: 06 Sep 2025 — Revised: 26 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+TUAG002The small size telescope control system design of the Cherenkov Telescope Array Observatory184The Cherenkov Telescope Array Observatory (CTAO) will include telescopes of three different sizes, the smallest of which are the Small-Sized Telescopes (SSTs). In particular, the SSTs will be installed at the southern site of CTAO, on the Chilean Andes, and will cover the highest energy range of CTAO (up to ~300 TeV). The SSTs are developed by an international consortium of institutes that will provide them as an in-kind contribution to CTAO. The optical design of the SSTs is based on a Schwarzschild-Couder-like dual-mirror configuration. They are equipped with a focal plane camera based on SiPM detectors. The Telescope Control System (TCS) is the system responsible for the control and supervision of each telescope. The TCS includes several supervisor components that interface with the telescope local control systems, the hardware and software that control the telescopes hardware devices such as the telescope mount drive systems and the Cherenkov camera. The TCS is also the interface between the telescope and the CTAO Array Control and Data Acquisition system (ACADA). As far as the mechanical structure is concerned, the TCS is also derived from what has already been developed within the ASTRI project. The design of the SST telescopes was evaluated and approved during the Critical Design and Manufacturing Readiness review (CDMR) organized with CTAO. In this contribution we will present the design of the Telescope Control System, including the results of the CDMR.V. Conforti, V. Pastore  Osservatorio di Astrofisica e Scienza dello SpazioA. Trois  Osservatorio Astronomico di CagliariA. Marchetti, S. Iovenitti  Brera Astronomical ObservatoryA. Sulich  Trieste Astronomical ObservatoryE. Rol, G. Giavitto, J. Watson, R. White, V. Voitsekhovskyi  Deutsches Elektronen-SynchrotronG. Tosti, S. Germani  University of PerugiaP. Bruno  Osservatorio Astrofisico di CataniaPaper: TUAG002DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-TUAG002About:  Received: 05 Sep 2025 — Revised: 15 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+TUAG005IFMIF-DONES control systems: general architecture190IFMIF-DONES (International Fusion Materials Irradiation Facility DEMO-Oriented NEutron Source) Facility Project is a novel research infrastructure for testing and qualifying structural materials for future fusion reactors under relevant irradiation conditions. The project is implemented through in-kind contributions within the DONES Programme. IFMIF-DONES Control Systems are organized in two levels: Central and Local Instrumentation and Control Systems (CICS and LICS), connected through a complex network infrastructure. The CICS comprises three systems: Control, Data Access and Communication which is responsible for normal operation via central supervision and control, timing and synchronization, data management, alarm handling, system administration, and software management; Machine Protection System that ensures protection of investment against failures or operational errors; and Safety Control System, that implements the safety functions to protect personnel and the environment, including radiological protection functions. Several of the key technologies have been validated through the Linear IFMIF Prototype Accelerator (LIPAc), enabling risk mitigation and design consolidation. This contribution provides an overview of the IFMIF-DONES Control Systems architecture, focusing on strategic decisions for availability, maintainability, and long-term operability, as well as coordination frameworks addressing complex challenges throughout the project lifecycle.C. Carvajal Almendros, J. Aguilar, M. Gutiérrez, R. Lorenzo, L. Maindive, A. Moreno-Cortes, I. Podadera, C. Torregrosa  IFMIF-DONES Spain ConsortiumF. Martin-Fuertes  Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas, IFMIF-DONES Spain Consortium, IFMIF-DONES Spain Consortium; Centro de Investigaciones Energéticas, Medioambientales y TecnológicasH. Coronel  ATG Science and Engineering S.L.E. Botta  Ansaldo NucleareJ. Cruz  Universidad de GranadaM. Cappelli  ENEA Frascati Research CentrePaper: TUAG005DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-TUAG005About:  Received: 05 Sep 2025 — Revised: 24 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+TUAG006The new PIP-II super conducting LINAC at Fermilab and its controls statusThe Fermilab Proton Improvement Project II (PIP-II) is building a new Super Conducting Linear Accelerator (SCL) accelerating protons to 800 MeV for injection into the rest of the FNAL beam complex. Key progress since the last status report given at ICALEPCS includes the adoption of modern DevOps practices with continuous integration and GitOps-based deployments, commissioning of EPICS-based systems at the Cryomodule Test Facility, and integration of a Virtual Accelerator framework for application development ahead of installation. In parallel, web-based applications using Dart and Flutter have matured, providing secure, unified access to both EPICS and legacy ACNET data. Data acquisition and timing systems have also evolved. This paper presents the current state of controls, emphasizing these recent developments and outlining upcoming milestones as PIP-II approaches commissioning of its cryoplant in 2026 and the Warm Front End in 2027.D. Crisp, P. Hanlet, W. Badgett  Fermi National Accelerator LaboratoryCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+
+
+

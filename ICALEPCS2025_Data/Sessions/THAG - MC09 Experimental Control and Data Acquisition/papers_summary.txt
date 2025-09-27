@@ -1,0 +1,32 @@
+Session: THAG - MC09 Experimental Control and Data Acquisition
+Session ID: 1257-thag
+URL: https://meow.elettra.eu/86/session/1257-thag/index.html
+Scrape time: 2025-09-27 11:26:51
+Paper count: 3
+Available PDFs: 3/3
+================================================================================
+
+1. Paper ID: THAG002
+   Title: Multimodal data acquisition system at MAX IV
+   Page: 1066
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THAG002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THAG002
+   Abstract: The Balder beamline at MAX IV Laboratory, a state-of-the-art 4th generation synchrotron, is designed for X-ray absorption and emission spectroscopy. Delivering a high photon flux (10¹³ ph/s), it supports in situ experiments, which require fast, high-quality data acquisition and support for sequentia...
+------------------------------------------------------------
+2. Paper ID: THAG003
+   Title: ADTimePix
+   Page: 3
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THAG003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THAG003
+   Abstract: controls for neutron detection1072The TimePix3 detector, developed by the Medipix collaboration, has emerged as a powerful tool for neutron detection applications at Department of Energy (DOE) National User Facilities, including the Spallation Neutron Source (SNS) and High Flux Isotope Reactor (HFIR...
+------------------------------------------------------------
+3. Paper ID: THAG004
+   Title: HASMI: A configurable EPICS-based framework for automated optimization of undulator-monochromator coordination
+   Page: 1079
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THAG004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THAG004
+   Abstract: We present HASMI (Harmonic Analyzer State Machine Interface), a highly configurable Python framework designed to automate data acquisition and analytical tasks for optimizing coordinated undulator and monochromator movements at synchrotron beamlines. Built upon EPICS, HASMI features a comprehensive ...
+------------------------------------------------------------

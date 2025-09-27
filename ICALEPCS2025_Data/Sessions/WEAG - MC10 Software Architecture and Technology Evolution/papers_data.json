@@ -1,0 +1,90 @@
+{
+  "session_info": {
+    "id": "1237-weag",
+    "name": "WEAG - MC10 Software Architecture and Technology Evolution",
+    "url": "https://meow.elettra.eu/86/session/1237-weag/index.html",
+    "prefix": "WEAG"
+  },
+  "papers": [
+    {
+      "paper_id": "WEAG001",
+      "title": "The Tango Controls Collaboration status in",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Since last status update in 2023, the Tango Controls collaboration has undertaken a major effort to add new features to cppTango, the core of Tango Controls, and two other official language bindings, JTango and PyTango. Significant development efforts have been dedicated to the implementation and prototyping of community-requested features. Observability is a trending topic in software development, and we have listened to our community adding OpenTelemetry support. Continuing with cppTango refactoring, we switched to C++17 and catch2 as the new testing framework to improve code quality and test coverage. PyTango has undergone a major overhaul by switching from boost-python to pybind11, which has been a welcome modernization of the code base and has allowed us to remove obsolete APIs. Special Interest Group (SIG) meetings continued to be a great success. Several have been held, among them one that addressed and is still addressing the request of our users for a much improved documentation. Encryption has also been a SIG topic, and a prototype for complete end-to-end encryption of all communication in Tango Controls has been developed. CI/CD has again received major updates and gained more computing power to run more tests in less time, thanks to the Gitlab runner contributions of the collaboration members. Thanks to the continuous community effort on keeping a modern and well maintained core, the future road map of Tango Controls looks promising and achievable.T. Juerges  SKA ObservatoryR. Bourtembourg, A. Gotz, D. Lacoste  European Synchrotron Radiation FacilityS. Rubio-Manrique  ALBA Synchrotron (Spain)B. Bertrand, A. Joubert  MAX IV LaboratoryY. Matveev  Deutsches Elektronen-Synchrotron DESYL. Pivetta, G. Scalamera  Elettra-Sincrotrone Trieste S.C.p.A.G. Abeille  Synchrotron soleilG. Kowalski, T. Madej, M. Celary, L. Zytniak  S2Innovation Sp z o. o. [Ltd.]T. Braun  byte physics e.K.R. Auger-Williams, T. Ives  Observatory Sciences Ltd",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEAG001.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEAG001",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "2025657",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "WEAG002",
+      "title": "Next-gen middleware for Fermilab beam instrumentation DAQ systems",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The Fermilab Accelerator Division, Instrumentation Department is always adopting modern and current software methodologies for complex DAQ architectures. This presentation highlights the Redis Adapter (RA) as the key software component enabling high-performance, modular communication between digitizers and distributed control systems by leveraging Redis and containerization. The RA provides a unified, efficient interface between Redis-based data streams and consumer systems. In the legacy architecture, digitized data flowed through the custom, UDP-based Distributed Data Communication Protocol in the middle layer. In the current system, DDCP remains the ingestion path, while the RA serves as the decoupling layer. The proposed system replaces old VME digitizers with a SOM-based digitizer that communicates with Redis using the RA. The RA acts as both a performance-critical bridge and a protocol-agnostic adapter, ensuring compatibility with legacy control frameworks while enabling future scalability and modularity. This restructuring of the middle layer also helps the system achieve high throughput, reduce latency, and simplify the data path. Finally, we will demonstrate how the RA is utilized in our two core products to deliver both legacy compatibility and future flexibility.S. Joshi, D. Steinkamp  Fermi National Accelerator Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEAG002.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEAG002",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "665",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "WEAG003",
+      "title": "Introducing web based technologies at GANIL SPIRAL",
+      "authors": [],
+      "institutions": [],
+      "abstract": "control system.670The SPIRAL2 accelerator began operating in 2021. One of the key applications of the control system is the management of all devices' parameters (magnets, RF …), roughly 80000 EPICS variables. That application is fundamental for optimizing the setup time of the accelerator and for easily reproducing the configuration of a given beam from year to year. Because web-based technologies are believed to offer many advantages, such as portability, easier maintenance, optimized use of hardware resources, and centralized security, we decided to evaluate this technology in order to form our opinion from the perspective of a wider renovation project. This paper will explain how the software architecture is designed, both on the client and server side, and what technologies we used (web framework, REST APIs, web server, database and ORM). It will also describe the outcomes we achieved in terms of features of the application, such as beam characteristics management, reload of a given beam configuration and application to the devices, storage of the accelerator setup, and calculation of parameters based on the concept of optic configurations. After 4 months of operation in 2024 with that new application, we will also discuss the question: are web based technologies a good choice for SPIRAL2 control system user interface?o. delahaye  GANIL",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEAG003.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEAG003",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "2",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "WEAG004",
+      "title": "Robust and maintainable operation using behavior tree semantics",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The ITER machine's inherent complexity and the diverse operational phases, such as commissioning and engineering operations, present significant challenges in balancing operability, integration, and automation. The open-source software framework oac-tree* was designed to create, maintain, and execute operational procedures in a robust and repeatable manner. Its semantics are based on a behavior tree model, which inherently supports reactive behavior, making it well-suited for goal-oriented tasks. To accommodate diverse use cases — from small-scale tests to fully integrated operations — the framework's architecture was built with composability and extensibility in mind. System-specific interfaces and user interactions are fully decoupled from the core library, ensuring flexibility and adaptability. The oac-tree library is deployed in production at ITER, offering a command-line interface for executing procedures as system daemons or for interactive use. Its maintainability is ensured by a minimal, low-complexity codebase with well-encapsulated third-party dependencies. The oac-tree ecosystem also includes a Qt-based graphical user interface and a server enabling multiple clients to interact with running procedures. A plugin mechanism supports framework extensions, with existing plugins available for EPICS-based control systems, mathematical expression evaluation, common control system logic, and ITER-specific network protocols.W. Van Herck, G. Pospelov, R. Gunion  ITERR. Lange  ITER Organization",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEAG004.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEAG004",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "677",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "WEAG005",
+      "title": "Facilitating user code inclusion in a supported environment to enhance the flexibility of beamline control frameworks",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Beamline control system software is complex: it provides a common interface to a diverse range of hardware components, data services, and output file formats, any of which may not have been designed for ease of software integration. It should provide both simple and expert operation levels. End users are not expected to know the intricacies of the software, and facility staff will engage with it at a variety of levels. To enable users of the Beamline Experiment Control (BEC) software for SLS 2.0 at PSI to define custom and even one-off routines, while sustainably integrating them with the framework, we introduced two parallel systems. First, a plugin system, mainly intended for beamline staff. BEC plugins can be new devices, scan routines, data output formats, and GUI widgets. They are managed through a bespoke plugin-creation application which provides the user with the required boilerplate. It is based on highly configurable code templating, allowing us to update the template without exposing users to the peculiarities of the underlying libraries or the difficulties of resolving merge conflicts. Second, a system to run arbitrary user-supplied scripts, designed to limit the security issues this would normally entail. Scripts are executed in a container permissioned only to access the central message broker. The execution environment closely mimics the beamline iPython terminal environment, so that a procedure can be interactively developed, then submitted to the server.D. Perl, K. Wakonig, C. Appel, J. Wyzula, S. Augustin  Paul Scherrer Institute",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEAG005.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEAG005",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "684",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "WEAG006",
+      "title": "Better software observability using Tango Controls with OpenTelemetry - experience at MAX IV",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Distributed software systems are complex and the interactions across multiple machines can be difficult to debug and monitor. Log messages are not enough for observability. We need more information about the communication between applications, how each one is executing, and its internal state. In practice, applications can be made more observable using software frameworks such as OpenTelemetry. The Tango Controls framework has built-in support for OpenTelemetry in C++ and Python since version 10.0.0. We are using it operationally at the MAX IV synchrotron. We provide examples of the traces, trends, and other data available when running at scale on a beamline with hundreds of devices. We report on the compute and performance impact for client and server software applications, as well as practical issues. For the backend servers that ingest and query the telemetry data (running Grafana Tempo for traces and Grafana Loki for logs) we report on the compute resources required.A. Joubert, B. Bertrand, L. Zhu  MAX IV Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEAG006.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEAG006",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "689",
+      "pdf_available": true
+    }
+  ],
+  "paper_count": 6,
+  "scrape_time": "2025-09-27 11:22:55"
+}

@@ -1,0 +1,57 @@
+{
+  "session_info": {
+    "id": "1268-fria",
+    "name": "FRIA - Closeout",
+    "url": "https://meow.elettra.eu/86/session/1268-fria/index.html",
+    "prefix": "FRIA"
+  },
+  "papers": [
+    {
+      "paper_id": "FRIA003",
+      "title": "ICALEPCS",
+      "authors": [
+        "Update on planning for ICALEPCS 2027"
+      ],
+      "institutions": [],
+      "abstract": "",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/FRIA003.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-FRIA003",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "2027",
+      "pdf_available": false
+    },
+    {
+      "paper_id": "FRIA004",
+      "title": "ICALEPCS",
+      "authors": [
+        "Announcement and preview of ICALEPCS 2029."
+      ],
+      "institutions": [],
+      "abstract": "",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/FRIA004.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-FRIA004",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "2029",
+      "pdf_available": false
+    },
+    {
+      "paper_id": "FRIA005",
+      "title": "Closing ICALEPCS",
+      "authors": [
+        "Conference closing and thanks."
+      ],
+      "institutions": [],
+      "abstract": "",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/FRIA005.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-FRIA005",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "2025",
+      "pdf_available": false
+    }
+  ],
+  "paper_count": 3,
+  "scrape_time": "2025-09-27 11:32:40"
+}

@@ -1,0 +1,40 @@
+Session: WEBR - MC04 Hardware Architecture and Synchronization
+Session ID: 1239-webr
+URL: https://meow.elettra.eu/86/session/1239-webr/index.html
+Scrape time: 2025-09-27 11:23:21
+Paper count: 4
+Available PDFs: 4/4
+================================================================================
+
+1. Paper ID: WEBR001
+   Title: Fast Event System for the Advanced Photon Source
+   Page: 714
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEBR001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEBR001
+   Abstract: The Fast Event System, a global time base and event-based trigger distribution system, has been developed and commissioned for the Advanced Photon Source Upgrade (APS-U) and the linear accelerator (LINAC) refurbishment projects. The hardware components developed by Miro-research Finland (MRF), inclu...
+------------------------------------------------------------
+2. Paper ID: WEBR002
+   Title: Inter-generational compatibility study of MRF event timing modules
+   Page: 719
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEBR002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEBR002
+   Abstract: Event timing systems are critical for the synchronization of beam diagnostics and accelerator control at KEK LINAC. Such systems have historically relied on VME-based modules since 2008, such as the MRF 230 series event generator and event receiver. However, with some VME modules approaching its mar...
+------------------------------------------------------------
+3. Paper ID: WEBR003
+   Title: White Rabbit Timing: The new CERN accelerator timing system
+   Page: 725
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEBR003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEBR003
+   Abstract: After more than 30 years of service, CERN's accelerator timing system is being renovated, moving from the existing distribution infrastructure based on the RS-485 technology and legacy hardware modules, to a new one based on White Rabbit. Developed at CERN, White Rabbit Timing (WRT) is a generic too...
+------------------------------------------------------------
+4. Paper ID: WEBR004
+   Title: TCLK must stay! CAMAC must go! How does Fermilab move forward?
+   Page: 733
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEBR004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEBR004
+   Abstract: The current Timing System at Fermilab has been around for 40 years and currently relies on 7 CAMAC crates and over 100 CAMAC cards to produce the Tevatron Clock (TCLK). Thanks to the ingenuity of those before us, this has allowed Fermilab the flexibility to change the timing and EVENTs for its accel...
+------------------------------------------------------------

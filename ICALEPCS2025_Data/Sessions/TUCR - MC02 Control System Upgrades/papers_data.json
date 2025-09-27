@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "id": "1251-tucr",
+    "name": "TUCR - MC02 Control System Upgrades",
+    "url": "https://meow.elettra.eu/86/session/1251-tucr/index.html",
+    "prefix": "TUCR"
+  },
+  "papers": [
+    {
+      "paper_id": "TUCR003",
+      "title": "Parallel control systems: an efficient and low risk approach for a migration from Vsystem to EPICS",
+      "authors": [],
+      "institutions": [],
+      "abstract": "For over 30 years, the AGOR cyclotron control system at UMCG PARTREC has relied on Vsystem. However, the limitations of Vsystem's aging technology stack hinder efforts to improve reliability. To address this, we have decided to migrate to EPICS. Given the limited IT resources at PARTREC, a cost-effective migration strategy is essential. Additionally, planned and unplanned accelerator downtime must be kept to an absolute minimum. Instead of the conventional approach of a gradual transition, we have opted for a different method: running both Vsystem and EPICS concurrently as fully configured control systems. During migration, all controllers will communicate with both systems simultaneously, ensuring continuity and minimizing downtime. This paper outlines the feasibility of this approach, its cost-effectiveness, and the proofs of concept conducted to validate its implementation.K. Winter, A. Gerbershagen, M. Niemand, O. Kuiken  University Medical Center Groningen",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/TUCR003.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-TUCR003",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "282",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "TUCR004",
+      "title": "Control system considerations for LANSCE modernization and integration of the LAMP front-end",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The Los Alamos Neutron Science Center (LANSCE) has embarked on a major modernization effort through the LANSCE Modernization Project (LAMP), which has recently received approval for mission need. LAMP proposes a new 100 MeV front end to replace aging components, including the proton sources, Cockcroft-Walton generators, and 100MeV drift tube linac. This new design will integrate with the existing cavity-coupled linac to reach the facility’s full design energy of 800 MeV, with full deployment anticipated by 2030. The modernization project introduces significant control system challenges, particularly in integrating new high-performance subsystems while maintaining full operability of the legacy infrastructure, which will remain responsible for approximately 85% of the accelerator complex. This paper discusses control system strategies for timing synchronization, high-speed data acquisition, and software integration. Key topics include compatibility between legacy and modern control protocols, deployment of real-time data systems, and software development to ensure operational continuity. The LANSCE control system must provide seamless support for both existing and modernized hardware, enabling efficient operation and long-term sustainability.H. Watkins, C. Hatch, D. Dimitrov, E. Westbrook  Los Alamos National Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/TUCR004.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-TUCR004",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "289",
+      "pdf_available": true
+    }
+  ],
+  "paper_count": 2,
+  "scrape_time": "2025-09-27 11:18:15"
+}

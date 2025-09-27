@@ -1,0 +1,76 @@
+
+
+
+
+
+
+
+
+
+        FRAG MC13 Artificial Intelligence and Machine Learning
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ICALEPCS2025 - ProceedingsChicago
+
+
+Home
+        — Session
+        — Classification
+        — Authors 
+Institutes
+        — DOI of Institutes
+        — Keywords
+
+
+
+
+
+
+
+
+
+FRAG
+
+
+                -
+            
+
+                FRAG MC13 Artificial Intelligence and Machine Learning
+            
+
+                26 Sep 2025, 09:00 -
+                10:00
+            
+
+
+            Chair: Mirjam Lindberg (MAX IV Laboratory)
+        
+
+FRAG001ML-assisted beamline optimization at LCLS1588LCLS is currently developing and deploying beamline optimization techniques at their x-ray endstations. This is an increasingly important topic at LCLS as it fully leverages its new high rep-rate superconducting beam. The increased throughput of the LCLS-II era suddenly shifts the performance bottleneck to on-shift beam setup time. As part of the Illumine collaboration, LCLS is leveraging bayesian optimization techniques with on-the-fly machine learning in conjunction with more conventional iterative alignment and digital twin techniques to automatically optimize the beam quality and streamline common elements of experiment startup setup. This talk will go over how it works, what worked well, challenges faced, and more from a controls perspective.Z. Lentz, R. Tang-Kong  Linac Coherent Light SourceM. Rakitin, T. Morris  National Synchrotron Light Source IIS. Miskovich  SLAC National Accelerator LaboratoryPaper: FRAG001DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-FRAG001About:  Received: 15 Sep 2025 — Revised: 21 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+FRAG002Development and experimental validation of a machine learning-based methodology for cyclotron beam control: results from the PSI HIPA facility1593Transmutex SA is developing an accelerator-driven system (ADS) designed to generate clean energy while reducing the lifetime of radioactive waste. Such a subcritical reactor concept requires high reliability and a high degree of accelerator automation to ensure operational effectiveness. To address these demands, a machine learning (ML) methodology was developed and experimentally validated for automatic beam control in cyclotrons. This work reports the first practical demonstration of machine-learning-based beam control in a high power cyclotron, representing a significant step for this class of accelerators. The validation experiments were performed on the injector ring of the High Intensity Proton Accelerator (HIPA) at the Paul Scherrer Institute (PSI), whose design closely matches the injector concept developed by Transmutex. Key challenges were addressed, including the identification of suitable observables and actuators, adapting the ML model to the accelerator response dynamics, and integrating ML-based control with existing feedback loops. The approach reliably aligned the beam with the reference trajectory, improving extraction efficiency while minimizing losses. Over an extensive 12-day operational test campaign, remarkably long in the context of real-time ML experiments, the model demonstrated robust performance across a range of operational scenarios, including varying beam currents and different turn numbers. These results show that machine learning can enhance operational efficiency, reduce operator workload, and increase automation in cyclotron-driven systems.M. Haj Tahar, E. Solodko, M. Bocchio, M. Busch, W. Joho  Transmutex SAA. Barchetti, C. Baumgarten, J. Grillenberger, J. Snuverink, M. Sapinski, M. Schneider  Paul Scherrer InstituteS. Marquie, T. Neal  TRANSMUTEXPaper: FRAG002DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-FRAG002About:  Received: 05 Sep 2025 — Revised: 08 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+FRAG004Adaptive model-based reinforcement learning for orbit feedback control in NSLS-II storage ring1600The National Synchrotron Light Source II (NSLS-II) uses a highly stable electron beam to produce high-quality X-ray beams with high brightness and low-emittance synchrotron radiation. The traditional algorithm to stabilize the beam applies singular value decomposition (SVD) on the orbit response matrix to remove noise and extract actions. Supervised learning has been studied on NSLS-II storage ring stabilization and other accelerator facilities recently. Several problems, for example, machine status drifting, environment noise, and non-linear accelerator dynamics, remain unresolved in the SVD-based and supervised learning algorithms. To address these problems, we propose an adaptive training framework based on model-based reinforcement learning. This framework consists of two types of optimizations: trajectory optimization attempts to minimize the expected total reward in a differentiable environment, and online model optimization learns non-linear machine dynamics through the agent-environment interaction. Through online training, this framework tracks the internal status drifting in the electron beam ring. Simulation and real in-facility experiments on NSLS-II reveal that our method stabilizes the beam position and minimizes the alignment error, defined as the root mean square (RMS) error between adjusted beam positions and the reference position, down to ~1µm.Z. Dong  Stony Brook UniversityY. Tian  Brookhaven National LaboratoryY. Sun  Sunrise Technology Inc.Paper: FRAG004DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-FRAG004About:  Received: 26 Aug 2025 — Revised: 21 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+FRAG005Agentic Systems in Accelerator Control and OptimizationThe deployment of agentic AI systems at the Advanced Light Source (ALS) marks a major step toward autonomous, intelligent facility operations. By connecting large language models (LLMs) with diverse data sources, we are developing agents that not only interface with the control system but also provide a natural language interface for operators and scientists. This allows users to interact with complex control infrastructure through intuitive queries, lowering the barrier to expert-level system insights. This paper outlines the architecture of the agentic framework, highlights the integration of natural language interfaces, and discusses early results, implementation challenges, and future directions for distributed autonomous control in light source environments.T. Hellert, A. Sulc, F. Sannibale, M. Venturini, M. Dach, S. Leemann, T. Ford  Lawrence Berkeley National LaboratoryCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+
+
+

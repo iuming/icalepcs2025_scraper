@@ -1,0 +1,32 @@
+Session: FRAG - MC13 Artificial Intelligence and Machine Learning
+Session ID: 1267-frag
+URL: https://meow.elettra.eu/86/session/1267-frag/index.html
+Scrape time: 2025-09-27 11:32:28
+Paper count: 3
+Available PDFs: 3/3
+================================================================================
+
+1. Paper ID: FRAG001
+   Title: ML-assisted beamline optimization at LCLS
+   Page: 1588
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/FRAG001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-FRAG001
+   Abstract: LCLS is currently developing and deploying beamline optimization techniques at their x-ray endstations. This is an increasingly important topic at LCLS as it fully leverages its new high rep-rate superconducting beam. The increased throughput of the LCLS-II era suddenly shifts the performance bottle...
+------------------------------------------------------------
+2. Paper ID: FRAG002
+   Title: Development and experimental validation of a machine learning-based methodology for cyclotron beam control: results from the PSI HIPA facility
+   Page: 1593
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/FRAG002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-FRAG002
+   Abstract: Transmutex SA is developing an accelerator-driven system (ADS) designed to generate clean energy while reducing the lifetime of radioactive waste. Such a subcritical reactor concept requires high reliability and a high degree of accelerator automation to ensure operational effectiveness. To address ...
+------------------------------------------------------------
+3. Paper ID: FRAG004
+   Title: Adaptive model-based reinforcement learning for orbit feedback control in NSLS-II storage ring
+   Page: 1600
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/FRAG004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-FRAG004
+   Abstract: The National Synchrotron Light Source II (NSLS-II) uses a highly stable electron beam to produce high-quality X-ray beams with high brightness and low-emittance synchrotron radiation. The traditional algorithm to stabilize the beam applies singular value decomposition (SVD) on the orbit response mat...
+------------------------------------------------------------

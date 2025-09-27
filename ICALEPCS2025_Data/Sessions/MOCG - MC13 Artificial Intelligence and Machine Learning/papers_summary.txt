@@ -1,0 +1,24 @@
+Session: MOCG - MC13 Artificial Intelligence and Machine Learning
+Session ID: 1232-mocg
+URL: https://meow.elettra.eu/86/session/1232-mocg/index.html
+Scrape time: 2025-09-27 11:16:07
+Paper count: 2
+Available PDFs: 2/2
+================================================================================
+
+1. Paper ID: MOCG004
+   Title: Optimization of the transfer line against collective effects using physics-constrained generative phase space reconstruction
+   Page: 75
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOCG004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOCG004
+   Abstract: Optimization of the transfer line against collective effects such as space charge and coherent synchrotron radiation (CSR) effects is crucial to preserve the beam quality. While simple conventional diagnostic methods provide ensemble averaged beam parameters or limited information of phase space, th...
+------------------------------------------------------------
+2. Paper ID: MOCG005
+   Title: AI-driven autonomous tuning of radioactive ion beams
+   Page: 82
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOCG005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOCG005
+   Abstract: The Californium Rare Isotope Breeder Upgrade (CARIBU) at Argonne National Laboratory is a pivotal facility for studying rare and unstable atomic nuclei, providing radioactive ion beams (RIBs) from the spontaneous fission of Californium-252. Since 2008, CARIBU has significantly impacted nuclear struc...
+------------------------------------------------------------

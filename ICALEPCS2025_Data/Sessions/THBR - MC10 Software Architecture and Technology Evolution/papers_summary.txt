@@ -1,0 +1,56 @@
+Session: THBR - MC10 Software Architecture and Technology Evolution
+Session ID: 1260-thbr
+URL: https://meow.elettra.eu/86/session/1260-thbr/index.html
+Scrape time: 2025-09-27 11:27:30
+Paper count: 6
+Available PDFs: 6/6
+================================================================================
+
+1. Paper ID: THBR001
+   Title: The ELT primary mirror fault detection, isolation, and recovery software
+   Page: 1140
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THBR001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THBR001
+   Abstract: The 39m diameter primary mirror of the ESO Extremely Large Telescope, currently under construction at Cerro Armazones in Chile, is composed of 798 hexagonal segments. Each segment is equipped with several sensors and actuators to measure and adjust its position. The control algorithm uses 24000 I/O ...
+------------------------------------------------------------
+2. Paper ID: THBR002
+   Title: Experimental supervision tools software upgrade on the Laser Megajoule facility
+   Page: 1147
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THBR002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THBR002
+   Abstract: The Laser MegaJoule, a 176-beam laser facility developed by CEA, is located near Bordeaux. It is part of the French Simulation Program, which combines improvement of theoretical models used in various domains of physics and high performance numerical simulation. It is designed to deliver about 1.4 M...
+------------------------------------------------------------
+3. Paper ID: THBR003
+   Title: Evaluating Function-as-a-Service (FaaS) frameworks for the Accelerator Control System
+   Page: 1151
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THBR003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THBR003
+   Abstract: As particle accelerator control systems evolve in complexity and scale, the need for responsive, scalable, and cost-effective computational infrastructure becomes increasingly critical. Function-as-a-Service (FaaS) offers an alternative to traditional monolithic architecture by enabling event-driven...
+------------------------------------------------------------
+4. Paper ID: THBR004
+   Title: EBPFCat - an open source EtherCAT implementation for experimental control
+   Page: 1155
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THBR004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THBR004
+   Abstract: EtherCAT has become a popular communication protocol for controlling equipment in large facilities. Although it is an open standard that can be used on common hardware, commercial solutions on specialized hardware are usually employed. Here we introduce EBPFCat, a fully open-source implementation of...
+------------------------------------------------------------
+5. Paper ID: THBR005
+   Title: Updates on the Karabo control system
+   Page: 1160
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THBR005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THBR005
+   Abstract: Karabo is a SCADA system developed at the European XFEL to facilitate operations in a complex and flexible control environment, and to ingest and process data from diverse sources, including MHz-rate detectors, frequently with tight time correlation requirements. In this contribution an overview of ...
+------------------------------------------------------------
+6. Paper ID: THBR006
+   Title: Towards asynchronous control systems, an asyncio implementation of OPC UA using TANGO green modes
+   Page: 1165
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THBR006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THBR006
+   Abstract: The ALBA Synchrotron (Barcelona, Spain) has been operating as a 3 GeV facility for over 10 years and is now preparing its transition to ALBA II, a fourth-generation light source. As part of this planned upgrade, we are evaluating state-of-the-art technologies that could shape the future of our Tango...
+------------------------------------------------------------

@@ -1,0 +1,656 @@
+Session: WEPD - Posters
+Session ID: 1244-wepd
+URL: https://meow.elettra.eu/86/session/1244-wepd/index.html
+Scrape time: 2025-09-27 11:25:16
+Paper count: 78
+Available PDFs: 37/78
+================================================================================
+
+1. Paper ID: WEPD001
+   Title: Laser Megajoule facility status reportWEMG
+   Page: 001
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD001
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe Laser MegaJoule, a 176-beam laser facility developed by CEA, is located near Bordeaux. It is part of the French Simulation Program, which combines improvement of theoretical models used in various domains of physics and high performa...
+------------------------------------------------------------
+2. Paper ID: WEPD002
+   Title: ATLAS DEMO Inheritance commissioning and performance tesing using SCADA and PLC based automatized procedures
+   Page: 879
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD002
+   Abstract: By the end of 2024, to cope with needs of future ATLAS tracking detector (ITk), surface integration and testing facility at CERN was fully equipped with a new large power and low temperature cooling system nick-named “DEMO Inheritance” based on the 2PACL technique. This paper will discuss implemente...
+------------------------------------------------------------
+3. Paper ID: WEPD003
+   Title: Extension of the SPIRAL
+   Page: 2
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD003
+   Abstract: PLC-based control system for the integration of DESIR and NEWGAIN883The SPIRAL2 heavy ion accelerator is currently undergoing several extension projects under development. In Phase 1+, the DESIR experimental hall will receive very low energy radioactive ion beams from S3 or SPIRAL1. In Phase 1++, a ...
+------------------------------------------------------------
+4. Paper ID: WEPD004
+   Title: First phase of control system for compact Muon Linac at J-PARCWEMG
+   Page: 003
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD004
+   Received: 23 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeA muon linear accelerator (Muon Linac) for the muon g-2/EDM experiment is currently under construction at Japan Proton Accelerator Research Complex (J-PARC). The objective of this project is to accelerate thermal muons (25 meV at 300 K) ...
+------------------------------------------------------------
+5. Paper ID: WEPD005
+   Title: Development of an EPICS-based control system platform for electron beam commissioning at ELI-NP
+   Page: 888
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD005
+   Abstract: The ELI-NP (Extreme Light Infrastructure - Nuclear Physics) gamma beam system employs a 234-742 MeV linear accelerator to generate gamma rays via laser-electron interactions. Accelerator operation requires coordinated control of multiple subsystems (RF, vacuum, magnets, diagnostics). During pre-comm...
+------------------------------------------------------------
+6. Paper ID: WEPD006
+   Title: The EuAPS betatron radiation source control systemWEMG
+   Page: 004
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD006
+   Received: 09 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeEuAPS (EuPRAXIA Advanced Photon Source) is a project carried out in the EuPRAXIA context and financed by the Italian Ministry in the Recovery Europe plan framework. A new advanced betatron radiation source, obtained by exploiting plasma ...
+------------------------------------------------------------
+7. Paper ID: WEPD007
+   Title: Commissioning and operation of vacuum control system for SPES project
+   Page: 892
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD007.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD007
+   Abstract: The SPES (Selective Production of Exotic Species) project aims to create a facility based on particle accelerators to produce radioactive ion beams. The second phase of the project foreseen the transport of the non-reaccelerated radioactive ion beam from the TIS (Target Ion Source) to the low energy...
+------------------------------------------------------------
+8. Paper ID: WEPD008
+   Title: SKA telescope control system in
+   Page: 2025
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD008.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD008
+   Abstract: WEMG002use link to access more material from this paper's primary codeIt is 2025 and the SKA Telescope Control System has come a long way since the start of construction. The outline of the software architecture and some key technology decisions (including the choice of Tango) were made early. To ke...
+------------------------------------------------------------
+9. Paper ID: WEPD009
+   Title: LCLS-II cavity heater controls: design, operation, and accuracyWEMG
+   Page: 005
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD009.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD009
+   Received: 21 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe SLAC National Accelerator Laboratory's upgrade to the LCLS-II, featuring a 4 GeV superconducting linear accelerator with 37 cryomodules and two helium refrigeration systems supporting 4 kW at 2.0 K, represents a significant advanceme...
+------------------------------------------------------------
+10. Paper ID: WEPD010
+   Title: SOLEIL II: enhancing data management and computing for tomorrow’s scienceOperational since
+   Page: 2008
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD010.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD010
+   Abstract: , SOLEIL [1] offers users access to a wide array of experimental techniques through its 29 beamlines, covering a broad energy spectrum from THz to hard X-rays. In response to evolving scientific and societal needs, SOLEIL is undergoing a major upgrade through the SOLEIL II project. This transformati...
+------------------------------------------------------------
+11. Paper ID: WEPD012
+   Title: High voltage waveform monitoring
+   Page: 896
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD012.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD012
+   Abstract: The Advanced Photon Source (APS) recently completed a significant upgrade to its storage ring, replacing all existing components with new ones. One of the newly introduced systems is the waveform monitoring system. This system is a 2U rackmount chassis with 8 ADC inputs, MRF event link and 16 channe...
+------------------------------------------------------------
+12. Paper ID: WEPD013
+   Title: Control and tuning of complex bend magnet for proposed NSLS-II upgradeWEMG
+   Page: 007
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD013.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD013
+   Abstract: use link to access more material from this paper's primary codeThe Complex Bend (CB) is a novel lattice concept proposed for the NSLS-II upgrade, utilizing permanent magnets instead of traditional electromagnets. This innovative design aims to reduce horizontal emittance from 700 pm to 40 pm and inc...
+------------------------------------------------------------
+13. Paper ID: WEPD014
+   Title: Design of an upgraded analog signal digitizer to replace the MADC system at RHIC
+   Page: 899
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD014.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD014
+   Abstract: A new general-purpose analog signal digitizer has been designed and prototyped to serve as an upgrade to the legacy Multiplexed Analog to Digital Converter (MADC) system currently in use around the RHIC accelerator and injector complex at BNL. The new system is a standalone rackmount chassis with an...
+------------------------------------------------------------
+14. Paper ID: WEPD015
+   Title: Modernizing FPGA development using the DESY FPGA firmware frameworkWEMG
+   Page: 009
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD015.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD015
+   Received: 06 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeBrookhaven National Laboratory (BNL) is currently developing new hardware description language (HDL) code and embedded software for the Electron-Ion Collider (EIC) control system. Part of this effort is modernizing the development proces...
+------------------------------------------------------------
+15. Paper ID: WEPD017
+   Title: WREN: A versatile White Rabbit Event Node for CERN’s timing system renovation
+   Page: 902
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD017.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD017
+   Abstract: WREN is a versatile White Rabbit (WR) node developed for CERN's event-based timing system renovation. Thousands of WRENs are expected to be deployed across the entire CERN accelerator complex from 2027 onwards. Equipped with dedicated hardware and gateware, WREN integrates synchronisation in both TA...
+------------------------------------------------------------
+16. Paper ID: WEPD018
+   Title: Open source event timing system at ALS-U
+   Page: 908
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD018.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD018
+   Abstract: The Advanced Light Source Upgrade (ALS-U) is a major upgrade project for the existing light source at Lawrence Berkeley National Laboratory. One of the key challenges of the upgrade is that the new accelerator sections cannot operate at the existing RF frequency. The injector will operate at the cur...
+------------------------------------------------------------
+17. Paper ID: WEPD019
+   Title: Fast archiving for BPM data at ALS-UThe Advanced Light Source Upgrade (ALS-U) is a major upgrade project for the existing light source at the Lawrence Berkeley National Laboratory. There is a growing interest in the community to employ ML/AI methods to use predictive analysis, optimization and error fault analysis. In order to enable those methods, a rich dataset must be available and integrated into the control system. This project aims at collecting, storing and providing methods to retrieve, initially, BPM data from the ALS-U Storage Ring, by using an additional, passive node connected to the Fast Orbit Feedback network. The data rate from just the BPMs alone would be on the order of
+   Page: 1
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD019.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD019
+   Abstract: Gbps (updating at a rate of 10kHz) with the requirement that the system must be able to store the data for 1 week, in a continuous manner, totaling dozens of TB of data. This paper describes a conceptual design and prototype details of the Fast Archiver. The authors are confident that the archiver c...
+------------------------------------------------------------
+18. Paper ID: WEPD020
+   Title: Modernizing hardware and software for LANSCE EVR with FPGA and Real-Time Linux
+   Page: 914
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD020.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD020
+   Abstract: This paper describes the approach to modernizing Los Alamos Neutron Science Center’s (LANSCE) Event Receiver (EVR) by replacing the Micro Research Finland (MRF) EVR with Xilinx UltraScale+ Multi-Processor System on a Chip (MPSoC). The Xilinx UltraScale+ MPSoC architecture has been chosen for this pr...
+------------------------------------------------------------
+19. Paper ID: WEPD021
+   Title: Object oriented industrial I/OWEMG
+   Page: 008
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD021.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD021
+   Received: 09 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeAbstract The Los Alamos Neutron Science Center (LANSCE ) has completed a significant modernization effort, migrating from the legacy RICE control system to an entirely EPICS-based infrastructure. A key enabler of this transition has been...
+------------------------------------------------------------
+20. Paper ID: WEPD022
+   Title: Proton pulse charge calculation algorithm in Beam Power Limiting System at the Spallation Neutron SourceWEMG
+   Page: 010
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD022.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD022
+   Received: 04 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeA proton pulse charge calculation algorithm in the Beam Power Limiting System (BPLS) at the Spallation Neutron Source (SNS) was developed and implemented in an FPGA. The algorithm calculates one-minute running average of the pulse charge...
+------------------------------------------------------------
+21. Paper ID: WEPD023
+   Title: Development status of FPGA-based FOFB system for PLS-II
+   Page: 918
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD023.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD023
+   Abstract: The third-generation synchrotron accelerator Pohang Light Source-II (PLS-II) at Pohang Accelerator Laboratory uses a Fast Orbit Feedback (FOFB) system to maintain beam orbit stability in the storage ring. The FOFB system operates in real time to suppress orbit perturbations in both horizontal and ve...
+------------------------------------------------------------
+22. Paper ID: WEPD024
+   Title: An FPGA-based autoencoder model for real-time RF signal denoising for industrial acceleratorsWEMG
+   Page: 006
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD024.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD024
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeA challenge that industrial particle accelerators face is the high amounts of noise in sensor readings. This noise obscures essential beam diagnostic and operational data, limiting the amount of information that is relayed to machine ope...
+------------------------------------------------------------
+23. Paper ID: WEPD026
+   Title: Modular scientific SCADA suite with Sardana and Taurus – latest developmentsWEMG
+   Page: 017
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD026.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD026
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeSardana* and Taurus\*\* are community-driven, open-source SCADA solutions that have been used for over a decade in scientific facilities, including synchrotrons (ALBA, DESY, MAX IV, SOLARIS) and laser laboratories (MBI-Berlin). Taurus is...
+------------------------------------------------------------
+24. Paper ID: WEPD027
+   Title: EPICS IOC Extension Points: Old, Recent, and Proposed
+   Page: 922
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD027.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD027
+   Abstract: The EPICS Input/Output Controller (IOC) has always been extensible, enabling applications to add functionality without modifying the core software. Since the early EPICS 3.14 releases in 2002 the Core Developers have introduced ten new extension mechanisms that IOC application developers can use in ...
+------------------------------------------------------------
+25. Paper ID: WEPD028
+   Title: Upgrading the ATLAS tune archiving systemWEMG
+   Page: 015
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD028.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD028
+   Received: 22 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe Argonne Tandem Linear Accelerating System (ATLAS) is a U.S. DOE national user facility that delivers stable and radioactive ion beams from hydrogen to uranium for low-energy nuclear physics research [1]. Operators routinely expedite ...
+------------------------------------------------------------
+26. Paper ID: WEPD029
+   Title: Automated sample identification and registration system for the MOGNO beamline at SIRIUS
+   Page: 926
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD029.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD029
+   Abstract: Mogno* is a micro- and nano-tomography beamline at the Brazilian Synchrotron Light Source, SIRIUS. It performs fast tomographies with tender (22 keV, 39 keV) and hard (67 keV) X-rays at resolutions down to 500 nm, supporting classic, 4D (time-resolved), zoom (continuous magnification) and high-throu...
+------------------------------------------------------------
+27. Paper ID: WEPD030
+   Title: Improving performance and reliability of a Python-based EPICS IOC by switching to pyDevSupWEMG
+   Page: 014
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD030.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD030
+   Received: 08 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe power supplies used for FOFB correctors at SIRIUS expose only electrical current values, making it necessary to perform conversions to and from beam kick values. To take advantage of the canonical Python implementation of this conver...
+------------------------------------------------------------
+28. Paper ID: WEPD031
+   Title: epics-in-docker: a small framework for building slim IOC and EPICS tooling container images
+   Page: 931
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD031.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD031
+   Abstract: The SIRIUS accelerators have used containers for IOCs for years, but build definitions and launch scripts were often duplicated, and image sizes could be over 3GB. On the other hand, the SIRIUS beamlines, until recently, used IOCs installed in a shared NFS, which complicated application management, ...
+------------------------------------------------------------
+29. Paper ID: WEPD033
+   Title: The Tango AlarmHandler: advancements in core functionality and tools
+   Page: 937
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD033.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD033
+   Abstract: The AlarmHandler system is a key component for ensuring operational safety and efficiency in complex control systems. Key updates include improved support for array data types within the alarm evaluation logic, enabling more sophisticated and flexible condition definitions directly involving array o...
+------------------------------------------------------------
+30. Paper ID: WEPD034
+   Title: HL-LHC Inner Triplet String controls and software architectureWEMG
+   Page: 018
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD034.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD034
+   Received: 08 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe High Luminosity-Large Hadron Collider (HL-LHC) project at CERN aims to increase the integrated luminosity of the Large Hadron Collider (LHC). As an important milestone of the HL-LHC project, the scope of the Inner Triplet (IT) String...
+------------------------------------------------------------
+31. Paper ID: WEPD035
+   Title: An overview of the FGC
+   Page: 4
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD035.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD035
+   Abstract: – CERN’s new power converter controller942The CERN’s Electrical Power Converters group manages over 5000 power converters, 4000 of which are controlled, monitored, and diagnosed by a few generations of the Function Generator/Controller (FGC) devices. However, the current generation (FGC3) is now fac...
+------------------------------------------------------------
+32. Paper ID: WEPD036
+   Title: Validating VSlib, the voltage source control library used in the FGC
+   Page: 4
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD036.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD036
+   Abstract: at CERN947The fourth generation of power converter control at CERN, known as Function Generator/Controller 4 (FGC4), is currently under development. The chosen hardware is based on a quad-core A53 ARM-architecture CPU within an AMD Zynq UltraScale+ MPSoC System-on-Chip (SoC), where one core is dedic...
+------------------------------------------------------------
+33. Paper ID: WEPD037
+   Title: Implementation and scalability analysis of TSPP for Vacuum FrameworkWEMG
+   Page: 019
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD037.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD037
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeSCADA (Supervisory Control and Data Acquisition) systems traditionally acquire data from PLCs through polling. The Time Stamped Push Protocol (TSPP), on the other hand, enables a PLC to timestamp and push data to the SCADA at its own dis...
+------------------------------------------------------------
+34. Paper ID: WEPD038
+   Title: Enabling high-performance PLC communication through open standards: OPC UA PubSub
+   Page: 952
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD038.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD038
+   Abstract: The growing diversity of PLC models and brands in industrial controls systems is increasing the complexity of the communications at the supervisory (SCADA) and control layers. At CERN, the in-house framework UNICOS-CPC manages this diversity through the integration of proprietary and open communicat...
+------------------------------------------------------------
+35. Paper ID: WEPD039
+   Title: CANModule: a lightweight, vendor-neutral CAN bus abstraction library for simplified integration and diagnostics
+   Page: 957
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD039.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD039
+   Abstract: This paper presents CANModule, an open‑source, cross‑platform library that provides a unified abstraction layer for vendor‑specific Controller Area Network (CAN) bus implementations. It supports ethernet‑CAN gateways from Analytica and Linux’s SocketCAN out of the box, and offers an open architectur...
+------------------------------------------------------------
+36. Paper ID: WEPD040
+   Title: Study of PLC hardware integration within the CERN controls environmentIn view of the consolidation of the LHC Beam Dumping System (LBDS) control planned during CERN Long Shutdown
+   Page: 3
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD040.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD040
+   Abstract: (LS3), a study was conducted to evaluate industrial Ethernet-based protocols to simplify the current multi-fieldbus architecture connecting PLCs and distributed I/O. Initial assessments used the 32-bit PROFINET driver as an alternative communication interface between the Front-End Software Architect...
+------------------------------------------------------------
+37. Paper ID: WEPD041
+   Title: Control system design for the new SMH
+   Page: 16
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD041.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD041
+   Abstract: pulsed current generator in the CERN PS extraction system962The existing direct-drive septum magnet (PE.SMH16), in operation since 1994, is reaching the end of its lifetime under increased extraction frequency and will be replaced by a new eddy-current septum magnet, requiring a redesigned 30 kA pul...
+------------------------------------------------------------
+38. Paper ID: WEPD042
+   Title: Performance characterisation of real-time software in C++. A real-life example of digital camera-based acquisition systems at CERN.
+   Page: 967
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD042.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD042
+   Abstract: The performance of real-time software is critical in accelerator control systems, where precision and reliability are essential. This paper presents a method for performance characterisation of real-time software developed in C++, using a digital camera-based acquisition system at CERN as a case stu...
+------------------------------------------------------------
+39. Paper ID: WEPD043
+   Title: PLC Integrator: A modern tool for PLC-EPICS integration at ESS
+   Page: 972
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD043.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD043
+   Abstract: PLC Integrator is a newly developed tool to integrate PLC based control systems with the EPICS (Experimental Physics and Industrial Control System) framework, replacing the legacy PLC Factory at the European Spallation Source (ESS). PLC Factory depended on the ESS Controls Configuration Database (CC...
+------------------------------------------------------------
+40. Paper ID: WEPD045
+   Title: Physics application software for FRIB: from commissioning to operational excellence
+   Page: 976
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD045.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD045
+   Abstract: The physics application software is a critical part of the FRIB accelerator’s control and beam tuning infrastructure. Development of high-level applications (HLAs) and online modeling tools began well before initial beam commissioning to support early machine setup, diagnostics, and operational read...
+------------------------------------------------------------
+41. Paper ID: WEPD048
+   Title: Control system information exchange based on data modelsWEMG
+   Page: 012
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD048.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD048
+   Received: 06 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeMany control algorithms or optimisation procedures profit from a consistent set of data which is available with a high frequency: e.g. machine learning or automated commissioning. Modern distributed control systems allow combining and pr...
+------------------------------------------------------------
+42. Paper ID: WEPD051
+   Title: Libera instruments integration with control systems
+   Page: 981
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD051.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD051
+   Abstract: Libera instruments have been used with various control systems for several years. In line with the latest security and functionality upgrades, Libera control system interfaces have also been upgraded. EPICS interface in Libera instruments has been upgraded to support the latest EPICS BASE version 7....
+------------------------------------------------------------
+43. Paper ID: WEPD052
+   Title: Design study for integrating EPICS-based control systems with medical treatment apparatus
+   Page: 983
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD052.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD052
+   Abstract: This contribution proposes a design study focused on the future integration between an EPICS-based accelerator control system and a medical treatment environment within the ANTHEM project. As the accelerator subsystems (source, RFQ, MEBT, etc.) evolve toward operational readiness, a conceptual archi...
+------------------------------------------------------------
+44. Paper ID: WEPD053
+   Title: Swarm and bayesian optimization strategies for the PIAVE-ALPI accelerators at LNL
+   Page: 987
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD053.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD053
+   Abstract: The ALPI linear accelerator at the Legnaro National Laboratories serves as the final superconducting stage in a complex chain designed to accelerate heavy ions—from carbon to uranium—for nuclear and applied physics experiments. It also plays a key role in the SPES project, aimed at re-accelerating e...
+------------------------------------------------------------
+45. Paper ID: WEPD055
+   Title: Modernizing legacy Python applications at LCLS
+   Page: 993
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD055.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD055
+   Abstract: Between the start of LCLS in 2009 and Python 2’s end of life status in 2020, many control system tools and user interfaces were created using home-built Python 2 environments. With the end of official support for Python 2 comes a host of maintenance issues for all the legacy applications that surviv...
+------------------------------------------------------------
+46. Paper ID: WEPD056
+   Title: PvPlot: A live software oscilloscope library for accelerator control systems
+   Page: 996
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD056.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD056
+   Abstract: When operating a complex accelerator facility such as the Los Alamos Neutron Science Center (LANSCE), it is often necessary to observe live signal waveforms for various purposes. Traditionally, this has been done using dedicated physical oscilloscopes, whether permanently installed alongside equipme...
+------------------------------------------------------------
+47. Paper ID: WEPD057
+   Title: Overview and current status of the SKA-Low Monitoring, Control and Calibration Subsystem (MCCS)
+   Page: 999
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD057.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD057
+   Abstract: SKA-Low is the low frequency radio telescope currently under construction in Western Australia. At its final extent, it will consist of 512 stations up to 74 km apart, each containing 256 antennas which can be used in different combinations to digitally “point” the telescope. The Monitoring, Control...
+------------------------------------------------------------
+48. Paper ID: WEPD058
+   Title: Sequencer at the European Spallation SourceThe European Spallation Source (ESS) is set to become the world's most powerful neutron source, enabling groundbreaking research across a wide range of scientific disciplines. A key tool used in its operation is the ESS Sequencer — a software tool designed to automate commonly executed high-level Main Control Room procedures required for the facility’s functionality. By using predefined sequences, it improves repeatability and reliability of the processes by minimizing the potential for human error. We will discuss the technical challenges addressed by the ESS Sequencer, including task execution types, architectural design, and system scalability. Additionally, we will highlight recent upgrades and future developments aimed at further enhancing the framework’s capabilities. The implementation of the ESS Sequencer marks a major milestone for the ESS Integrated Control System Software group and is expected to significantly contribute to ESS operations and reduction of time required to deliver neutrons for experiments.A. Gorzawski, D. Spruce  European Spallation SourceM. Celary, L. Zytniak  S
+   Authors: Innovation Sp z o. o. [Ltd.]
+   Page: 2
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD058.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD058
+------------------------------------------------------------
+49. Paper ID: WEPD059
+   Title: AI-powered scientific chatbotWe present the design of a retrieval-augmented generation (RAG) based scientific chatbot, tailored for control room operators at particle accelerators and laser facilities. The chatbot integrates with institutional knowledge bases, including operational manuals, control system documentation, incident logs, and structured machine data, to provide real-time, context-aware responses to operator queries. This tool is designed to support critical operational workflows such as troubleshooting, shift handovers, beamline setup, and safety procedures. By leveraging secure deployment options (e.g. on-premise or cloud environments), it ensures compliance with data governance and cybersecurity policies typical in large-scale research infrastructures. The system reduces cognitive load, improves onboarding of new staff, and enhances efficiency by enabling intuitive natural language access to complex technical knowledge, automatic logs and reports creation, and many other optimizations of daily responsibilities. We will discuss the system architecture, data integration challenges, evaluation with pilot users, and the broader potential of AI assistants in control room environments.L. Zytniak, G. Kowalski  S
+   Authors: Innovation Sp z o. o. [Ltd.]
+   Page: 2
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD059.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD059
+------------------------------------------------------------
+50. Paper ID: WEPD060
+   Title: AI-driven device driver generatorWe present a web-based application that significantly simplifies and accelerates the development of Tango Controls device servers by integrating large language models (LLMs) into the code generation process. The tool allows users to define device attributes, commands, and properties through an intuitive graphical interface, and optionally upload device documentation in PDF format. Using retrieval-augmented generation, the system extracts relevant content from the documentation and generates Python code for Tango device servers, tailored to the specific device functionality. The backend leverages FastAPI and LangChain to interface with various LLMs such as GPT, Claude, and Gemini. Tests on devices like power supplies and teslameters show that the generated code often requires limited manual adjustments. While the application improves development efficiency and accuracy, it also highlights certain limitations, including occasional command mismatches and the need for better retrieval strategies. Future enhancements include automated test code generation, improved document parsing, support for additional programming languages, and integration of open-source models for broader applicability.L. Zytniak, K. Fugiel, K. Klimczyk, S. Kupiecki, T. Madej  S
+   Authors: Innovation Sp z o. o. [Ltd.]
+   Page: 2
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD060.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD060
+------------------------------------------------------------
+51. Paper ID: WEPD061
+   Title: Simplifying cryogenic process control at ESS LINAC through automation: development and integration of an automatic control sequence
+   Page: 1004
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD061.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD061
+   Abstract: This paper presents the Automatic Control Sequence (ACS) developed and implemented to simplify the control of cryogenic processes in the linear accelerator (LINAC) at the European Spallation Source (ESS), which includes 27 cryomodules and 43 valveboxes. The main objectives of the project were to red...
+------------------------------------------------------------
+52. Paper ID: WEPD062
+   Title: Field deployment and iterative enhancement of the dish structure qualification (DiSQ) software for SKA-Mid
+   Page: 1009
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD062.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD062
+   Abstract: As part of the construction of the SKA-Mid telescope in South Africa’s Karoo desert, each of the 133 new mid-frequency radio dish structures, supporting a 15m diameter dish, must undergo a thorough qualification process before they are integrated into the array. To support this work, the SKAO Wombat...
+------------------------------------------------------------
+53. Paper ID: WEPD063
+   Title: A high-precision motion profile data stream pipeline for LCLS-II fast wire scannerWEMG
+   Page: 011
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD063.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD063
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe LCLS-II is the first X-ray Free Electron Laser (XFEL) to utilize continuous-wave superconducting accelerator technology (CW-SCRF), capable of delivering X-ray pulses at repetition rates up to 1 MHz. The LCLS-II fast wire scanner moti...
+------------------------------------------------------------
+54. Paper ID: WEPD064
+   Title: Logging infrastructure for EPICS-based control systems using Loki and Promtail
+   Page: 1014
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD064.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD064
+   Abstract: To support multiple scientific facilities at SLAC, a modern logging system capable of high message throughput and easy record filtering is required. A new logging system deployed at SLAC meets these requirements by blending an existing EPICS logging server with open-source technologies for log stora...
+------------------------------------------------------------
+55. Paper ID: WEPD069
+   Title: Leveraging local large language models for enhanced log analysis: integrating Ollama into electronic and trouble logging systemsWEMR
+   Page: 011
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD069.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD069
+   Received: 04 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeModern systems for electronic log keeping and trouble log management generate vast datasets of issues, events, solutions, and discussions. However, extracting actionable insights from this information remains a challenge without advanced...
+------------------------------------------------------------
+56. Paper ID: WEPD070
+   Title: Image processing with ML for automated tuning of the NASA Space Radiation Laboratory beam lineWEMR
+   Page: 009
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD070.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD070
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeResearch conducted at the NASA Space Radiation Laboratory (NSRL) seeks to increase the safety of space exploration. The NSRL uses beams of heavy ions extracted from Brookhaven's Booster synchrotron to simulate the high-energy cosmic rays...
+------------------------------------------------------------
+57. Paper ID: WEPD072
+   Title: Plans and strategy for edge AI/ML at the Electron-Ion Collider at Brookhaven National LaboratoryWEMR
+   Page: 003
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD072.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD072
+   Received: 06 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeScheduled to begin Operations in 2035, the Electron-Ion Collider (EIC) is being built at Brookhaven National Laboratory (BNL) and will be the only operating particle collider in the United States. It may also be the only large collider b...
+------------------------------------------------------------
+58. Paper ID: WEPD073
+   Title: Using computer vision for online calibration of beam instruments at CERN
+   Page: 1020
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD073.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD073
+   Abstract: Accurate calibration of beam instrumentation is critical for the optimal operation of particle accelerators. This work presents a case study of a beam imaging system at CERN’s Antiproton Decelerator (AD) target, composed of a light-emitting screen interacting with the beam and an observation camera....
+------------------------------------------------------------
+59. Paper ID: WEPD076
+   Title: Geoff: applications and developments at GSI and CERNThe complexity of the CERN and GSI/FAIR accelerator facilities requires a high degree of automation to maximize beam time and performance for physics experiments. GeOFF, the Generic Optimization Framework & Frontend, is an open-source tool developed within the EURO-LABS project by CERN and GSI to streamline access to classical and AI-based optimization methods. It provides standardized interfaces for optimization problems and utility functions to speed up implementation. Plugins are independent packages with their own dependencies, allowing scaling from simple prototypes to complex state machines that communicate with devices in different timing domains. This contribution presents GeOFF’s design, features, and current applications. At GSI, multi-objective Bayesian optimization was applied to SIS
+   Page: 18
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD076.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD076
+   Abstract: multi-turn injection, building a Pareto front from experimental data. At CERN, GeOFF and ML/AI contributed to a record ion beam intensity for the LHC in 2024 through LEIR and SPS optimization. In addition, GeOFF underwent major updates in 2025, aligning it with the latest developments in Python-base...
+------------------------------------------------------------
+60. Paper ID: WEPD077
+   Title: Long short-term memory of recurrent neural network to the analysis of temperature rise on the production target in Hadron Experimental Facility of J-PARC
+   Page: 1030
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD077.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD077
+   Abstract: Hadron Experimental Facility (HEF) is designed to handle intense slow-extraction proton beam from 30-GeV Main Ring (MR) of Japan Proton Accelerator Research Complex (J-PARC). The production target in HEF is operated under severe conditions in which its temperatures periodically vary from 30 to over ...
+------------------------------------------------------------
+61. Paper ID: WEPD083
+   Title: Overview and status of the Machine Learning Data Platform (MLDP) project
+   Page: 1040
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD083.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD083
+   Abstract: The Machine Learning Data Platform (MLDP) is a product providing full-stack support for data science, Artificial Intelligence, and Machine Learning (AI/ML) applications at particle accelerator and large experimental physics facilities. It supports AI/ML applications from front-end, high-speed acquis...
+------------------------------------------------------------
+62. Paper ID: WEPD084
+   Title: Integrated denoising for improved stabilization of RF cavitiesWEMR
+   Page: 008
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD084.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD084
+   Abstract: use link to access more material from this paper's primary codeTypical operational environments for industrial particle accelerators are less controlled than those of research accelerators. This leads to increased levels of noise in electronic systems, including radio frequency (RF) systems, which m...
+------------------------------------------------------------
+63. Paper ID: WEPD085
+   Title: Reinforcement learning for automation of accelerator tuningWEMR
+   Page: 006
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD085.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD085
+   Abstract: use link to access more material from this paper's primary codeFor more than half a decade, RadiaSoft has developed machine learning (ML) solutions to problems of immediate, practical interest in particle accelerator operations. These solutions include machine vision through convolutional neural net...
+------------------------------------------------------------
+64. Paper ID: WEPD086
+   Title: Xopt and Badger: a machine learning ecosystem for real-time accelerator control and optimizationWESV
+   Page: 001
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD086.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD086
+   Received: 18 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeMachine learning (ML)-based black-box optimization algorithms have demonstrated significant improvements in accelerator optimization speed, often by orders of magnitude. However, deploying these algorithms in real-time facility control r...
+------------------------------------------------------------
+65. Paper ID: WEPD087
+   Title: Machine learning–based longitudinal phase space control for X-ray free-electron laserWEMR
+   Page: 005
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD087.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD087
+   Abstract: use link to access more material from this paper's primary codePrecise control of the longitudinal phase space (LPS) in X-ray free-electron laser (XFEL) is critical for optimizing beam qualities and X-ray pulses properties required by the experimental stations. We present results of using machine le...
+------------------------------------------------------------
+66. Paper ID: WEPD088
+   Title: Exploring AI-based models in accelerators: a case study of the SOLARIS synchrotronWEMR
+   Page: 001
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD088.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD088
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe National Synchrotron Radiation Center SOLARIS, third generation light source, is the only synchrotron located in Central-Eastern Europe, in Poland. The SOLARIS Center, with seven fully operational beamlines, serves as a hub for resea...
+------------------------------------------------------------
+67. Paper ID: WEPD089
+   Title: Leveraging AI and ML for assisted experiments, data analysis, and virtual agentsWEMR
+   Page: 002
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD089.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD089
+   Received: 06 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe future of synchrotron beamline operations is poised for a transformative leap with advancements in artificial intelligence (AI) and machine learning (ML). While SOLARIS National Synchrotron Radiation Centre* has yet to integrate thes...
+------------------------------------------------------------
+68. Paper ID: WEPD091
+   Title: Anomaly detection in fast-sampled RF signal dataJefferson Lab recently upgraded data acquisition on legacy cryomodules in CEBAF to increase the sample rate of RF signals from one Hz to
+   Page: 5
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD091.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD091
+   Abstract: kHz. Initial results show that pairing this fast-sampled data with a machine learning algorithm can yield automated detection of anomalies that would have otherwise slipped by unnoticed. These uncaught RF anomalies often result in beam loss trips and a time intensive investigative effort. A major ch...
+------------------------------------------------------------
+69. Paper ID: WEPD092
+   Title: BOLT: beamline operations and learning testbed for EPICS and Bluesky integrationWEMR
+   Page: 014
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD092.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD092
+   Abstract: use link to access more material from this paper's primary codeThe Beamline Operations and Learning Testbed (BOLT) is a portable, cost-effective platform developed at the Advanced Light Source, inspired by a similar device developed at Diamond Light Source, to test experimental control systems witho...
+------------------------------------------------------------
+70. Paper ID: WEPD096
+   Title: APOLLO: a facility-scale differentiable virtual accelerator at Fermilab FAST/IOTA
+   Page: 1050
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD096.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD096
+   Abstract: As the design complexity of modern accelerators grows, there is more interest in using advanced simulations that have fast execution time or yield additional insights like gradients. The FAST/IOTA facility has been working on implementing and experimentally validating an end-to-end digital twin that...
+------------------------------------------------------------
+71. Paper ID: WEPD099
+   Title: Real time calculations of cryogenic He propertiesThe Fermilab PIP-II (proton improvement plan - II) project is being constructed at Fermilab to deliver $
+   Page: 800
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD099.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD099
+   Abstract: \,MeV$ protons of $>1\,MW$ beam power to replace the present LINAC and provide protons to the remainder of the existing accelerator complex. The new LINAC consists of a warm front end, 23 superconducting RF cryomodules, and a beam transfer line to the existing complex. The cryomodules (CMs) are to b...
+------------------------------------------------------------
+72. Paper ID: WEPD100
+   Title: Integrating CODAC in ITER Plant SimulatorWEMR
+   Page: 013
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD100.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD100
+   Received: 06 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe use of Digital Control Systems (DCS) with process simulators for engineering purpose, control system validation, virtual commissioning, or operator training is increasingly demanded in large and increasingly complex industrial projec...
+------------------------------------------------------------
+73. Paper ID: WEPD103
+   Title: Accelerator digital twin development through simulation modeling and MLOps using the LUME ecosystem at SLACWEMR
+   Page: 012
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD103.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD103
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeAccelerator digital twins can enable real-time optimization and predictive control helping streamline complex facility operations and reduce setup time. Machine Learning(ML) models can enhance digital twin capabilities by leveraging prio...
+------------------------------------------------------------
+74. Paper ID: WEPD106
+   Title: Enhancing SIRIUS fast orbit feedback actuators using IIR filters
+   Page: 1054
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD106.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD106
+   Abstract: Studies with the SIRIUS Fast Orbit Feedback (FOFB) system revealed that its power supplies were operating near saturation, which limited the achievable FOFB controller gain. Further analysis identified avoidable noise sources in Beam Position Monitors (BPMs) and adjacent magnet power supplies as the...
+------------------------------------------------------------
+75. Paper ID: WEPD107
+   Title: Designing the High-Dynamic Double Crystal Monochromators (HD-DCM-Lite) control system for fast energy scans and beam sub-nanometer stability at SIRIUSWEMR
+   Page: 017
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD107.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD107
+   Abstract: use link to access more material from this paper's primary codeTwo new High-Dynamic Double Crystal Monochromators (HD-DCM-Lite) have been successfully deployed on the SAPUCAIA (SAXS) and QUATI (quick-EXAFS) beamlines at SIRIUS. Building on previous work, that introduced the dynamic modeling and init...
+------------------------------------------------------------
+76. Paper ID: WEPD109
+   Title: Study design of a model-based controller for time varying delay compensation in a cryogenics process
+   Page: 1057
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD109.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD109
+   Abstract: For the High Luminosity LHC (HL-LHC) project at CERN, a dedicated cryogenic test facility—HL-LHC IT String—is being commissioned. This cryogenic system including a helium refrigerator, a 100 m-long cryogenic distribution line, and a low-pressure pumping system with a cold compressor (CC). A key chal...
+------------------------------------------------------------
+77. Paper ID: WEPD110
+   Title: Scheduler for cooling and ventilation plants: feedback on easy and low cost method for energy savingsWEMR
+   Page: 015
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD110.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD110
+   Received: 06 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeIn industrial engineering, scheduling is a well-established strategy for optimizing resource use and minimizing operational costs. At CERN's Engineering department, the Cooling and Ventilation group has implemented an automatic schedulin...
+------------------------------------------------------------
+78. Paper ID: WEPD115
+   Title: Flexible and advanced control of beam dynamics using optical stochastic coolingOptical stochastic cooling (OSC) is a state-of-the-art beam cooling technology first demonstrated in
+   Page: 2021
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEPD115.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEPD115
+   Abstract: at the IOTA storage ring at Fermilab's FAST facility. A second phase of the research program is planned to run in 2026 and will incorporate an optical amplifier, potentially with turn-by-turn configurability, to enable significantly increased cooling rates and greater operational flexibility. In add...
+------------------------------------------------------------

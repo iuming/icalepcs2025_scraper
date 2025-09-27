@@ -1,0 +1,25 @@
+{
+  "session_info": {
+    "id": "1240-wecg",
+    "name": "WECG - MC12 Software Development and Management Tools",
+    "url": "https://meow.elettra.eu/86/session/1240-wecg/index.html",
+    "prefix": "WECG"
+  },
+  "papers": [
+    {
+      "paper_id": "WECG001",
+      "title": "Behavior tree sequencing and automation framework at LCLS",
+      "authors": [],
+      "institutions": [],
+      "abstract": "BEAMS is a sequencing framework in development at the Linac Coherent Light Source (LCLS) that uses behavior trees to meet diverse automation goals. LCLS is implemented with a distributed array of control systems operating in concert to deliver bright, coherent x-ray lasers to a variety of experimental endstations. The automation systems at these endstations have different goals and maturity levels, which has resulted in a diverse set of sequencing and automation needs. In order to optimize uptime and flexibility, we are leveraging behavior trees as an automation framework. Proven in industry, behavior trees provide a comprehensive, shared no-code language that invested parties can communicate and iterate upon. This system concretizes operator experience in a formalized, version controlled document, and gives system owners a structured way to induce state transformation or react to off nominal events.R. Tang-Kong, J. Cohen, Z. Lentz  Linac Coherent Light Source",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WECG001.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WECG001",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "744",
+      "pdf_available": true
+    }
+  ],
+  "paper_count": 1,
+  "scrape_time": "2025-09-27 11:23:35"
+}

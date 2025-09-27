@@ -1,0 +1,40 @@
+Session: TUAG - MC01 Status Reports
+Session ID: 1247-tuag
+URL: https://meow.elettra.eu/86/session/1247-tuag/index.html
+Scrape time: 2025-09-27 11:17:25
+Paper count: 4
+Available PDFs: 3/4
+================================================================================
+
+1. Paper ID: TUAG001
+   Title: Electron Ion Collider project and control system updates for
+   Page: 2025178
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUAG001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUAG001
+   Abstract: As the Relativistic Heavy Ion Collider (RHIC) completes its final physics run in 2025, design activities for the future Electron Ion Collider (EIC) that will probe the building blocks of nuclear physics for decades to come have made critical advances.  Recent improvements including a new Electron In...
+------------------------------------------------------------
+2. Paper ID: TUAG002
+   Title: The small size telescope control system design of the Cherenkov Telescope Array Observatory
+   Page: 184
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUAG002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUAG002
+   Abstract: The Cherenkov Telescope Array Observatory (CTAO) will include telescopes of three different sizes, the smallest of which are the Small-Sized Telescopes (SSTs). In particular, the SSTs will be installed at the southern site of CTAO, on the Chilean Andes, and will cover the highest energy range of CTA...
+------------------------------------------------------------
+3. Paper ID: TUAG005
+   Title: IFMIF-DONES control systems: general architecture
+   Page: 190
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUAG005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUAG005
+   Abstract: IFMIF-DONES (International Fusion Materials Irradiation Facility DEMO-Oriented NEutron Source) Facility Project is a novel research infrastructure for testing and qualifying structural materials for future fusion reactors under relevant irradiation conditions. The project is implemented through in-k...
+------------------------------------------------------------
+4. Paper ID: TUAG006
+   Title: The new PIP-II super conducting LINAC at Fermilab and its controls statusThe Fermilab Proton Improvement Project II (PIP-II) is building a new Super Conducting Linear Accelerator (SCL) accelerating protons to
+   Page: 800
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUAG006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUAG006
+   Abstract: MeV for injection into the rest of the FNAL beam complex. Key progress since the last status report given at ICALEPCS includes the adoption of modern DevOps practices with continuous integration and GitOps-based deployments, commissioning of EPICS-based systems at the Cryomodule Test Facility, and i...
+------------------------------------------------------------

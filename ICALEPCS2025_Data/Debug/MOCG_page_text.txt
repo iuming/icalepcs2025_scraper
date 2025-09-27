@@ -1,0 +1,82 @@
+
+
+
+
+
+
+
+
+
+        MOCG MC13 Artificial Intelligence and Machine Learning
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ICALEPCS2025 - ProceedingsChicago
+
+
+Home
+        — Session
+        — Classification
+        — Authors 
+Institutes
+        — DOI of Institutes
+        — Keywords
+
+
+
+
+
+
+
+
+
+MOCG
+
+
+                -
+            
+
+                MOCG MC13 Artificial Intelligence and Machine Learning
+            
+
+                22 Sep 2025, 14:00 -
+                15:30
+            
+
+
+            Chair: Mike Fedorov (Lawrence Livermore National Laboratory)
+        
+
+FRAG003Automation of sample alignment for neutron scattering experimentsNeutron scattering experiments are a critical tool for the exploration of molecular structure in compounds. The TOPAZ single crystal diffractometer at the Spallation Neutron Source and the Powder Diffractometer at the High Flux Isotope Reactor study these samples by illuminating them with different energy neutron beams and recording the scattered neutrons. Aligning and maintaining the alignment of the sample during an experiment is key to ensuring high quality data are collected. At present this process is performed manually by beamline scientists. RadiaSoft in collaboration with the beamline scientists and engineers at ORNL has developed a machine learning based alignment software automating this process. We utilize a fully-connected convolutional neural network configured in a U-net architecture to identify the sample center of mass. We then move the sample using a custom python-based EPICS IOC interfaced with the motors. In this poster we provide an overview of our machine learning tools and show our results aligning samples at ORNL.J. Edelen, C. Hall, J. Einstein-Curtis  RadiaSoft (United States)B. Krishna, C. Hoffmann, S. Calder  Oak Ridge National LaboratoryCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+MOCG001Experience integrating online modeling / adaptive digital twin infrastructure and ML-based tuning for accelerator control at SLACSLAC and collaborators are developing infrastructure and algorithms for deploying online physics models and combining them with machine learning (ML) models and ML-based feedback from its running accelerators. These models predict details of the beam phase space distribution, include nonlinear collective effects, and leverage high performance computing and ML-based acceleration of simulations to enable execution in reasonable times for control room use. By enabling accelerator system models to be adapted over time and increasing the speed of model execution, these system models can provide useful information for both human-driven and automated tuning. System models such as these are sometimes called "digital twins", which are distinguished from offline models by the bi-directional flow of information with the real system. We have also been leveraging these system models to speed up accelerator tuning, by providing initial guesses of settings (i.e. "warm starts") and physics information to speed up ML-based tuning. For example, we have used these models to provide priors for Bayesian optimization and training platforms for reinforcement learning. Here, we give and overview of these developments, our deployment experience, and applications at LCLS, LCLS-II, and FACET-II, with a focus on emittance tuning, FEL pulse intensity tuning, and phase space shaping. We also discuss ongoing collaborations with LBNL, JLAB, FNAL, and BNL in this space.A. Edelen, C. Bisegni, E. Williams, G. Bhardwaj, J. Bellister, L. Lewis, R. Roussel, S. Miskovich  SLAC National Accelerator LaboratoryJ. Blashke, R. Lehe, R. Jambunathan  Lawrence Berkeley National LaboratoryCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+MOCG002Neural network-based model predictive control for energy efficient HVAC systems for CERN accelerators69In times of concern over the environmental impact of high-energy physics organizations, our research in CERN's Cooling and Ventilation group in the Engineering department investigates energy-saving strategies for heating, ventilation, and air conditioning (HVAC) systems. Widely used in both residential and industrial settings, HVAC systems contribute up to 40% of residential and 70% of industrial consumption, making their optimization a global concern. At CERN, cooling and ventilation systems are used to ensure appropriate temperature and humidity conditions in the accelerator complex. Together with general water-cooling systems, these systems account for up to 12% of total electricity consumption of CERN’s flagship accelerator. Despite their energy intensity, these systems are typically managed by classical controllers, which are reliable for temperature and humidity regulation but not optimal in terms of energy efficiency. This study aims to quantify the potential energy savings in HVAC systems using model predictive control (MPC), an advanced control strategy that incorporates behaviour prediction and external data, such as weather forecast. In a quest for a reproducible solution that can be easily adapted to different HVAC plants, the digital twin is built using physics-informed neural networks, following recent advances in academic research.N. Bunijevac, D. Monteiro  European Organization for Nuclear ResearchPaper: MOCG002DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-MOCG002About:  Received: 06 Sep 2025 — Revised: 20 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+MOCG004Optimization of the transfer line against collective effects using physics-constrained generative phase space reconstruction75Optimization of the transfer line against collective effects such as space charge and coherent synchrotron radiation (CSR) effects is crucial to preserve the beam quality. While simple conventional diagnostic methods provide ensemble averaged beam parameters or limited information of phase space, they are still limited in obtaining precise, complete 6-dimensional phase space with all the correlations due to hardware and dedicated time requirements. A generative phase space reconstruction method (GPSR) has been developed as a robust diagnostic framework that reconstructs complete 6-dimensional phase space. Here we show a physics-constrained GPSR model that incorporates known physical parameters, such as RMS beam sizes and emittances, as constraints. We performed simulated demonstrations at the Pohang Accelerator Laboratory X-ray Free Electron Laser facility that the Physics-informed GPSR can be performed for complete 6-dimensional phase space. Furthermore, by using the reconstructed phase space, we performed non-differentiable particle tracking simulations to investigate the phase space evolution against the space charge and CSR along the bunch compressor. We present the trend of predicted CSR-induced emittance growth, which closely matches the ground truth.S. Kim, K. Gyujin, H. Yang  Pohang Accelerator LaboratoryR. Roussel, A. Edelen  SLAC National Accelerator LaboratoryJ. Gonzalez-Aguilera  University of ChicagoPaper: MOCG004DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-MOCG004About:  Received: 05 Sep 2025 — Revised: 23 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+MOCG005AI-driven autonomous tuning of radioactive ion beams82The Californium Rare Isotope Breeder Upgrade (CARIBU) at Argonne National Laboratory is a pivotal facility for studying rare and unstable atomic nuclei, providing radioactive ion beams (RIBs) from the spontaneous fission of Californium-252. Since 2008, CARIBU has significantly impacted nuclear structure studies, nuclear astrophysics research, and national security applications. However, the traditional extraction and transport of these beams have relied on expert-driven tuning methods, which are time-consuming and involve manually optimizing hundreds of parameters, thus hindering operational efficiency and scientific output. To address these challenges, a novel system utilizing Artificial Intelligence (AI) has been introduced at CARIBU to automate the beam delivery process. This system employs machine-learning techniques, specifically Bayesian Optimization, to autonomously tune each section of the beam line. Live tests have shown that the AI-driven system can achieve transport efficiency and delivery times on par with experienced experts. Extending this methodology to other RIB facilities globally promises to significantly enhance the field by improving operational efficiency and accelerating research in nuclear physics and related areas. This integration of AI-driven systems represents a significant step towards autonomous scientific discovery.S. Lopez-Caceres, D. Santiago-Gonzalez  Argonne National LaboratoryPaper: MOCG005DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-MOCG005About:  Received: 05 Sep 2025 — Revised: 23 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+MOCG007Data-driven models for virtual diagnostics and controlMachine learning methods have been increasingly used to model complex physical processes that are difficult to address with traditional approaches, especially when these processes exhibit temporal dynamics or require real-time implementation. The linear accelerator (LINAC) at the LANSCE facility is one such system. While a high-resolution simulation tool, HPSim, exists, the complexity and high computational costs of the simulation, combined with the spatiotemporal variability of the LINAC and limited diagnostic measurements, creates challenges for real-time operation. These challenges can be mitigated by developing fast surrogate machine learning models to provide virtual diagnostics and enable control. However, the highly expressive nature of machine learning models often results in opaque representations, complicating their use in control applications. Control design and tuning are significantly simplified when the system dynamics are captured by a more interpretable, parsimonious model. This study seeks to harness the power of machine learning while applying traditional system identification techniques to develop models that are both effective for control and computationally efficient.B. Ratto, A. Scheinker  Los Alamos National LaboratoryCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+
+
+

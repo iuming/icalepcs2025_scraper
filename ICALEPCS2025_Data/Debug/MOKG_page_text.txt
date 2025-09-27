@@ -1,0 +1,67 @@
+
+
+
+
+
+
+
+
+
+        MOKG Keynote
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ICALEPCS2025 - ProceedingsChicago
+
+
+Home
+        — Session
+        — Classification
+        — Authors 
+Institutes
+        — DOI of Institutes
+        — Keywords
+
+
+
+
+
+
+
+
+
+MOKG
+
+
+                -
+            
+
+                MOKG Keynote
+            
+
+                22 Sep 2025, 09:00 -
+                09:30
+            
+
+
+            Chair: Joseph Sullivan (Argonne National Laboratory)
+        
+
+MOKG001Advanced Photon Source Upgrade: Commissioning, Initial Science, and Controls ChallengesThe Advanced Photon Source (APS) recently underwent an upgrade to a 4th generation synchrotron x-ray source greatly reducing the natural emittance of the storage-ring. Reduced emittance produces much smaller and more parallel x-ray beams (higher brilliance), that provide new capabilities for understanding materials at nanometer length-scales or exploring the time-evolution of systems orders-of-magnitude faster than was previously possible. This talk will detail the APS’s recent experience with building and commissioning the new accelerator, beamlines, and instruments, and will highlight some of the specific challenges for controls systems at 4th generation synchrotron sources such as the APS.J. Lang  Argonne National LaboratoryCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+
+
+

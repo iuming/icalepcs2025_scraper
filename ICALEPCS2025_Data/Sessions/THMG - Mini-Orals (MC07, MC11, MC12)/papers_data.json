@@ -1,0 +1,142 @@
+{
+  "session_info": {
+    "id": "1263-thmg",
+    "name": "THMG - Mini-Orals (MC07, MC11, MC12)",
+    "url": "https://meow.elettra.eu/86/session/1263-thmg/index.html",
+    "prefix": "THMG"
+  },
+  "papers": [
+    {
+      "paper_id": "THMG001",
+      "title": "Access Control Interlock System Upgrade at ANL/APS",
+      "authors": [],
+      "institutions": [],
+      "abstract": "This presentation will describe recent hardware & software updates to the Access Control Interlock System of the Advanced Photon Source at Argonne National Laboratory. Topics of interest will include replacement of outdated PLC hardware, updating EPICS software (deploying Microsoft Excel to build EPICS databases), and replacing outmoded control displays.J. Stevens  Argonne National Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THMG001.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG001",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1219",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THMG002",
+      "title": "The novel and robust design of fast protection system for CSNS-II",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The high reliability of the fast protection system(FPS) is crucial for the efficient operation of the entire large-scale scientific facility of Chinese Spallation Neutron Source(CSNS). The construction of the CSNS-II began nearly two years ago. In this new phase, an advanced linear superconducting section is scheduled to be introduced. To prevent operational accidents, such as \"temperature rise loss caused by beam loss in the superconducting section,\" it is necessary to enhance the existing fast protection mechanisms. Based on the characteristics of the interlocking requirement, we plan to implement a hardware architecture comprising \"high-performance FPGA + Rocket IO + ATCA.\" While maintaining the core function of the FPS for CSNS, we will develop the transmission link and protection strategy by integrating the beam loss monitor (BLM) and differential beam current monitor (D-BCM). The whole response time of the FPS for CSNS-II should not exceed 8 microseconds, accounting for the fiber optic transmission delay, hardware circuit delay, interlocking logic processing, and so on. It is worth to focus on that a highly available, reliable, efficient, and fast protection should be to ensure the CSNS II accelerator operates stably and safely in the long term.P. Zhu, J. Tian, K. Xue, L. Zeng, L. Wang, M. Li, N. PENG, R. Yang, S. Cheng, X. Lu, X. Wu, Y. HE, Y. Zhang, Z. ZHANG  Institute of High Energy Physics",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THMG002.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG002",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1223",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THMG003",
+      "title": "The control and safety system for the JULIC neutron platform target stationFor the future high current accelerator-driven neutron source HBS (High Brilliance Neutron Source) at Forschungszentrum Jülich, a prototype for a target station has been developed, which was operated successfully at the JULIC neutron platform and will be relocated to the ARGITU accelerator at ESS Bilbao, in future. A major safety-related feature of the target station is the automatic motorized opening of the shielding gate, which potentially could expose humans to radiation or crushing risks. Based on a risk assessment according to EN ISO",
+      "authors": [],
+      "institutions": [],
+      "abstract": ", a safety system hast been designed that fulfills the requirements of the European machinery directive, which is necessary for CE marking. The safety system relies on safety edges, enabling switches, emergency stop switches and an interface to the personal safety system of the accelerator. The functional safety achieving PL d according to EN ISO 13849 has been implemented with a Siemens S7-1500 safety PLC, which is integrated into an overall control system based on TANGO and NICOS.H. Kleines, A. Steffens, A. Möller, D. Marschall, F. Palm, F. Suxdorf, J. Voigt, P. Zakalek, P. Kämmerling, R. Hanslik, S. Kleefisch, T. Gutberlet, U. Rücker, Y. Beßler  Forschungszentrum Jülich",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THMG003.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG003",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "12100",
+      "pdf_available": false
+    },
+    {
+      "paper_id": "THMG004",
+      "title": "ESS accelerator personnel safety system journey towards steady state operation",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The European Spallation Source (ESS) Accelerator Personnel Safety System (ACC PSS) journey towards steady state operation has been a remarkable experience. ACC PSS serves the safety interlock and access control functionalities for the Linac. The safety interlock mitigates various hazards (ionising radiation, high voltage) associated with the proton beam operation and RF equipment. The access control is achieved by implementing an integrated access management, where a Personal Access Station (PAS) is merged with a Physical Access Control System (PACS), allowing fully automated passage. Thorough verification and validation have been performed to attain seamless operation. This paper provides lessons learned and investigations throughout the ESS ACC PSS commissioning journey.V. Harahap  European Spallation Source",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THMG004.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG004",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1227",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THMG006",
+      "title": "Design and performance of the SNS credited beam power limit system",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The US Spallation Neutron Source (SNS) is the world’s most powerful pulsed spallation neutron source. The recently completed Proton Power Upgrade (PPU) project doubles the available average beam power from 1.4 to 2.8 MW. However, 0.8 MW of that is intended for a future second target station (STS), which is in the preliminary design phase. The mercury based first target station (FTS) has a safety design basis limit of 2.0 MW, thus a precision credited safety system is needed to ensure the proton beam power cannot exceed this limit. The Beam Power Limit System (BPLS) is a novel FPGA/PLC based safety credited instrument that measures beam energy and charge to calculate beam power and will shut off the proton beam if the power exceeds 2MW + 10% for a specified period of time. This paper will discuss the design challenges and operational performance of the BPLS as a credited system.K. Mahoney, A. Aher, T. Allison, P. Bong, M. Bobrek, C. Deibele, N. Evans, K. Kasemir, C. Michaelides  Oak Ridge National Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THMG006.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG006",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1230",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THMG007",
+      "title": "Logging a new era at the APS using BELY",
+      "authors": [],
+      "institutions": [],
+      "abstract": "As the “Dark Year” of Advanced Photon Source Upgrade (APS-U) concludes, a new logbook is essential to document the process of bringing the facility back online. The Best Electronic Logbook Yet (BELY) has been developed and deployed as a solution to fulfill this requirement. This paper dives into the development process and technologies used to create BELY. Additionally, it will explore the features BELY provides to address all of its operational requirements. One of the significant strengths of BELY is its broad adoption across the APS, driven by its well-organized structure. The widespread use at the APS significantly enhances communication between teams responsible for maintaining the machine, ensuring that information is easily accessible, and collaboration is seamless. Furthermore, the paper discusses various uses of BELY. Finally, it presents ideas for the future development and enhancement of BELY.D. Jarosz  Argonne National Laboratory, Advanced Photon SourceE. Chandler, G. Shen, L. Xiao, N. Arnold, S. Veseli  Argonne National Laboratory, Advanced Photon Source, Advanced Photon Source; Argonne National Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THMG007.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG007",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1234",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THMG011",
+      "title": "Enhancing user experience through GUIs and helper routines at MOGNO, the micro and nano tomography beamline at SIRIUS",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Since its inception at the first Brazilian synchrotron (UVX), the tomography beamline group has been concerned with the beamline’s usability, recognizing that beamline operation can be a significant challenge for users. This has been carried forward to Mogno* (micro and nano tomography beamline at SIRIUS), being one of the cornerstones for user side software development, aimed at a diverse user pool that encompasses researchers from various fields and employing a range of tomography techniques (e.g., classic, phase contrast, zoom, and in-situ 4D). To effectively support this heterogeneity of users and techniques, the development of Mogno's operation software stack focused on three key objectives: providing an easy-to-use set of tools, enabling user experiments; ensuring a smooth learning curve for new and experienced users; and enable the beamline’s staff to efficiently prepare it for experiments. The resulting software stack is composed of a set of libraries and helper scripts built with Python (e.g. making sample alignment easier), that are run from GUIs (Graphical User Interfaces), developed with PyQt and PyDM. More recently, new possibilities for improving user experience are being explored, using web applications, which can lead to more accessible beamline experiment information.L. Campoi, B. Vasco de Paula Carlos, G. Ruiz Costa, L. Pinho Vecina, N. Lopes Archilha  Brazilian Synchrotron Light Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THMG011.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG011",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1244",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THMG012",
+      "title": "A multi-level monitoring interface for the SKA Central Signal Processor using the Taranta synoptic view",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Graphical user interfaces (GUIs) play a critical role in the operation and maintenance of large-scale distributed control systems. In this work, we present a synoptic-based visualization for the Central Signal Processor (CSP) of the SKA (Square Kilometre Array) telescope, developed using Taranta, a web-based visualization tool for TANGO systems. The synoptic view provides an intuitive, multi-level representation of CSP, from the upper-level control managed by CSP.LMC down to individual data processing subsystems, including CBF, PSS, and PST devices. The synoptic diagrams are created using Inkscape and exported as SVG files, enabling flexible and straightforward integration with Taranta. A key focus of this work is the collaboration between different subsystem teams, which was essential to accurately model and visualize the full CSP hierarchy. We also define a strategy to validate the effectiveness and the usability of the GUI, ensuring it delivers tangible value in improving the monitoring and troubleshooting capabilities of complex control systems such as SKA.G. Marotta  Arcetri Astrophysical Observatory, INAF - OAA (Arcetri Astropysical Observatory)V. Alberti  INAF - OATs (Astronomycal Observatory of Trieste)M. Canzari  INAF - OAAb (Abruzzo Astronomycal Observatory), National Institute for AstrophysicsG. Brajnik  University of Udine, IDS Srl, IDS Srl; University of UdineE. Giani, C. Baffa  INAF - OAA (Arcetri Astropysical Observatory)",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THMG012.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG012",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1250",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THMG013",
+      "title": "myLog: A modern, integrated logbook for scientific collaboration at European XFEL",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Scientific experiments at large-scale research facilities require flexible and collaborative tools to document, discuss, and track experimental progress. We introduce myLog*, a new logbook solution developed at European XFEL after four years of iterative prototyping and user engagement. Designed to meet the evolving needs of scientists and support teams, myLog offers a user-friendly interface built on a robust architecture. It leverages Zulip** for threaded, real-time communication and uses the facility’s metadata catalogue, myMdC***, to orchestrate and support users adoption of new workflows and enriched interfaces and GUI****. This integration enables seamless connection between discussions, control system events, experiment datasets metadata and data analysis artifacts. myLog emphasizes user-centric organization. Experiment groups can define how information and notifications are structured, while Principal Investigators retain full control over access permissions. Real-time integration with the Control System allows automatic logging of key events, complemented by manual entries when needed. Importantly, myLog respects data governance by enforcing embargo policies, ensuring sensitive information is managed appropriately. By combining communication, metadata, and automation in a single platform, myLog provides a modern, scalable approach to scientific logging and collaboration. We aim to present the solution overview and its integration into the facility infrastructure.L. Maia, B. Vanganuru, D. Goeries, F. Dall'Antonia, G. Previtali, I. Derevianko, J. Malka, J. Szuba, K. Wrona, L. Gelisio, M. Manetti, N. Anakkappalla, P. Schmidt, S. Hauf, T. Fedrizzi, T. Michelat, V. Singh  European X-Ray Free-Electron Laser",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THMG013.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG013",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1255",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THMG014",
+      "title": "An Agile/XP software development process for modernizing the accelerator control system at Fermilab",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Fermilab is undergoing the most ambitious upgrade to its accelerator control system of the 21st century. As part of the ACORN project, hundreds of legacy control system applications written in C/C++ will be re-imagined and developed from the ground up. In addition, applications to support Fermilab’s new super-conducting linear accelerator are already under construction. To manage the development of modern controls applications, the Controls department has adopted an Agile software development process based on eXtreme Programming. In this paper we will describe our process and detail our experience applying it to the development of two case studies.J. Diamond  Fermi National Accelerator Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THMG014.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG014",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1261",
+      "pdf_available": true
+    }
+  ],
+  "paper_count": 10,
+  "scrape_time": "2025-09-27 11:28:13"
+}

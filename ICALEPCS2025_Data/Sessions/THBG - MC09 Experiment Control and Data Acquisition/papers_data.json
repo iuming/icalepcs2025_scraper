@@ -1,0 +1,90 @@
+{
+  "session_info": {
+    "id": "1259-thbg",
+    "name": "THBG - MC09 Experiment Control and Data Acquisition",
+    "url": "https://meow.elettra.eu/86/session/1259-thbg/index.html",
+    "prefix": "THBG"
+  },
+  "papers": [
+    {
+      "paper_id": "THBG001",
+      "title": "ESRF's software strategy for high-throughput detectors: parallel and scalable data acquisition with real-time processing.",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The ESRF EBS upgrade dramatically increased the X-ray photon flux for the beamlines, thereby opening up new experimental opportunities but also requiring faster and more advanced 2D detectors. At ESRF, detectors are integrated to LIMA, a framework that provides unified control and acquisition Tango APIs for our control software, BLISS. To meet the challenges of new 2D detectors, a comprehensive data strategy has been developed. This includes a redesigned data acquisition framework, LIMA2, which aims to support an increasing data throughput with a scalable design, facilitate online data reduction (ODR) tasks and provide data access for Online Data Analysis (ODA) software. In addition, new detectors introduce new data models, such a multi-band, sparse, sub-byte or event-based data which need to be handled appropriately. In the framework of our data strategy, we give an update on the recent developments of the LIMA2 project components: the core library architecture and the hardware plug-ins for Dectris, Rigaku XSPA-1M, ESRF Smartpix detectors. We also showcase the processing plugin model illustrated by the serial macro-crystallography (SMX), photon correlation spectroscopy (XPCS) techniques. We demonstrate LIMA2's new capabilities with real-world applications on ID10 and ID15a/b and present the results. We conclude with our vision on future data models and their integration with the control, visualisation and processing softwares.M. Dubouchet, A. Homs Puron, L. Claustre, S. Debionne, V. Rey Bakaikoa  European Synchrotron Radiation Facility",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THBG001.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THBG001",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1116",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THBG002",
+      "title": "FELIX, the ATLAS readout system: from LHC Run",
+      "authors": [],
+      "institutions": [],
+      "abstract": "to Run 41122After being successfully deployed to read out a subset of the ATLAS detectors during LHC Run 3 (2022-2026), FELIX will serve all ATLAS detectors in LHC Run 4 (2030-2033). FELIX is a router between custom serial links from front-end ASICs and FPGAs to data collection and processing components via a commodity switched network. FELIX is also capable of fixed-latency forwarding the LHC clock, trigger accepts, and resets received from the TTC (Timing, Trigger and Control) system to front-end electronics. FELIX uses FPGA-based PCIe I/O cards installed in commodity servers. To cope with the increased data rate expected after the major upgrade to the LHC and the detector in between runs, the FLX712 Run 3 PCIe Gen3x16 card, based on an AMD Kintex Ultrascale XCKU115 FPGA, will be replaced with the FLX155, a bifurcated 2x PCIe Gen5x8 card equipped with an AMD Versal Premium VP1552 FPGA/SoC. Firmware installed on the FPGA and software running on the FELIX server are also being upgraded to handle the increased data rate.R. Luz  Argonne National Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THBG002.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THBG002",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "3",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THBG003",
+      "title": "Comparison of distributed DAQ software frameworks for the high-throughput TUPI detectorTimepix-based Ultra-fast Photon Imaging (TUPI) is a photon-counting hybrid detector family proposed to fulfill the requirements of ORION's (Brazil's planned BSL-",
+      "authors": [],
+      "institutions": [],
+      "abstract": "laboratory) tender and hard X-rays beamlines. The first detector model is planned to use an arrangement of 3x3 Timepix4 ASICs to provide 1344x1536 pixel images (55 μm pixel pitch) at 16-bit dynamic range, with expected acquisition rates up to 4kHz in frame-based mode. However, the hardware can reach up to 44kHz, and other chip arrangements are possible in the future, so a future-proof software solution is being sought after among currently available open-source Data Acquisition (DAQ) software frameworks, such as LImA2, Odin and AreaDetector. A distributed DAQ system could simplify server hardware requirements, given that a 3x3 ASIC array acquiring at maximum frame rate requires 144 dedicated 10.24Gbps links, which can be spread across as many hardware units as needed. Furthermore, the decentralized software architecture can help in performance sensitive tasks like file-saving, enabling it to keep up with the detector rates. This work aims to compare available frameworks considering multiple aspects, such as performance, ergonomics (i.e. developer experience and deployment procedure) and control system integration (EPICS, in our case). The suitability of the frameworks for online processing and distributed acquisition will also be compared, as current and future challenges might make these features compulsory.H. da Fonseca Simões, G. de Souza dos Reis, É. Nogueira Rolim, D. Tavares  Brazilian Synchrotron Light LaboratoryA. de Souza Oliveira, J. POLLI  Brazilian Center for Research in Energy and Materials",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THBG003.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THBG003",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "4",
+      "pdf_available": false
+    },
+    {
+      "paper_id": "THBG004",
+      "title": "The Karabo middlelayer API and motion control systems at European XFEL",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Karabo is a device-based distributed control system toolkit used to implement the control and data acquisition systems of European XFEL. A feature of Karabo is its middlelayer (MDL) API - a powerful, flexible and easy-to-use asynchronous Python API which can be used to implement Karabo devices. Such devices may interface hardware directly, or they may communicate with other Karabo devices to provide coordination between them or derive functionality from them. Lightweight middlelayer devices, called macros, allow routines for coordinating or monitoring Karabo devices to be quickly created. A command-line interface using the MDL API is provided by the iKarabo utility. In this contribution an overview of the Karabo middlelayer is given, presenting key parts of the API, and macros and iKarabo are introduced. Examples of MDL devices are presented, with an emphasis on motion systems. A framework for multi-axis motion, virtual motor base, and the scan tool, Karabacon, are described. The Karabo MDL API is compared to EPICS solutions, including pythonSoftIOC and asyn, and to BlueSky.D. Hickin, N. Anakkappalla, V. Bondar, R. Costa, W. Ehsan, S. Esenov, R. Fabbri, G. Flucke, A. García-Tabarés Valdivieso, G. Giovanetti, D. Goeries, S. Hauf, I. Karpics, A. Klimovskaia, A. Nasri, A. Parenti, A. Samadli, H. Santos, M. Sharon, F. Sohn, J. Vazquez-Garcia, M. Teichmann  European X-Ray Free-Electron Laser",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THBG004.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THBG004",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1127",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THBG005",
+      "title": "hklpy",
+      "authors": [],
+      "institutions": [],
+      "abstract": "- 2nd generation Bluesky diffractometer controlsBluesky (1) enables experimental science at the lab-bench or facility scale. Diffractometers are specialized devices to probe the crystallography of a sample. A new Python package, hklpy2 (2), provides practical use of diffractometers, interfacing an underlying support library (such as Hkl from Synchrotron SOLEIL) with Bluesky as a PseudoPositioner (operates in both crystallographic axes and rotational axes). User-requested features have been designed into hklpy2 such as custom names for any of the rotational axes, access to different computational engines of the support library, choice of support libraries, simple ways to save and restore configuration. It's easy to create a simulator or connect to a motored diffractometer for any geometry provided by the underlying support libraries.P. Jemian  Advanced Photon Source",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THBG005.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THBG005",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "2",
+      "pdf_available": false
+    },
+    {
+      "paper_id": "THBG006",
+      "title": "Enhancing efficiency in high-resolution",
+      "authors": [],
+      "institutions": [],
+      "abstract": "D mapping: arbitrary geometry scanning for µXRD/SAXS and µXRF at MAX IV1135Advanced materials exhibit complex hierarchical architectures across multiple length scales, characterized by spatially heterogeneous chemical element distributions. Comprehensive understanding of such materials necessitates high-resolution mapping of both structural and elemental compositions. Two-dimensional micro X-ray diffraction/small-angle X-ray scattering (µXRD/SAXS) and micro X-ray fluorescence (µXRF) are well-suited for this purpose. Existing continuous scanning methods at MAX IV enable efficient mapping over large sample areas but are constrained to rectangular scan geometries. This limitation leads to inefficiencies when targeting arbitrarily shaped regions of interest, resulting in prolonged scan times due to the inclusion of irrelevant surrounding areas. To address this limitation and enhance scanning efficiency, we present a new arbitrary-geometry scanning solution utilizing a time-resolved hardware synchronization system. This advancement enables users to define and scan custom-shaped areas aligned with specific experimental demands, based on the probing technique rather than relying on optically visible boundaries. Preliminary tests at the DanMAX beamline demonstrate that the reduction in scan time is proportional to the decrease in sample area relative to the original rectangular scan region, thereby significantly enhancing the efficiency of high-resolution structural and compositional mapping workflows. Keywords: 2D mapping, Sardana, µXRD/SAXS, µXRFY. Li, A. Joubert, D. Egorov, L. Zhu, M. Lindberg  MAX IV LaboratoryF. Holm Gjørup  Aarhus UniversityI. Kantor  Technical University of Denmark",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THBG006.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THBG006",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "2",
+      "pdf_available": true
+    }
+  ],
+  "paper_count": 6,
+  "scrape_time": "2025-09-27 11:27:18"
+}

@@ -1,0 +1,88 @@
+Session: WEMR - Mini-Orals (MC13, MC14, MC15)
+Session ID: 1243-wemr
+URL: https://meow.elettra.eu/86/session/1243-wemr/index.html
+Scrape time: 2025-09-27 11:24:33
+Paper count: 10
+Available PDFs: 8/10
+================================================================================
+
+1. Paper ID: WEMR001
+   Title: Exploring AI-based models in accelerators: a case study of the SOLARIS synchrotron
+   Page: 842
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMR001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR001
+   Abstract: The National Synchrotron Radiation Center SOLARIS, third generation light source, is the only synchrotron located in Central-Eastern Europe, in Poland. The SOLARIS Center, with seven fully operational beamlines, serves as a hub for research across a diverse range of disciplines. The most important a...
+------------------------------------------------------------
+2. Paper ID: WEMR002
+   Title: Leveraging AI and ML for assisted experiments, data analysis, and virtual agents
+   Page: 846
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMR002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR002
+   Abstract: The future of synchrotron beamline operations is poised for a transformative leap with advancements in artificial intelligence (AI) and machine learning (ML). While SOLARIS National Synchrotron Radiation Centre* has yet to integrate these technologies, their potential to revolutionize experiments, d...
+------------------------------------------------------------
+3. Paper ID: WEMR003
+   Title: Plans and strategy for edge AI/ML at the Electron-Ion Collider at Brookhaven National Laboratory
+   Page: 849
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMR003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR003
+   Abstract: Scheduled to begin Operations in 2035, the Electron-Ion Collider (EIC) is being built at Brookhaven National Laboratory (BNL) and will be the only operating particle collider in the United States. It may also be the only large collider built in the world in the next 20-30 years, during the “Age of A...
+------------------------------------------------------------
+4. Paper ID: WEMR007
+   Title: Design of an intelligent inspection system for particle accelerator facilities
+   Page: 854
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMR007.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR007
+   Abstract: Aiming at the limitations of the traditional manual inspection method for particle accelerator facilities, an intelligent inspection system for particle accelerator facilities based on multi-modal sensors and artificial intelligence technology is provided. Multi-modal sensors can collect various typ...
+------------------------------------------------------------
+5. Paper ID: WEMR011
+   Title: Leveraging local large language models for enhanced log analysis: integrating Ollama into electronic and trouble logging systems
+   Page: 861
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMR011.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR011
+   Abstract: Modern systems for electronic log keeping and trouble log management generate vast datasets of issues, events, solutions, and discussions. However, extracting actionable insights from this information remains a challenge without advanced analysis tools. This paper introduces an enhancement to two lo...
+------------------------------------------------------------
+6. Paper ID: WEMR012
+   Title: Accelerator digital twin development through simulation modeling and MLOps using the LUME ecosystem at SLAC
+   Page: 866
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMR012.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR012
+   Abstract: Accelerator digital twins can enable real-time optimization and predictive control helping streamline complex facility operations and reduce setup time. Machine Learning(ML) models can enhance digital twin capabilities by leveraging prior experiments, known parameters, and real-time measurements. Th...
+------------------------------------------------------------
+7. Paper ID: WEMR013
+   Title: Integrating CODAC in ITER Plant Simulator
+   Page: 869
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMR013.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR013
+   Abstract: The use of Digital Control Systems (DCS) with process simulators for engineering purpose, control system validation, virtual commissioning, or operator training is increasingly demanded in large and increasingly complex industrial projects. Coupling a DCS with a process simulator requires to support...
+------------------------------------------------------------
+8. Paper ID: WEMR014
+   Title: BOLT: beamline operations and learning testbed for EPICS and Bluesky integrationThe Beamline Operations and Learning Testbed (BOLT) is a portable, cost-effective platform developed at the Advanced Light Source, inspired by a similar device developed at Diamond Light Source, to test experimental control systems without disrupting user operations. BOLT simulates a beamline endstation with minimal hardware (two motors, one detector) while implementing the complete EPICS/ Bluesky software stack. This testbed serves two purposes: firstly, developers can prototype new control software, user interfaces, and infrastructure layouts, e.g. virtualizing beamline computers, and secondly, beamline scientists and users can safely explore new developments and provide feedback before production deployment. This approach is intended to improve usability and accelerate adoption. To help lower the barrier of entry for facilities interested in adoption, we will open-source CAD models, wiring diagrams, and bill of materials. In terms of experimental technique, BOLT implements photogrammetry (
+   Page: 3
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMR014.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR014
+   Abstract: D reconstruction from images), conceptually similar to tomography but using reflected rather than transmitted signals. We demonstrate the system running on a terminal-based EPICS/ Bluesky integration, a browser-based interface developed in-house and presented in a separate contribution, as well as t...
+------------------------------------------------------------
+9. Paper ID: WEMR015
+   Title: Scheduler for cooling and ventilation plants: feedback on easy and low cost method for energy savings
+   Page: 874
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMR015.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR015
+   Abstract: In industrial engineering, scheduling is a well-established strategy for optimizing resource use and minimizing operational costs. At CERN's Engineering department, the Cooling and Ventilation group has implemented an automatic scheduling solution to reduce electricity consumption by selectively shu...
+------------------------------------------------------------
+10. Paper ID: WEMR017
+   Title: Designing the High-Dynamic Double Crystal Monochromators (HD-DCM-Lite) control system for fast energy scans and beam sub-nanometer stability at SIRIUSTwo new High-Dynamic Double Crystal Monochromators (HD-DCM-Lite) have been successfully deployed on the SAPUCAIA (SAXS) and QUATI (quick-EXAFS) beamlines at SIRIUS. Building on previous work, that introduced the dynamic modeling and initial stabilization control strategies*, this paper details the mechatronic architecture, commutation schemes, and control strategies that enabled these systems to meet stringent operational requirements during online beamline validation. The contributions of this work can be summarized in three key areas: (i) the development of commutation rules that enable closed-loop motion control of the
+   Page: 3
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMR017.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR017
+   Abstract: -phase brushless rotary stages; (ii) the control approach for coordinated motion of two goniometers to achieve single-degree-of-freedom movement; and (iii) the design of controllers for the high-bandwidth Short-Stroke system. At SAPUCAIA, the HD-DCM-Lite achieved sub-5 nrad RMS parallelism stability...
+------------------------------------------------------------

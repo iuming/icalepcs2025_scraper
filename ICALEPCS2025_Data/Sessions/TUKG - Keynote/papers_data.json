@@ -1,0 +1,25 @@
+{
+  "session_info": {
+    "id": "1246-tukg",
+    "name": "TUKG - Keynote",
+    "url": "https://meow.elettra.eu/86/session/1246-tukg/index.html",
+    "prefix": "TUKG"
+  },
+  "papers": [
+    {
+      "paper_id": "TUKG001",
+      "title": "Exploring the smallest things with the largest microscopesThis talk is about a journey of particle physicists in searching for the most fundamental unit (or the ultimate building blocks) of matter and their properties. Great experiments of the",
+      "authors": [],
+      "institutions": [],
+      "abstract": "th century have led to the discovery of ever-smaller entities that make up what were once thought to be indivisible particles. Moreover, this theory of the very small has been shown to be intimately connected to the largest scales imaginable – cosmology and the beginnings of the universe. Despite these considerable successes, this current theory nevertheless has within it the seeds of its own demise and is predicted to break down when probed at even smaller scales. By using our increased understanding, we continue to peel away at the more hidden layers of truth with the hope of discovering a more elegant and complete theory.Y. Kim  University of Chicago",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/TUKG001.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-TUKG001",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "20",
+      "pdf_available": false
+    }
+  ],
+  "paper_count": 1,
+  "scrape_time": "2025-09-27 11:17:22"
+}

@@ -1,0 +1,16 @@
+Session: TUKG - Keynote
+Session ID: 1246-tukg
+URL: https://meow.elettra.eu/86/session/1246-tukg/index.html
+Scrape time: 2025-09-27 11:17:22
+Paper count: 1
+Available PDFs: 0/1
+================================================================================
+
+1. Paper ID: TUKG001
+   Title: Exploring the smallest things with the largest microscopesThis talk is about a journey of particle physicists in searching for the most fundamental unit (or the ultimate building blocks) of matter and their properties. Great experiments of the
+   Page: 20
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUKG001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUKG001
+   Abstract: th century have led to the discovery of ever-smaller entities that make up what were once thought to be indivisible particles. Moreover, this theory of the very small has been shown to be intimately connected to the largest scales imaginable – cosmology and the beginnings of the universe. Despite th...
+------------------------------------------------------------

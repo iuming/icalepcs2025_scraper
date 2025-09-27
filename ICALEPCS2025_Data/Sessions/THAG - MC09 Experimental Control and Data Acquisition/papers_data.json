@@ -1,0 +1,51 @@
+{
+  "session_info": {
+    "id": "1257-thag",
+    "name": "THAG - MC09 Experimental Control and Data Acquisition",
+    "url": "https://meow.elettra.eu/86/session/1257-thag/index.html",
+    "prefix": "THAG"
+  },
+  "papers": [
+    {
+      "paper_id": "THAG002",
+      "title": "Multimodal data acquisition system at MAX IV",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The Balder beamline at MAX IV Laboratory, a state-of-the-art 4th generation synchrotron, is designed for X-ray absorption and emission spectroscopy. Delivering a high photon flux (10¹³ ph/s), it supports in situ experiments, which require fast, high-quality data acquisition and support for sequential multi-technique measurements. This work presents a data acquisition (DAQ) system that combines X-ray absorption spectroscopy (XAS) and X-ray diffraction (XRD) within a single, synchronized experiment. At the core of the system is a Double Crystal Monochromator, operated by ACS SPiiPlusEC motion controller. This controller enables stable and rapid energy scanning via programmable motion trajectories, allowing sequential acquisition of energy spectra and diffraction patterns. Experiment synchronization is achieved via FPGA-based PandABox, which generates TTL signals based on the real-time motor position, enabling technique-specific pulse trains to be sent to the respective XAS and XRD detectors, precisely gated to the energy scan. The entire experiment workflow is orchestrated using Sardana through dedicated macros and controllers. User interaction is streamlined through a Taurus GUI, providing an intuitive drag-and-drop interface for sequencing and configuring each technique. This contribution outlines the system architecture, integration challenges, and benchmarking results, highlighting the enhanced experimental capabilities made possible by this advanced DAQ system at MAX IV.V. Da Silva, J. Just, Á. Freitas, K. Klementiev, M. Lindberg, M. Alcocer  MAX IV Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THAG002.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THAG002",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1066",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THAG003",
+      "title": "ADTimePix",
+      "authors": [],
+      "institutions": [],
+      "abstract": "controls for neutron detection1072The TimePix3 detector, developed by the Medipix collaboration, has emerged as a powerful tool for neutron detection applications at Department of Energy (DOE) National User Facilities, including the Spallation Neutron Source (SNS) and High Flux Isotope Reactor (HFIR). This presentation introduces new features and improvements in the EPICS area detector driver (ADTimePix3), specifically designed for neutron detection experiments. We will discuss the status of controls for the Timepix3 detector. Computations of Time-of-Flight (ToF) histograms and advanced hardware triggering acquisition modes will be presented. Advanced Mask Generation is an innovative feature that provides an arbitrary shape through circular and rectangular elements for both single-chip and quad-chip detector configurations. Radiation affects Timepix3 chips, and mitigation techniques have emerged as a critical need in neutron experiments. This work represents a significant step in integrating advanced detector technologies into the EPICS control system framework. Future improvement plans with the use of advanced timing detectors will be discussed to optimize timing detector performance in DOE's Scientific User Facilities.K. Gofron  Oak Ridge National Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THAG003.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THAG003",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "3",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THAG004",
+      "title": "HASMI: A configurable EPICS-based framework for automated optimization of undulator-monochromator coordination",
+      "authors": [],
+      "institutions": [],
+      "abstract": "We present HASMI (Harmonic Analyzer State Machine Interface), a highly configurable Python framework designed to automate data acquisition and analytical tasks for optimizing coordinated undulator and monochromator movements at synchrotron beamlines. Built upon EPICS, HASMI features a comprehensive scan library and a command-line interface for managing multi-actuator scans. The framework offers extensive customization through a user-configurable database for defining scan types, actual scan parameters, and user preferences. Integrated analytical tools enable precise identification of undulator harmonic positions using advanced techniques such as convolution and customized cross-correlation. Beamline operations are automated and parameterized through a generalized state machine, which provides both an intuitive command-line interface and a dedicated EPICS interface. The state machine operates efficiently as a continuous background service alongside the monochromator IOC. By integrating multiple alignment scans, visualization, and automated data analysis into a streamlined 'one-button' procedure, HASMI significantly enhances the speed, performance, and reliability of beamline operations for users of the four hard X-ray CPMU17-DCM branches at EMIL.A. Balzer, A. Efimenko, K. Holldack, P. Sreelatha Devi  Helmholtz-Zentrum Berlin für Materialien und Energie",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THAG004.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THAG004",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1079",
+      "pdf_available": true
+    }
+  ],
+  "paper_count": 3,
+  "scrape_time": "2025-09-27 11:26:51"
+}

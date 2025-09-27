@@ -1,0 +1,51 @@
+{
+  "session_info": {
+    "id": "1261-thcg",
+    "name": "THCG - MC15 Feedback Systems and Optimization",
+    "url": "https://meow.elettra.eu/86/session/1261-thcg/index.html",
+    "prefix": "THCG"
+  },
+  "papers": [
+    {
+      "paper_id": "THCG001",
+      "title": "Fast orbit feedback using the GSVD for systems with multiple slow corrector arraysAdvances in detector speed and resolution at",
+      "authors": [],
+      "institutions": [],
+      "abstract": "th generation light sources make electron beam stability a critical requirement. At Diamond-II, the fast orbit feedback (FOFB) will stabilise the beam using 252 beam position monitors and two actuator arrays of 252 slow and 138 fast correctors. We previously proposed an approach based on the generalised singular value decomposition (GSVD), a two-matrix factorisation, to decouple the system into two-input modes controlled by both slow and fast correctors, and single-input modes controlled by slow correctors alone. This approach assumed identical dynamics for all correctors within each array. However, recent developments have shown that variations in vessel geometries and cooling channels introduce significant differences in corrector bandwidths, particularly for the slow correctors in the horizontal plane. Specifically, Diamond-II will have at least three distinct types of slow correctors in the horizontal plane. To address this, we extend the GSVD-based approach with balancing input filters to incorporate multiple slow corrector arrays with different dynamics. We also introduce a new regularisation matrix that preserves controller properties between the original and mode spaces for any choice of regularisation parameter. We analyse the resulting control system and present simulation results from preliminary Diamond-II data, demonstrating that the control specifications are met.H. Kim, H. Studholme, I. Kempf  University of OxfordS. Banerjee, L. Bobb  Diamond Light SourceW. Heath  Bangor University",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THCG001.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THCG001",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "4",
+      "pdf_available": false
+    },
+    {
+      "paper_id": "THCG004",
+      "title": "Energy optimal predictive controller for chiller-based cooling plants of accelerator facilities",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Cooling plants are energy-intensive systems which enable ideal thermodynamical conditions for the smooth operation of accelerator facilities. Among this class of plants, chilled water production systems, used to bring cooling water from high to low temperatures, are commonly found. The automatic control system of such plant is usually complex due to the large number of correlated control inputs available, rendering it particularly challenging to minimize its energy consumption when solely relying on conventional control methods (e.g., PID and/or if-based logic). In 2024, CERN's Engineering department partnered with the university Politecnico di Milano to develop an energy optimal model-predictive controller (MPC) for one of the critical chilled water production plants used for the cooling of CERN's flagship accelerator, the Large Hadron Collider. This 18-month collaboration is well underway, and this paper explores the motivational and organizational aspects of the project, as well as highlights the technical solution proposed, the challenges faced to date, and how these were overcome. Simulation-based results are presented for a detailed performance comparison between MPC and the currently used rule-based logic controller. Finally, the architecture of controls and operator interface for the MPC deployment in the real plant are discussed, in view of extending this optimal control solution to numerous similar systems at CERN.D. Monteiro, N. Bunijevac  European Organization for Nuclear ResearchA. La Bella, L. Boca de Giuli, L. Nigro  Politecnico di Milano",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THCG004.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THCG004",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1176",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "THCG005",
+      "title": "PETRA-IV FOFB System Integration Test Setup",
+      "authors": [],
+      "institutions": [],
+      "abstract": "​The PETRA-IV Fast Orbit Feedback (FOFB) system will be a large-scale Multi-Input Multi-Output (MIMO) control system, utilizing 790 Beam Position Monitors (BPM) and 560 Fast Corrector Magnets (FCM) to maintain the desired orbit trajectory. Data acquisition and distribution will be managed across 16 supply areas and connected via an extended star network topology. This contribution focuses on system integration test setups while describing the Model-Based Design (MBD) methodologies that are being used for developing, verifying, and commissioning the complete system step by step. Integration of the components of such a large system must be systematic so that potential issues can be isolated and fixed efficiently. The setups will also be used for the characterization of sensors, actuators, and transmission lines. Subsystem identification is of utmost importance for a comprehensive understanding of the system dynamics, which will guide the design of appropriate filters and control strategies to ensure optimal orbit stabilization performance. The analysis will also precisely assess the overall system latency, which is critical for feedback bandwidth and stability.B. Dursun, A. Eichler, G. Kube, H. Duhme, H. Schlarb, S. Mirza, S. Pfeiffer  Deutsches Elektronen-Synchrotron DESY",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/THCG005.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-THCG005",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "1183",
+      "pdf_available": true
+    }
+  ],
+  "paper_count": 3,
+  "scrape_time": "2025-09-27 11:27:47"
+}

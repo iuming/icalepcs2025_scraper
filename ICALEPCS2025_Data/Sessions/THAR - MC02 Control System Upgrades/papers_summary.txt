@@ -1,0 +1,48 @@
+Session: THAR - MC02 Control System Upgrades
+Session ID: 1258-thar
+URL: https://meow.elettra.eu/86/session/1258-thar/index.html
+Scrape time: 2025-09-27 11:27:04
+Paper count: 5
+Available PDFs: 4/5
+================================================================================
+
+1. Paper ID: THAR001
+   Title: The integration of custom radiation tolerant electronics in industrial control systems
+   Page: 1092
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THAR001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THAR001
+   Abstract: In the CERN accelerator complex, the conventional magnets are protected against overheating and power converter failures by a PLC-based system, the so-called Warm magnet Interlock Controller (WIC). In 2026, the systems installed in the LHC-SPS transfer lines will reach end-of-life after 20 years of ...
+------------------------------------------------------------
+2. Paper ID: THAR002
+   Title: Upgrading hard X-ray experimental instruments controls for LCLS-II-HE: enabling high repetition rate scienceThe Linac Coherent Light Source (LCLS) at SLAC National Accelerator Laboratory has been undertaking a major project that builds on the foundation of the LCLS-II project. The LCLS-II High Energy (LCLS-II-HE) upgrade is designed to push the capabilities of LCLS-II even further by increasing the energy of its superconducting accelerator to
+   Page: 8
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THAR002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THAR002
+   Abstract: GeV (up from ~4 GeV), enabling the production of even shorter and more intense X-ray pulses for cutting-edge scientific experiments. One of the project’s Key Performance Parameters is the delivery of a high-repetition-rate capable Hard X-ray (HXR) experimental instrument that can perform experiments...
+------------------------------------------------------------
+3. Paper ID: THAR003
+   Title: Upgrade of the LHC vacuum control system towards the High Luminosity LHC era
+   Page: 1099
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THAR003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THAR003
+   Abstract: The HL-LHC project has initiated a comprehensive upgrade of the LHC vacuum control system. Much of the vacuum control hardware, installed at the beginning of the LHC in 2008 or even dating back to the LEP era in the 1990s, was becoming obsolete and required modernization. Additionally, the new HL-LH...
+------------------------------------------------------------
+4. Paper ID: THAR004
+   Title: Integration of new cryogenic plants into an existing control system: a scalable and standardized approach
+   Page: 1107
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THAR004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THAR004
+   Abstract: The High-Luminosity upgrade of the Large Hadron Collider (HL-LHC) requires integrating new cryogenic plants while ensuring uninterrupted operation of the existing infrastructure. This paper presents a scalable and standardized approach to upgrading the control system, ensuring flexibility, interoper...
+------------------------------------------------------------
+5. Paper ID: THAR006
+   Title: Beamline controls experiences under the APS upgrade project
+   Page: 1113
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THAR006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THAR006
+   Abstract: The upgrade of the Advanced Photon Source included the design and construction of eight brand new beamlines and significant reconstruction of an additional fifteen existing beamlines. With such a significant amount of new support being required, the APS Beamline Controls group took the opportunity t...
+------------------------------------------------------------

@@ -1,0 +1,786 @@
+Session: THPD - Posters
+Session ID: 1265-thpd
+URL: https://meow.elettra.eu/86/session/1265-thpd/index.html
+Scrape time: 2025-09-27 11:29:31
+Paper count: 95
+Available PDFs: 64/95
+================================================================================
+
+1. Paper ID: THPD001
+   Title: Improving cybersecurity on the Laser Megajoule Facility
+   Page: 1301
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD001
+   Abstract: The Laser MegaJoule (LMJ), a 176-beam laser facility developed by CEA, is located near Bordeaux. It is part of the French Simulation Program, which combines improvement of theoretical models used in various domains of physics and high performance numerical simulation. It is designed to deliver about...
+------------------------------------------------------------
+2. Paper ID: THPD002
+   Title: A dual-network centralized control system for Elettra
+   Page: 2
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD002
+   Abstract: .01305The Elettra 2.0 storage ring, scheduled for commissioning in 2026, introduces a novel control system architecture, departing from distributed front-end computers. High processing power and intelligent devices, such as magnet power converters, beam position monitors, beam loss monitors, low-lev...
+------------------------------------------------------------
+3. Paper ID: THPD003
+   Title: Management of server and network infrastructure at SuperKEKB
+   Page: 1309
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD003
+   Abstract: The SuperKEKB accelerator employs an EPICS-based control system for its operation. This presentation introduces the core server infrastructure and network configuration that support the accelerator controls. In particular, we focus on the server management system, which utilizes "Ansible" for code-b...
+------------------------------------------------------------
+4. Paper ID: THPD004
+   Title: Ten years experience of operating tiny fanless severs as EPICS I/O controllers for J-PARC Main Ring
+   Page: 1312
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD004
+   Abstract: J-PARC Main Ring (MR) deployed tiny fanless servers as EPICS I/O controllers (IOCs). During the construction phase of J-PARC MR in 2007, VME single board computers (VME-SBCs) were introduced as IOCs. Subsequently, it was found that the majority of the control targets were network devices and a VME b...
+------------------------------------------------------------
+5. Paper ID: THPD005
+   Title: Third and fourth phase update of control network in J-PARC MRThe control network in J-PARC is a local network that provides the distributed control of various power supplies and measuring instruments that consist of an accelerator. It is independent from the office network, but some communications are permitted through a firewall. The control network consists of a lot of switches. For example, core switches in the central control building, aggregation switches in each accelerator facility, edge switches, and some terminal switches as needed are installed. The control network was first designed in
+   Page: 2005
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD005
+   Abstract: , and this year marks its 20th anniversary. At J-PARC control network, upgrades are carried out for all equipment about every 7 years, considering the general product lifespan. The third phase of upgrades began around 2018 and in MR was completed in 2023. But other facilities (Linac, MLF, etc.) have...
+------------------------------------------------------------
+6. Paper ID: THPD006
+   Title: Real-time EPICS-integrated RAON timing system enhancements
+   Page: 1316
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD006
+   Abstract: The timing system of the RAON accelerator is critical for precise beam synchronization and safety interlocks. We present a real-time analog feedback infrastructure combining the Digilent ADP3450 (Zynq-7000) with a Raspberry Pi 5, enabling streaming and processing of >10 MSPS event data over the EPIC...
+------------------------------------------------------------
+7. Paper ID: THPD009
+   Title: Prometheus system monitoring stack
+   Page: 1320
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD009.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD009
+   Abstract: The MeerKAT radio telescope, a 64-dish instrument located in South Africa, represents a significant leap in Southern Hemisphere radio astronomy, providing unprecedented sensitivity prior to its integration with the Square Kilometer Array (SKA). The operational efficiency of complex projects like Mee...
+------------------------------------------------------------
+8. Paper ID: THPD010
+   Title: Secure EPICS PVAccess deployment framework for external scientific networks integration using Kerberos, LDAPS, and PKI at SLACTHMR
+   Page: 001
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD010.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD010
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeWe present a Secure EPICS PVAccess (SPVA) deployment framework developed at SLAC to enable authenticated, encrypted and authorized access to control systems from external scientific networks. In Phase 1, SPVA has been deployed to connect...
+------------------------------------------------------------
+9. Paper ID: THPD011
+   Title: Access Control Interlock System Upgrade at ANL/APSTHMG
+   Page: 001
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD011.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD011
+   Received: 20 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThis presentation will describe recent hardware & software updates to the Access Control Interlock System of the Advanced Photon Source at Argonne National Laboratory. Topics of interest will include replacement of outdated PLC hardware,...
+------------------------------------------------------------
+10. Paper ID: THPD012
+   Title: Smart watch and control in accelerator control system
+   Page: 1325
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD012.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD012
+   Abstract: The controls system at Brookhaven National Laboratory’s RHIC complex contains millions of control points. Many of these produce alarms when a fault condition is present. The severity of alarms often depends on a combination of factors within the Controls system. To provide Operations with condition-...
+------------------------------------------------------------
+11. Paper ID: THPD013
+   Title: Ensuring the fast response in the powering interlock controller (PIC) upgrade: a UNICOS-based approach
+   Page: 1329
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD013.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD013
+   Abstract: The Powering Interlock Controller (PIC) plays a critical role in supervising the powering conditions of the superconducting magnet circuits of the Large Hadron Collider (LHC), reducing the risk of severe equipment damage. It ensures that conditions are met before granting the powering permit and rea...
+------------------------------------------------------------
+12. Paper ID: THPD014
+   Title: Building on experience: renovation of the SNIFFER gas and fire protection system for the LHC experiments
+   Page: 1334
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD014.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD014
+   Abstract: The LHC SNIFFER system was commissioned in 2006 to protect the personnel working in the large LHC experiment caverns from hazards caused by fire, CO2/flammable gas leaks, and oxygen deficiency. Currently, SNIFFER operates within the ALICE, ATLAS, and LHCb experiments. The system is composed of custo...
+------------------------------------------------------------
+13. Paper ID: THPD015
+   Title: CERN safety system monitoring - entering a new era
+   Page: 1339
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD015.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD015
+   Abstract: For the past 20 years, the CERN Safety System Monitoring (SSM) framework has safeguarded the operational health of CERN’s access and personnel safety systems. Built on the Zabbix monitoring platform, Grafana, and in-house developments, SSM provides real-time diagnostics, alerts, issue escalation, an...
+------------------------------------------------------------
+14. Paper ID: THPD016
+   Title: ESS accelerator personnel safety system journey towards steady state operationTHMG
+   Page: 004
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD016.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD016
+   Received: 06 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe European Spallation Source (ESS) Accelerator Personnel Safety System (ACC PSS) journey towards steady state operation has been a remarkable experience. ACC PSS serves the safety interlock and access control functionalities for the Li...
+------------------------------------------------------------
+15. Paper ID: THPD017
+   Title: The ESS Fast Beam Interlock System – design, deployment and commissioning till the beam on dump
+   Page: 1342
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD017.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD017
+   Abstract: The European Spallation Source (ESS), is a linear accelerator located in Lund, Sweden. It is currently under completion and will be the most powerful neutron source. A key system ensuring the safe operation of the machine is the Fast Beam Interlock System (FBIS), which is the brain of the Machine Pr...
+------------------------------------------------------------
+16. Paper ID: THPD018
+   Title: The ESS fast beam interlock system history buffer for post-mortem analysis and accelerator statistics
+   Page: 1348
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD018.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD018
+   Abstract: The European Spallation Source (ESS), is a linear accelerator located in Lund, Sweden. It is currently under completion and will be the most powerful neutron source. A key system ensuring the safe operation of the machine is the Fast Beam Interlock System (FBIS), which is the brain of the Machine Pr...
+------------------------------------------------------------
+17. Paper ID: THPD021
+   Title: Design of a laser safety system for S
+   Page: 31357
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD021.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD021
+   Abstract: The S3 (Super Spectrometer Separator) project involves the installation of laser systems in the building housing the S3 separator. To ensure personnel safety, a dedicated safety system is required. This system manages signaling, beam-blocking components, and laser power supplies. It ensures that all...
+------------------------------------------------------------
+18. Paper ID: THPD022
+   Title: Radiation monitoring system using a PIN photodiode at the KEK electron/positron injector LINAC
+   Page: 1361
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD022.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD022
+   Abstract: We have been developing a real-time radiation monitoring system based on a PIN photodiode gamma ray detector (developed by Taisei Corporation, manufactured by Yaguchi Electric Co., Ltd., originally designed by Radiation-Watch Co., Ltd.,PocketGeiger(TM)). This compact and portable system consists of ...
+------------------------------------------------------------
+19. Paper ID: THPD023
+   Title: KEK electron/positron injector LINAC safety system
+   Page: 1366
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD023.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD023
+   Abstract: At the KEK electron/positron injector LINAC, simultaneous top-up injection into four independent storage rings and a positron damping ring has been successfully performed since May 2019. To maintain long-term stable beam operation under such a complex operational scheme, high availability of the con...
+------------------------------------------------------------
+20. Paper ID: THPD024
+   Title: Updating and operating the Machine Protection System at J-PARC MR
+   Page: 1370
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD024.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD024
+   Abstract: The Machine Protection System is a group of devices used to ensure the safety of the accelerator and experimental facility by automatically stopping beam operation and aborting the beam in the event of equipment failure. The Machine Protection System in the J-PARC Main Ring (MR) is called MR-MPS and...
+------------------------------------------------------------
+21. Paper ID: THPD025
+   Title: IFMIF-DONES advanced machine protection system
+   Page: 1374
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD025.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD025
+   Abstract: The International Fusion Materials Irradiation Facility-DEMO-Oriented Neutron Source (IFMIF-DONES), a cutting-edge accelerator-based neutron source for fusion materials research. IFMIF-DONES Facility Project involves a particle accelerator that produces a deuterium beam of 40 MeV and 125 mA, impacti...
+------------------------------------------------------------
+22. Paper ID: THPD026
+   Title: The novel and robust design of fast protection system for CSNS-IITHMG
+   Page: 002
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD026.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD026
+   Received: 21 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe high reliability of the fast protection system(FPS) is crucial for the efficient operation of the entire large-scale scientific facility of Chinese Spallation Neutron Source(CSNS). The construction of the CSNS-II began nearly two yea...
+------------------------------------------------------------
+23. Paper ID: THPD028
+   Title: Design and implementation of a scalable machine protection system for the EuAPS particle accelerator
+   Page: 1379
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD028.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD028
+   Abstract: The evolution of research infrastructures in the field of particle accelerators requires increasingly intelligent, integrated and safety-compliant protection systems. In this context, the development of a Machine Protection System (MPS) is underway for the EuAPS project, currently being implemented ...
+------------------------------------------------------------
+24. Paper ID: THPD029
+   Title: Update of Linac and RCS MPS for BLM
+   Page: 1382
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD029.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD029
+   Abstract: The Machine Protection System (MPS) has been configured to inhibit the beam immediately in irregular events and to minimize the damage caused by beam loss because J-PARC Linac and 3 GeV Rapid Cycling Synchrotron (RCS) are high-intensity accelerators. The MPS for J-PARC Linac and RCS mainly consists ...
+------------------------------------------------------------
+25. Paper ID: THPD030
+   Title: Design and deployment of a slow protection layer for a
+   Page: 100
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD030.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD030
+   Abstract: MeV LINAC safety at KOMACThe Korea Multipurpose Accelerator Complex (KOMAC) operates a 100 MeV proton linear accelerator that accelerates proton beams from an ion source through a radio frequency quadrupole (RFQ) and drift tube linacs (DTLs). The accelerated beams are delivered to target rooms via b...
+------------------------------------------------------------
+26. Paper ID: THPD031
+   Title: Preliminary design for beam charge monitoring interlock system for Advanced Light Source at Lawrence Berkeley National LabThe Accumulator Ring (AR), a key component of the Advanced Light Source Upgrade (ALS-U) project at Lawrence Berkeley National Laboratory (LBNL), is currently under installation and scheduled for commissioning with beam after the
+   Page: 2026
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD031.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD031
+   Abstract: summer shutdown. To support safe commissioning and eventual routine operation, the Personnel Protection Systems (PPS) team is developing a Beam Charge Monitoring Interlock System (BCMIS). The BCMIS is designed to ensure that operation of the accelerator remains within the defined limits of the ALS A...
+------------------------------------------------------------
+27. Paper ID: THPD032
+   Title: Design and performance of the SNS credited beam power limit systemTHMG
+   Page: 006
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD032.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD032
+   Received: 15 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe US Spallation Neutron Source (SNS) is the world’s most powerful pulsed spallation neutron source. The recently completed Proton Power Upgrade (PPU) project doubles the available average beam power from 1.4 to 2.8 MW. However, 0.8 MW ...
+------------------------------------------------------------
+28. Paper ID: THPD033
+   Title: Lifecycle management tools in the development of SNS credited safety systems
+   Page: 1386
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD033.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD033
+   Abstract: A new FPGA/PLC credited Beam Power Limit System (BPLS) ensures beam power to the SNS First Target Station does not exceed a safety envelope of 2MW + 10%. A new SNS beamline, VENUS, uses a single safety PLC to perform safety interlock logic. In order to link and track the extensive documentation requ...
+------------------------------------------------------------
+29. Paper ID: THPD034
+   Title: Development of a fast orbit interlock system prototype for the
+   Page: 4
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD034.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD034
+   Abstract: GSR1389This study aims to develop the Fast Orbit Interlock system (FOI) that can quickly determine situations caused by beam deviation during accelerator operation at the 4th generation synchrotron radiation facility. The FOI system is designed to detect minute beam orbital deviations in real time a...
+------------------------------------------------------------
+30. Paper ID: THPD035
+   Title: Design of the machine interlock system for Korea-
+   Page: 4
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD035.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD035
+   Abstract: GSR1392MIS (Machine Interlock System) for Korea-4GSR is a system designed to prevent operations that may cause damage to related devices when faults occur in any of the devices configured throughout the accelerator during its operation. It is an essential system of accelerator operation. In the MPS ...
+------------------------------------------------------------
+31. Paper ID: THPD036
+   Title: Facility monitoring system
+   Page: 1394
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD036.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD036
+   Abstract: As the SLAC FEL Beam enters its new era of LCLS-II SC beam and plans ahead for LCLS-II-HE, interest has grown in the area of facility monitoring. A system is needed for the early detection and response to adverse conditions affecting critical infrastructure. An engineered solution aims to minimize t...
+------------------------------------------------------------
+32. Paper ID: THPD037
+   Title: The operation mode for SHINE machine protection system
+   Page: 1400
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD037.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD037
+   Abstract: Faster response time and larger signal scale of machine protection system (MPS) should be required for Shanghai HIgh repetitioN rate XFEL and Extreme light facility (SHINE). There are two relatively independent interlock systems for SHINE, one is normal MPS based on PLC, and the other one is fast MP...
+------------------------------------------------------------
+33. Paper ID: THPD038
+   Title: Development and operation of the new beam interlock system of RIKEN RI Beam Factory
+   Page: 1404
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD038.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD038
+   Abstract: We are developing a successor system to the existing machine protection beam interlock system (BIS) (hereafter, RIBF-BIS2) by using CompactRIO, a product by National Instruments, since 2021. The BIS consists of 10 I/O stations distributed throughout the RIBF facility and monitors alert signals from ...
+------------------------------------------------------------
+34. Paper ID: THPD039
+   Title: BL
+   Page: 31
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD039.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD039
+   Abstract: -FaXToR, hard X-ray micro-tomography and radiography at ALBA: current status and ongoing improvements1410BL31-FaXToR is the only hard-X-ray micro-tomography and radiography beamline at the third-generation ALBA synchrotron * **. It enables 3D imaging with sub-second temporal resolution under either ...
+------------------------------------------------------------
+35. Paper ID: THPD040
+   Title: Micro-TCA-based data acquisition for APS radio frequency systems
+   Page: 1414
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD040.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD040
+   Abstract: A data acquisition (DAQ) system has been developed for Radio Frequency (RF) systems at the Advanced Photon Source (APS). The hardware is based on the micro-TCA platform and includes FPGA carrier boards equipped with FMC cards featuring RF ADC and DAC capabilities. These components interface with a L...
+------------------------------------------------------------
+36. Paper ID: THPD041
+   Title: Hardware orchestration architecture for fly and step scan at SIRIUS beamlines: a distributed, multi-platform system for sub-micrometer motion and data acquisition synchronization in on-the-fly synchrotron measurementsTHMR
+   Page: 012
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD041.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD041
+   Abstract: use link to access more material from this paper's primary codeX-ray absorption spectroscopy (XAS) is one of the techniques that require multiple beamline devices to operate in tight synchronization to maximize beam flux, focus, and reliable measurements. These devices, such as the undulator, monoch...
+------------------------------------------------------------
+37. Paper ID: THPD042
+   Title: Development of a high-precision electrometer at NSLS-IIA high-precision electrometer has been developed at NSLS-II. It is capable of measuring current across six different ranges, from
+   Page: 100
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD042.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD042
+   Abstract: nA to 10 mA, with a resolution ranging from 200 fA to 20 nA. Additionally, it can be used for X-ray Beam Position Monitoring (XBPM) in beamlines and frontends, enabling real-time X-ray beam position monitoring. The newly designed third-generation NSLS-II electrometer features an enhanced low-noise a...
+------------------------------------------------------------
+38. Paper ID: THPD043
+   Title: Towards next-generation instrument control framework for neutron experiments at MLF, J-PARC
+   Page: 1417
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD043.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD043
+   Abstract: At J-PARC MLF, many neutron instruments currently operate using IROHA2, the standard instrument control framework. Since IROHA2 has been used for over a decade, several challenges have emerged due to architectural obsolescence and limitations in adapting the existing system to new requirements.To ad...
+------------------------------------------------------------
+39. Paper ID: THPD044
+   Title: Control and acquisition system for a radar-based IFMIF-DONES lithium target diagnosticThe IFMIF-DONES (International Fusion Materials Irradiation Facility – DEMO Oriented Neutron Source) will irradiate materials for fusion reactors with an accelerator-driven neutron source based on a
+   Page: 125
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD044.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD044
+   Abstract: mA, 40 MeV deuteron beam impinging on a liquid lithium target. This is a jet flowing at 15 m/s and heated at 300ºC that must stop the 5 MW beam safely over a distributed beam footprint of 200 mm x 50 mm, while keeping its thickness within 25 ± 1 mm to avoid damages. Monitoring lithium thickness in r...
+------------------------------------------------------------
+40. Paper ID: THPD045
+   Title: Integration of microchannel plate delay line detector in SXP instrument and Karabo control system at European XFEL
+   Page: 1423
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD045.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD045
+   Abstract: The Soft X-Ray Port (SXP) instrument at European X-Ray Free Electron Laser (EuXFEL) facility is designed to provide a flexible environment for time and spin-resolved X-ray photoelectron spectroscopy (TR-XPES) experiments. Two key components of the TR-XPES experimental station are the time-of-flight ...
+------------------------------------------------------------
+41. Paper ID: THPD046
+   Title: Integration of a tape drive sample delivery system at the European XFEL
+   Page: 1428
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD046.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD046
+   Abstract: High-throughput and reliable sample delivery plays a key role in high-energy laser experiments using low cross-section techniques such as X-ray Thomson scattering (XRTS), which require, due to the destructive laser-sample interaction, a large number of reproducible samples to ensure statistical accu...
+------------------------------------------------------------
+42. Paper ID: THPD047
+   Title: Image logging and annotation in Karabo for improved experimental monitoring
+   Page: 1432
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD047.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD047
+   Abstract: In the Karabo framework, efficient visualization and data logging are essential for monitoring and optimizing experiments. The Image Logger device captures and compresses images from cameras or other imaging sources, storing them for future reference. Image logging can be performed opportunistically...
+------------------------------------------------------------
+43. Paper ID: THPD048
+   Title: Real-time experiment steering at European XFEL within Karabo
+   Page: 1435
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD048.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD048
+   Abstract: European XFEL is an X-ray free-electron laser user facility that generates high-throughput data streams. To ensure optimal steering of experiments, the real-time provision of compact metrics and live visuals for immediate feedback is critical. In this contribution, we describe how the facility's sup...
+------------------------------------------------------------
+44. Paper ID: THPD049
+   Title: Status of HEPS beamline control systemTHMR
+   Page: 003
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD049.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD049
+   Received: 09 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeHEPS (High Energy Photon Source) will be the first high-energy (6 GeV) synchrotron radiation light source in China, which is mainly composed of accelerator, beamlines and end-stations. Phase I of the project includes 14 user beamlines an...
+------------------------------------------------------------
+45. Paper ID: THPD050
+   Title: Signal response and analysis of large micro channel plate driven delay line detectorsTHMR
+   Page: 010
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD050.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD050
+   Received: 16 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeFor soft X-ray spectroscopy beamlines, delay line detectors are often the main system for detecting the photons from the sample and hence also a component determining the overall beamline performance as it might be a limiting factor of b...
+------------------------------------------------------------
+46. Paper ID: THPD052
+   Title: Hardware orchestrated, multi-dimensional, continuous scans with the IcePAP motion controllerTHMR
+   Page: 007
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD052.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD052
+   Abstract: use link to access more material from this paper's primary codeThe high X-ray flux at fourth generation synchrotron facilities enables high quality data acquisition with short detector integration times. Experiments whose durations were previously dominated by detector integration are thus increasin...
+------------------------------------------------------------
+47. Paper ID: THPD053
+   Title: Bluesky Queue Server for beamline control at NSLS-II
+   Page: 1440
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD053.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD053
+   Abstract: Bluesky is a Python-based framework for experiment orchestration that is widely used at synchrotron facilities around the world. Queue Server (QS) is an essential component of Bluesky software stack that supports high-level functionality, such as control over the environment for executing Bluesky pl...
+------------------------------------------------------------
+48. Paper ID: THPD054
+   Title: Integration of Sample Temperature Control and X-ray Data Acquisition at the TPS
+   Page: 13
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD054.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD054
+   Abstract: A Biological Small- and Wide-Angle X-ray Scattering Beamline1445Integration of sample temperature control with X-ray scattering data acquisition is essential for the biological small- and wide-angle X-ray scattering (BioSWAXS) beamline 13A at the 3 GeV Taiwan Photon Source (TPS), National Synchrotro...
+------------------------------------------------------------
+49. Paper ID: THPD055
+   Title: Efficient Multi-Region Fly-Scan Architecture Using PLC Integration for Synchrotron XAS
+   Page: 1451
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD055.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD055
+   Abstract: A high-speed fly-scan system has been developed and implemented at the Taiwan Photon Source (TPS) 32A Tender X-ray Absorption Spectroscopy (TXAS) beamline to enhance data acquisition efficiency for X-ray Absorption Spectroscopy (XAS). Unlike conventional fly-scan systems that rely on Field Programma...
+------------------------------------------------------------
+50. Paper ID: THPD056
+   Title: EPICS diffractometer control with HKL calculationsTHMR
+   Page: 002
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD056.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD056
+   Received: 10 Sep 2025
+   Accepted: 19 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe relationships of diffraction momentum coordinates with Cartesian position coordinates at User Facility beamlines with EPICS controls is discussed. The EPICS IOC computes relations between real space and reciprocal diffraction space m...
+------------------------------------------------------------
+51. Paper ID: THPD057
+   Title: First light received by Beamline Experiment ControlTHMR
+   Page: 006
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD057.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD057
+   Abstract: use link to access more material from this paper's primary codeBeamline Experiment Control (BEC) has become the standardized high-level user interface for data-acquisition orchestration, adopted by nearly all beamlines. Built on a distributed server-client architecture, BEC seamlessly integrates wit...
+------------------------------------------------------------
+52. Paper ID: THPD058
+   Title: IC@MS – web-based alarm management softwareIC@MS (Integrated Cloud Alarm Management Software) is a modular, web-based platform designed to unify and modernize alarm handling in scientific and industrial control environments. Initially developed for facilities using the Tango Controls framework, IC@MS provides seamless integration with PyAlarm, AlarmHandler, PyTangoArchiving, and TangoGraphQL to enable real-time monitoring, alarm grouping, historical analysis, and device interaction. Its backend, based on Flask and MongoDB, and frontend built with React, offer a responsive user interface for defining alarms, assigning severities, and configuring notifications via email or SMS. Through Dockerized deployment and REST/GraphQL APIs, IC@MS ensures flexibility, scalability, and extensibility across varied infrastructure landscapes. The software has been successfully deployed in particle accelerators and synchrotron light sources, supporting thousands of concurrent alarms and enabling data-driven decisions through structured alarm history and snapshot analysis. IC@MS represents a shift toward interoperable, cloud-ready alarm systems designed to meet the performance, reliability, and compliance needs of complex research facilities.L. Zytniak, M. Gandor, P. Moćko, T. Madej  S
+   Authors: Innovation Sp z o. o. [Ltd.]
+   Page: 2
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD058.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD058
+------------------------------------------------------------
+53. Paper ID: THPD059
+   Title: Gas supply control system for straw tube detectors in the PANDA experiment
+   Page: 1456
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD059.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD059
+   Abstract: In the PANDA experiment designed for studies with antiproton beams at the FAIR (Facility for Antiproton and Ion Research) accelerator complex, gaseous detectors of straw tube type are used for precise reconstruction of charged particle tracks. Developed multi-channel gas mixture supply system for th...
+------------------------------------------------------------
+54. Paper ID: THPD060
+   Title: Polka - web management tool for TANGO controlsModern control systems increasingly require intuitive and platform-independent tools to manage distributed infrastructures. We present Polka, a lightweight web-based management tool for TANGO Controls. Polka offers a user-friendly interface to administer multiple TANGO databases, device servers (Starters), branches, and pooling configurations including pooling Manager, Pooling Profiler, and Pool Threads Manager. Built with React and WebSocket-based communication, it delivers a responsive, real-time interface accessible from any browser. Unlike Astor, the long-established desktop-based TANGO Manager, Polka requires no client-side installation and supports platform-independent access for both administrators and operators. While Astor remains effective for quick diagnostics and device server control via its Java GUI, Polka offers a modernized approach to the same core functionalities, reintroducing multi-database support, Starter editing, and branch migration. It also brings refreshing tools for pooling configuration profiling with visualizations and delivers updated statistics dashboards. This paper will present Polka’s architecture, key features, and operational benefits in scientific infrastructures. The comparison with Astor highlights how Polka preserves core TANGO management capabilities while introducing scalable, web-based enhancements that address the needs of modern distributed control systems.L. Zytniak, K. Fugiel, K. Klimczyk, P. Moćko, T. Madej  S
+   Page: 2
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD060.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD060
+   Abstract: Innovation Sp z o. o. [Ltd.]S. Rubio-Manrique  ALBA Synchrotron (Spain)
+------------------------------------------------------------
+55. Paper ID: THPD061
+   Title: Interfacing custom (EPICS) software with in-house developed frame-grabbers & commercial cameras
+   Page: 1460
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD061.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD061
+   Abstract: Integrating machine-vision system cameras in an experimental setup can be a tedious and perilous process. First, there is the challenge of adapting a commercial solution to a slightly different environment or mission than the one for which it was originally designed. Second, the design may involve b...
+------------------------------------------------------------
+56. Paper ID: THPD062
+   Title: Integrated control systems for time-resolved RIXS at LCLS-II: design and operational challengesTHMR
+   Page: 013
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD062.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD062
+   Received: 16 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe newly enhanced LCLS-II X-ray laser at SLAC National Accelerator Laboratory represents a major advancement in X-ray science, providing unprecedented capabilities for probing ultrafast dynamics in chemistry, materials science, biology,...
+------------------------------------------------------------
+57. Paper ID: THPD063
+   Title: The LCLS-II modular optical delivery system: lessons learnedTHMR
+   Page: 005
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD063.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD063
+   Received: 12 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe LCLS-II optical delivery system supports multiple interaction points across multiple experiment hutches using only a handful of laser sources. This reduces financial burden and space usage at the cost of increased complexity for the ...
+------------------------------------------------------------
+58. Paper ID: THPD064
+   Title: Design and control of liquid sample delivery systems at LCLSTHMR
+   Page: 004
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD064.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD064
+   Received: 12 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeThe Linac Coherent Light Source (LCLS) at SLAC National Accelerator Laboratory is a pioneering X-ray free-electron laser that provides researchers with the ability to investigate matter at atomic and molecular scales with unprecedented t...
+------------------------------------------------------------
+59. Paper ID: THPD065
+   Title: Upgrades to the FACET-II data acquisition system
+   Page: 1465
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD065.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD065
+   Abstract: The Data Acquisition System (DAQ) at FACET-II collects and saves synchronized, time-stamped data from various diagnostics on the linac and experimental area, including digital cameras and devices on the EPICS control system. During data acquisition, the camera input-output controllers (IOC) save ima...
+------------------------------------------------------------
+60. Paper ID: THPD066
+   Title: Automating x-ray beam alignment processes with the split-and-delay graphical user interface at LCLS
+   Page: 1468
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD066.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD066
+   Abstract: At SLAC National Accelerator Laboratory's Linac Coherent Light Source (LCLS), a series of optics and diodes in the X-ray Correlation Spectroscopy (XCS) beam line's split-and-delay chamber divide the beam into two equal intensity pulses. One pulse is intentionally delayed, facilitating X-ray Photon C...
+------------------------------------------------------------
+61. Paper ID: THPD067
+   Title: EPICS IOC development for high-speed, high-resolution imaging with the AXIS-SXRF-
+   Page: 60
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD067.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD067
+   Abstract: camera1472At SLAC National Accelerator Laboratory, we recently integrated a high-performance AXIS back-illuminated CMOS camera with Gpixel GSENSE6060BSI sensor into the EPICS control system to support advanced imaging and spectroscopy applications. The AXIS camera features a 6144 × 6144 pixel sensor...
+------------------------------------------------------------
+62. Paper ID: THPD068
+   Title: EPICS in practice at LCLSTHMR
+   Page: 008
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD068.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD068
+   Received: 12 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeAt LCLS, EPICS plays a central role in our controls architecture. IOCs are used to interface directly or indirectly with almost all experimental hardware supporting our heterogenous requirements. EPICS network protocols are used for maki...
+------------------------------------------------------------
+63. Paper ID: THPD070
+   Title: Logging a new era at the APS using BELYTHMG
+   Page: 007
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD070.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD070
+   Received: 05 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeAs the “Dark Year” of Advanced Photon Source Upgrade (APS-U) concludes, a new logbook is essential to document the process of bringing the facility back online. The Best Electronic Logbook Yet (BELY) has been developed and deployed as a ...
+------------------------------------------------------------
+64. Paper ID: THPD071
+   Title: A multi-level monitoring interface for the SKA Central Signal Processor using the Taranta synoptic viewTHMG
+   Page: 012
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD071.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD071
+   Received: 20 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeGraphical user interfaces (GUIs) play a critical role in the operation and maintenance of large-scale distributed control systems. In this work, we present a synoptic-based visualization for the Central Signal Processor (CSP) of the SKA ...
+------------------------------------------------------------
+65. Paper ID: THPD072
+   Title: Integrated display management for control screens at APS accelerator complex
+   Page: 1478
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD072.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD072
+   Abstract: The Advanced Photon Source (APS) accelerator employs both MEDM and CSS Phoebus as display managers to support legacy control screens and the new displays introduced during the APS Upgrade project. This dual-system setup presents challenges in the organization, deployment, and maintenance of accelera...
+------------------------------------------------------------
+66. Paper ID: THPD073
+   Title: Enhancing user experience through GUIs and helper routines at MOGNO, the micro and nano tomography beamline at SIRIUSTHMG
+   Page: 011
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD073.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD073
+   Received: 15 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeSince its inception at the first Brazilian synchrotron (UVX), the tomography beamline group has been concerned with the beamline’s usability, recognizing that beamline operation can be a significant challenge for users. This has been car...
+------------------------------------------------------------
+67. Paper ID: THPD074
+   Title: Elettra Commander: A flexible web interface on large touchscreens
+   Page: 1482
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD074.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD074
+   Abstract: Elettra Commander is an innovative web interface designed to centralize particle accelerator operations. It integrates web-based and native user interfaces into a unified platform, simplifying control tasks. A key feature is the dynamic integration of machine synoptics, which display accurately scal...
+------------------------------------------------------------
+68. Paper ID: THPD076
+   Title: Pycumbia: Bridging high-performance control logic and Python simplicity for modern UIs
+   Page: 1485
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD076.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD076
+   Abstract: Pycumbia is a Python binding to the high-performance C++ cumbia framework, designed to simplify the development of control system applications without sacrificing responsiveness or scalability. It offers a user-friendly interface while maintaining the speed, concurrency, and low memory footprint of ...
+------------------------------------------------------------
+69. Paper ID: THPD077
+   Title: WRAP: Integrating an event processing framework
+   Page: 1489
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD077.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD077
+   Abstract: The Web Rapid Application Platform (WRAP) provides a centralised, low-code environment for building Graphical User Interfaces (GUIs) through an intuitive drag-and-drop interface. These GUIs act as high-level user interfaces to the complex network of devices within CERN’s accelerator control system. ...
+------------------------------------------------------------
+70. Paper ID: THPD078
+   Title: Preparing the migration of Python GUIs from Qt
+   Page: 5
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD078.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD078
+   Abstract: to Qt6 at CERN1495The use of Python in CERN's particle accelerator domain has grown steadily over the last decade. For non-software developers, it integrates well into the reality of a physics laboratory, where people who develop hardware or design operational workflows often author associated softw...
+------------------------------------------------------------
+71. Paper ID: THPD079
+   Title: Enhancing CERN experimental areas beamline configuration management with data-driven schematics
+   Page: 1500
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD079.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD079
+   Abstract: The beamlines in CERN's experimental areas are continuously evolving to meet the demands of a rich and diverse physics program. Various data management systems are used to efficiently plan, document, and track this evolution, describing past, present, and future beamline layouts, including equipment...
+------------------------------------------------------------
+72. Paper ID: THPD080
+   Title: Using Grafana as a representation layer for control data at the European XFELTHMG
+   Page: 008
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD080.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD080
+   Abstract: use link to access more material from this paper's primary codeAt European XFEL the control system Karabo has been developed for operating photon beamlines and instruments. The time series database InfluxDB is used as a backend for logging control data. Whilst Karabo exposes interfaces to retrieve a...
+------------------------------------------------------------
+73. Paper ID: THPD081
+   Title: myLog: A modern, integrated logbook for scientific collaboration at European XFELTHMG
+   Page: 013
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD081.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD081
+   Received: 06 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeScientific experiments at large-scale research facilities require flexible and collaborative tools to document, discuss, and track experimental progress. We introduce myLog*, a new logbook solution developed at European XFEL after four y...
+------------------------------------------------------------
+74. Paper ID: THPD082
+   Title: Streamlining Phoebus OPI screen creation and maintenance with OPI-Generator
+   Page: 1506
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD082.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD082
+   Abstract: With the transition from Eclipse-based Control System Studio (CS-Studio) to the Phoebus platform now complete, the focus has shifted to the development and maintenance of Operator Interface (OPI) screens for Phoebus. The "opi-generator" package offers a streamlined solution for generating properly f...
+------------------------------------------------------------
+75. Paper ID: THPD083
+   Title: Redesign of the Timeline Generator at Fermilab using a web-based Flutter application, GraphQL API and an IOC
+   Page: 1512
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD083.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD083
+   Abstract: The control system at Fermilab is undergoing an evolution with a shift towards web-based applications with connections to the EPICS infrastructure. The Timeline Generator (TLG) is an application that serves to coordinate events across the lab using different timing links. These links include the Tev...
+------------------------------------------------------------
+76. Paper ID: THPD084
+   Title: An Agile/XP software development process for modernizing the accelerator control system at Fermilab
+   Page: 1515
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD084.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD084
+   Abstract: THMG014use link to access more material from this paper's primary codeFermilab is undergoing the most ambitious upgrade to its accelerator control system of the 21st century. As part of the ACORN project, hundreds of legacy control system applications written in C/C++ will be re-imagined and develop...
+------------------------------------------------------------
+77. Paper ID: THPD087
+   Title: CSS to Phoebus transition at KIT
+   Page: 1518
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD087.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD087
+   Abstract: The two accelerators test facilities KARA and FLUTE at the Karlsruhe Institute of Technology have been using Control System Studio as the main GUI for over ten years. The migration to Phoebus allows us to renew the full middle layer stack of services, including alarm server, logbook, channel finder ...
+------------------------------------------------------------
+78. Paper ID: THPD088
+   Title: Maintainable web interfaces at beamlines
+   Page: 1524
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD088.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD088
+   Abstract: Development of web-based applications for beamline controls and data analysis has become increasingly common as labs seek to take advantage of modern browser capabilities and improved user experience. Implementing any new controls interface comes with challenges, but web-based applications present e...
+------------------------------------------------------------
+79. Paper ID: THPD089
+   Title: Augmented reality for accelerator operations: A virtual control room prototype
+   Page: 1530
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD089.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD089
+   Abstract: Particle accelerator control rooms rely on fixed workstations with multiple monitors and on-site personnel, limiting operational flexibility. When experts connect remotely—whether for troubleshooting, monitoring, or collaboration—current setups often lack sufficient screen space, forcing users to to...
+------------------------------------------------------------
+80. Paper ID: THPD090
+   Title: Streamlining and updating user interfaces for LANSCE operations using Python
+   Page: 1533
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD090.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD090
+   Abstract: This poster describes the work and design process for updating user interfaces used for operations at Los Alamos Neutron Science Center (LANSCE) from the Tcl/Tk language to the Python language. Python has become a golden standard in the software industry and has a wide variety of libraries and plugi...
+------------------------------------------------------------
+81. Paper ID: THPD094
+   Title: A new accelerator user experience working groupTHMG
+   Page: 009
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD094.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD094
+   Received: 06 Sep 2025
+   Abstract: use link to access more material from this paper's primary codeDuring February 26–28, 2025, the first-ever particle accelerator user interface/user experience (UI/UX) workshop was held at SLAC. Attendees had backgrounds ranging from software development to control systems management and human factor...
+------------------------------------------------------------
+82. Paper ID: THPD095
+   Title: PyDM: Updates and roadmap
+   Page: 1535
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD095.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD095
+   Abstract: PyDM (Python Display Manager) is an open-source software platform designed to simplify the development of user interfaces for control systems, leveraging Python's power, flexibility and large 3rd party library support. PyDM provides a no-code, drag- and-drop system to make simple screens, as well as...
+------------------------------------------------------------
+83. Paper ID: THPD096
+   Title: Managing shifts in the NA
+   Page: 61
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD096.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD096
+   Abstract: /SHINE experiment: development of the shift scheduler system1538The NA61/SHINE experiment (SPS Heavy Ion and Neutrino Experiment) is a high-energy particle spectrometer at CERN, using the Super Proton Synchrotron (SPS). With the SPS providing protons and various ions, NA61/SHINE can study a wide ran...
+------------------------------------------------------------
+84. Paper ID: THPD097
+   Title: A server for the ATLAS time machine
+   Page: 1543
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD097.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD097
+   Abstract: The Argonne Tandem Linear Accelerating System (ATLAS) facility at Argonne National Laboratory is a National User Facility capable of delivering ion beams from hydrogen to uranium. The existing tune archiving system, which utilizes Corel’s Paradox relational database management software, is responsib...
+------------------------------------------------------------
+85. Paper ID: THPD098
+   Title: EPICS control system for Beam Operation at Saraf Linac Accelerator
+   Page: 1546
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD098.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD098
+   Abstract: The CEA Saclay Irfu is responsible for most of the EPICS control system for the Saraf linac accelerator located at Soreq in Israel. This scope includes the control and the tuning of the beam. The accelerator is commissioned by disciplines (vacuum, RF, cryogenics…) and sections. For this purpose, we ...
+------------------------------------------------------------
+86. Paper ID: THPD099
+   Title: Worry-free Experimental Metadata collection tool for Tango-Controls/TINE and HDF
+   Page: 5
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD099.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD099
+   Abstract: Can software run unattended for years, reliably supporting scientific experiments? Since 2016, the P05 beamline at Hereon, DESY, Germany, has operated an experimental metadata collection system that requires close to zero maintenance. This software has supported hundreds of experiments, contributing...
+------------------------------------------------------------
+87. Paper ID: THPD100
+   Title: Smart guided commissioning of industrial control systems
+   Page: 1551
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD100.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD100
+   Abstract: This paper proposes a web application to assist in commissioning of industrial control systems with guided functional tests. The tests verify that trigger conditions produce expected responses within the control system by automatically reading process states from the controllers (e.g., PLCs). The co...
+------------------------------------------------------------
+88. Paper ID: THPD101
+   Title: A flexible validation framework for streamlining hardware testing in accelerator control systems
+   Page: 1555
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD101.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD101
+   Abstract: A new high-performance Sensors, Acquisition and Motion Control system (SAMbuCa) is under development at CERN to address the challenging requirements of motion control for beam intercepting devices such as the collimators of the Large Hadron Collider. These requirements include high precision in extr...
+------------------------------------------------------------
+89. Paper ID: THPD102
+   Title: Continuous Integration meets industrial automation: testing industrial controls frameworks
+   Page: 1561
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD102.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD102
+   Abstract: Continuous Integration (CI) pipelines are a cornerstone of modern software development, enabling early bug detection and robust validation across all system layers. Extending this concept to industrial automation introduces unique challenges due to the involvement of real hardware and vendor-specifi...
+------------------------------------------------------------
+90. Paper ID: THPD103
+   Title: From testing to verification: a comprehensive methodology for industrial controls frameworks
+   Page: 1567
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD103.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD103
+   Abstract: Industrial control frameworks frequently rely on object representations to manage complex devices found in the field. However, traditional testing methods often struggle to comprehensively validate internal state transitions of these objects, particularly as their state spaces expand due to increasi...
+------------------------------------------------------------
+91. Paper ID: THPD104
+   Title: Scalable and standardized PLC development: an automated framework for CERN's Cooling and Ventilation systems
+   Page: 1573
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD104.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD104
+   Abstract: This paper presents an automated development and testing framework for PLC-based control systems operating CERN’s Cooling and Ventilation (CV) plants, addressing the challenge of engineering numerous new systems annually while maintaining over 500 existing ones with constrained resources. The framew...
+------------------------------------------------------------
+92. Paper ID: THPD105
+   Title: Automated testing of the integrated computer control system at the National Ignition Facility
+   Page: 1578
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD105.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD105
+   Abstract: This paper describes the Automated Shot Tester (AST), a test automation framework designed to comprehensively test experiments performed using the Nation Ignition Facility’s (NIF) Integrated Computer Control System (ICCS). The AST enables the automatic testing of diverse experiment configurations on...
+------------------------------------------------------------
+93. Paper ID: THPD108
+   Title: Process orchestration and system configuration in the MeerKAT radio telescope
+   Page: 1584
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD108.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD108
+   Abstract: The Control and Monitoring (CAM) system of the MeerKAT telescope is highly distributed, necessitating a reliable and automated framework for configuring, deploying, and managing the lifecycle of its many software processes. System configuration follows a hybrid approach using static and dynamic conf...
+------------------------------------------------------------
+94. Paper ID: THPD109
+   Title: Migration of SNS cryogenic system alarms from the softioc-based alarm handler to BEASTSince inception, the cryogenic system at Spallation Neutron Source (SNS) has been using a softioc-based alarm handler. It remained in place until the migration of all system alarms to the Best Ever Alarm System Toolkit (BEAST) in
+   Page: 2024
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD109.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD109
+   Abstract: . Although other SNS systems have migrated to BEAST, the cryogenic system could not transition to BEAST due to critical operational requirements. However, the addition of seven new cryomodules during the SNS Proton Power Upgrade (PPU) project necessitated the move from the softioc-based alarm handle...
+------------------------------------------------------------
+95. Paper ID: THPD110
+   Title: A client for the ATLAS time machineThe Argonne Tandem Linear Accelerating System (ATLAS) facility at Argonne National Laboratory is a National User Facility capable of delivering ion beams from hydrogen to uranium. The existing tune archiving system, which utilizes Corel’s Paradox relational database management software, is responsible for retrieving and restoring machine parameters from previously optimized configurations. However, the Paradox platform suffers from outdated support, a proprietary programming language, and limited functionality, prompting the need for a modern replacement. The client for the new system is a PySide
+   Page: 6
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THPD110.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THPD110
+   Abstract: /QML based application. Its user interface has been designed with human usability and simplicity in mind, and feedback from ATLAS operators has played a key role in guiding the development process. In addition, it expands upon the functionality of the Paradox platform in a number of ways. For one, t...
+------------------------------------------------------------

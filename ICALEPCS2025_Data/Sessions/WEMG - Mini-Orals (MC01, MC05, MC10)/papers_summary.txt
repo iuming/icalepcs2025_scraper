@@ -1,0 +1,152 @@
+Session: WEMG - Mini-Orals (MC01, MC05, MC10)
+Session ID: 1242-wemg
+URL: https://meow.elettra.eu/86/session/1242-wemg/index.html
+Scrape time: 2025-09-27 11:23:49
+Paper count: 18
+Available PDFs: 16/18
+================================================================================
+
+1. Paper ID: WEMG001
+   Title: Laser Megajoule facility status report
+   Page: 766
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG001
+   Abstract: The Laser MegaJoule, a 176-beam laser facility developed by CEA, is located near Bordeaux. It is part of the French Simulation Program, which combines improvement of theoretical models used in various domains of physics and high performance numerical simulation. It is designed to deliver about 1.4 M...
+------------------------------------------------------------
+2. Paper ID: WEMG002
+   Title: SKA telescope control system in
+   Page: 2025
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG002
+   Abstract: It is 2025 and the SKA Telescope Control System has come a long way since the start of construction. The outline of the software architecture and some key technology decisions (including the choice of Tango) were made early. To keep the geographically distributed teams engaged, and avoid creating si...
+------------------------------------------------------------
+3. Paper ID: WEMG003
+   Title: First phase of control system for compact Muon Linac at J-PARC
+   Page: 772
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG003
+   Abstract: A Muon Linear accelerator (Muon Linac) for the muon g-2/EDM experiment is currently under construction at Japan Proton Accelerator Research Complex (J-PARC). The objective of this project is to accelerate thermal muons (25 meV at 300 K) to 212 MeV, marking the world’s first implementation of muon ac...
+------------------------------------------------------------
+4. Paper ID: WEMG004
+   Title: The EuAPS betatron radiation source control system
+   Page: 776
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG004
+   Abstract: EuAPS (EuPRAXIA Advanced Photon Source) is a project carried out in the EuPRAXIA context and financed by the Italian Ministry in the Recovery Europe plan framework. A new advanced betatron radiation source, obtained by exploiting plasma LWFA, is currently being realized at the Laboratori Nazionali d...
+------------------------------------------------------------
+5. Paper ID: WEMG005
+   Title: LCLS-II cavity heater controls: design, operation, and accuracy
+   Page: 781
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG005
+   Abstract: The SLAC National Accelerator Laboratory's upgrade to the LCLS-II, featuring a 4 GeV superconducting linear accelerator with 37 cryomodules and two helium refrigeration systems supporting 4 kW at 2.0 K, represents a significant advancement in accelerator technology. Central to this upgrade is a 2K s...
+------------------------------------------------------------
+6. Paper ID: WEMG006
+   Title: An FPGA-based autoencoder model for real-time RF signal denoising for industrial accelerators
+   Page: 785
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG006
+   Abstract: A challenge that industrial particle accelerators face is the high amounts of noise in sensor readings. This noise obscures essential beam diagnostic and operational data, limiting the amount of information that is relayed to machine operators and beam instrumentation engineers. Machine learning-bas...
+------------------------------------------------------------
+7. Paper ID: WEMG007
+   Title: Control and tuning of complex bend magnet for proposed NSLS-II upgradeThe NSLS-II upgrade program investigates the imple-mentation of complex bend magnets based on permanent magnet quadrupoles (PMQs) to achieve ultra-low emit-tance and enhanced brightness. While PMQs provide high field gradients and compact lattice configurations, they also introduce challenges in tunability, thermal stability, radiation resistance, and field quality control. This paper presents progress on the design and assembly of Halbach-style magnets constructed from
+   Page: 16
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG007.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG007
+   Abstract: permanent magnet (PM) wedges. The control system is designed to achieve precise magnetic field quality through a nonlinear multi-input multi-output (MIMO) optimization framework. To address this nonlinear MIMO challenge, machine learning approaches are proposed to support assembly objectives. To ena...
+------------------------------------------------------------
+8. Paper ID: WEMG008
+   Title: Object oriented industrial I/O
+   Page: 790
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG008.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG008
+   Abstract: Abstract The Los Alamos Neutron Science Center (LANSCE ) has completed a significant modernization effort, migrating from the legacy RICE control system to an entirely EPICS-based infrastructure. A key enabler of this transition has been the development and deployment of modular, object-oriented Ind...
+------------------------------------------------------------
+9. Paper ID: WEMG009
+   Title: Modernizing FPGA development using the DESY FPGA firmware framework
+   Page: 796
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG009.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG009
+   Abstract: Brookhaven National Laboratory (BNL) is currently developing new hardware description language (HDL) code and embedded software for the Electron-Ion Collider (EIC) control system. Part of this effort is modernizing the development process itself, leveraging methodologies and tools that were initiall...
+------------------------------------------------------------
+10. Paper ID: WEMG010
+   Title: Proton pulse charge calculation algorithm in Beam Power Limiting System at the Spallation Neutron Source
+   Page: 801
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG010.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG010
+   Abstract: A proton pulse charge calculation algorithm in the Beam Power Limiting System (BPLS) at the Spallation Neutron Source (SNS) was developed and implemented in an FPGA. The algorithm calculates one-minute running average of the pulse charges and issues a fault to the Personal Protection System (PPS) an...
+------------------------------------------------------------
+11. Paper ID: WEMG011
+   Title: A high-precision motion profile data stream pipeline for LCLS-II fast wire scanner
+   Page: 805
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG011.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG011
+   Abstract: The LCLS-II is the first X-ray Free Electron Laser (XFEL) to utilize continuous-wave superconducting accelerator technology (CW-SCRF), capable of delivering X-ray pulses at repetition rates up to 1 MHz. The LCLS-II fast wire scanner motion control system, based on the Aerotech Ensemble controller, i...
+------------------------------------------------------------
+12. Paper ID: WEMG012
+   Title: Control system information exchange based on data models
+   Page: 810
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG012.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG012
+   Abstract: Many control algorithms or optimisation procedures profit from a consistent set of data which is available with a high frequency: e.g. machine learning or automated commissioning. Modern distributed control systems allow combining and presenting data based on data models, which are then transported ...
+------------------------------------------------------------
+13. Paper ID: WEMG014
+   Title: Improving performance and reliability of a Python-based EPICS IOC by switching to pyDevSup
+   Page: 814
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG014.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG014
+   Abstract: The power supplies used for FOFB correctors at SIRIUS expose only electrical current values, making it necessary to perform conversions to and from beam kick values. To take advantage of the canonical Python implementation of this conversion, a separate IOC was developed using pyEPICS and PCASPy. Th...
+------------------------------------------------------------
+14. Paper ID: WEMG015
+   Title: Upgrading the ATLAS tune archiving system
+   Page: 819
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG015.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG015
+   Abstract: The Argonne Tandem Linear Accelerating System (ATLAS) facility at Argonne National Laboratory is a National User Facility capable of delivering ion beams from hydrogen to uranium. The existing tune archiving system, which utilizes Corel’s Paradox relational data-base management software, is responsi...
+------------------------------------------------------------
+15. Paper ID: WEMG016
+   Title: Status of development and application of the Pyapas at HEPS
+   Page: 823
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG016.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG016
+   Abstract: To meet the stringent requirements of beam commissioning at the High Energy Photon Source (HEPS), China’s first fourth-generation high-energy synchrotron light source, a new high-level application (HLA) framework named Pyapas was developed entirely in Python. Designed for flexibility and maintainabi...
+------------------------------------------------------------
+16. Paper ID: WEMG017
+   Title: Modular scientific SCADA suite with Sardana and Taurus – latest developments
+   Page: 826
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG017.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG017
+   Abstract: Sardana* and Taurus\*\* are community-driven, open-source SCADA solutions that have been used for over a decade in scientific facilities, including synchrotrons (ALBA, DESY, MAX IV, SOLARIS) and laser laboratories (MBI-Berlin). Taurus is a Python framework for building both graphical and command-lin...
+------------------------------------------------------------
+17. Paper ID: WEMG018
+   Title: HL-LHC Inner Triplet String controls and software architecture
+   Page: 831
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG018.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG018
+   Abstract: The High Luminosity-Large Hadron Collider (HL-LHC) project at CERN aims to increase the integrated luminosity of the Large Hadron Collider (LHC). As an important milestone of the HL-LHC project, the scope of the Inner Triplet (IT) String test facility is to represent the various operation modes and ...
+------------------------------------------------------------
+18. Paper ID: WEMG019
+   Title: Implementation and scalability analysis of TSPP for Vacuum Framework
+   Page: 836
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WEMG019.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMG019
+   Abstract: SCADA (Supervisory Control and Data Acquisition) systems traditionally acquire data from PLCs through polling. The Time Stamped Push Protocol (TSPP), on the other hand, enables a PLC to timestamp and push data to the SCADA at its own discretion. The Vacuum Control Systems for CERN accelerators are p...
+------------------------------------------------------------

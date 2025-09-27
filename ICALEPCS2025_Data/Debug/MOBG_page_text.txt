@@ -1,0 +1,76 @@
+
+
+
+
+
+
+
+
+
+        MOBG MC07 Functional Safety and Protection Systems
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ICALEPCS2025 - ProceedingsChicago
+
+
+Home
+        — Session
+        — Classification
+        — Authors 
+Institutes
+        — DOI of Institutes
+        — Keywords
+
+
+
+
+
+
+
+
+
+MOBG
+
+
+                -
+            
+
+                MOBG MC07 Functional Safety and Protection Systems
+            
+
+                22 Sep 2025, 11:15 -
+                12:15
+            
+
+
+            Chair: Ronaldo Mercado (Diamond Light Source)
+        
+
+MOBG001Design and implementation of the ESS personnel safety systemThe European Spallation Source (ESS) in Lund, Sweden, is a state-of-the-art research facility featuring the world’s most powerful linear proton accelerator and a high-intensity neutron source. ESS employs a comprehensive Personnel Safety System (PSS), which integrates several safety interlock systems distributed across the facility. These systems operate independently, but are connected via a centralized interlink, which allows them to coordinate hazard mitigation and determine the facility’s readiness for proton beam generation and neutron production. The ESS PSS architecture is designed to provide a reliable and robust safety framework, with a strong focus on scalability, upgradeability, and maintainability to support long-term and efficient operation. It is based on the Nexus PSS, a PLC-based system that manages communication between distributed safety subsystems. A fiber optic ring network ensures real-time, fail-safe communication with high availability and built-in redundancy. This design allows quick response to safety events and supports system reconfiguration in case of failures while maintaining operational integrity. This paper provides an overview of the ESS PSS framework, including its integration, communication infrastructure, and approaches to key safety challenges.A. Petrushenko, V. Harahap  European Spallation SourceCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+MOBG003New machine protection system at the Spallation Neutron Source – design process and performance analysis30A New Machine Protection System (MPS) at the Spallation Neutron Source (SNS) was developed and implemented on µTCA-based hardware platforms. The system monitors more than 2500 field inputs and shuts off the beam within 10 µs if adverse events occur. We will present system level design process of various firmware and software components as well as the system integration into EPICS environment. The performance analysis of the MPS after two SNS run cycles will also be presented.M. Bobrek, H. Hao, K. Kasemir, K. Vodopivec, T. Justice  Oak Ridge National LaboratoryPaper: MOBG003DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-MOBG003About:  Received: 04 Sep 2025 — Revised: 09 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+MOBG004Current state and improvements of the luminescent screen protection system in the Karabo control system at the European XFEL35During the startup, maintenance and user program a stable beam conditions are crucial for smooth operation of beamlines and instruments at many light sources, including European XFEL. For visual verification of the beam position and jitter, mostly invasive luminescent screens are used. These screens made of various materials are located at several locations along the beam path and can withstand particular photon intensity and flux. Excessive intensity within few x-ray pulses may damage the screen resulting in increased maintenance costs and operational down time. At the European XFEL to protect these screens a set of Karabo control system services are deployed. The main functionality of these services includes calculation of screen damage thresholds and estimation of actual photon flux. In the case of an overdose the user is warned, the screen is retracted and moved to a predefined safe position. In the contribution the current protection system and upcoming improvements of the optical luminescent screens in the Karabo control system at the European XFEL is presented.I. Karpics, A. Koch, A. García-Tabarés Valdivieso  European X-Ray Free-Electron LaserPaper: MOBG004DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-MOBG004About:  Received: 02 Sep 2025 — Revised: 22 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+MOBG005Architecture of the personnel protection systems for Spallation Neutron Source Second Target Station40Oak Ridge National Laboratory (ORNL) is implementing a major upgrade to the Spallation Neutron Source (SNS) facility, encompassing the addition of the Second Target Station (STS). Preliminary design reviews have been conducted on several STS Personnel Protection Systems (PPS). The reviews focused primarily on the integration with the existing SNS PPS, the new proton transport tunnel, and the target areas. Development of the PPS is ongoing, to ensure a coherent safety system with the mission of protecting users and workers from prompt radiation hazards while providing high beam availability to operations. The STS PPS element in the Integrated Control System (ICS) is a facility-wide system composed of multiple safety subsystems, including the Ring to Second Target (RTST) beam transport tunnel, Target, Bunker and Instruments. Personnel working in all these geographic areas are protected by modular reliable PPS solutions. The safety system enforces access controls, radiation monitoring, beam destination control, and application of critical device inhibit upon detection of abnormal condition. It utilizes well-documented process, Common Industrial Protocol (CIP) safety, pulsed test, and redundancy to achieve the desire Safety Integrity Level (SIL). This paper gives an architectural overview of the STS PPS and a detailed safety plan for the SNS facility, addressing safety solutions and human factors.C. Michaelides, S. Hartman  Oak Ridge National LaboratoryPaper: MOBG005DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-MOBG005About:  Received: 09 Sep 2025 — Revised: 22 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+
+
+

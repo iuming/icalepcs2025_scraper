@@ -1,0 +1,32 @@
+Session: THCG - MC15 Feedback Systems and Optimization
+Session ID: 1261-thcg
+URL: https://meow.elettra.eu/86/session/1261-thcg/index.html
+Scrape time: 2025-09-27 11:27:47
+Paper count: 3
+Available PDFs: 2/3
+================================================================================
+
+1. Paper ID: THCG001
+   Title: Fast orbit feedback using the GSVD for systems with multiple slow corrector arraysAdvances in detector speed and resolution at
+   Page: 4
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THCG001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THCG001
+   Abstract: th generation light sources make electron beam stability a critical requirement. At Diamond-II, the fast orbit feedback (FOFB) will stabilise the beam using 252 beam position monitors and two actuator arrays of 252 slow and 138 fast correctors. We previously proposed an approach based on the general...
+------------------------------------------------------------
+2. Paper ID: THCG004
+   Title: Energy optimal predictive controller for chiller-based cooling plants of accelerator facilities
+   Page: 1176
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THCG004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THCG004
+   Abstract: Cooling plants are energy-intensive systems which enable ideal thermodynamical conditions for the smooth operation of accelerator facilities. Among this class of plants, chilled water production systems, used to bring cooling water from high to low temperatures, are commonly found. The automatic con...
+------------------------------------------------------------
+3. Paper ID: THCG005
+   Title: PETRA-IV FOFB System Integration Test Setup
+   Page: 1183
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THCG005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THCG005
+   Abstract: ​The PETRA-IV Fast Orbit Feedback (FOFB) system will be a large-scale Multi-Input Multi-Output (MIMO) control system, utilizing 790 Beam Position Monitors (BPM) and 560 Fast Corrector Magnets (FCM) to maintain the desired orbit trajectory. Data acquisition and distribution will be managed across 16 ...
+------------------------------------------------------------

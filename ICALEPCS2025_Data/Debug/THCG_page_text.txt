@@ -1,0 +1,79 @@
+
+
+
+
+
+
+
+
+
+        THCG MC15 Feedback Systems and Optimization
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        ICALEPCS2025 - ProceedingsChicago
+
+
+Home
+        — Session
+        — Classification
+        — Authors 
+Institutes
+        — DOI of Institutes
+        — Keywords
+
+
+
+
+
+
+
+
+
+THCG
+
+
+                -
+            
+
+                THCG MC15 Feedback Systems and Optimization
+            
+
+                25 Sep 2025, 13:45 -
+                15:00
+            
+
+
+            Chair: Yuke Tian (Brookhaven National Laboratory)
+        
+
+THCG001Fast orbit feedback using the GSVD for systems with multiple slow corrector arraysAdvances in detector speed and resolution at 4th generation light sources make electron beam stability a critical requirement. At Diamond-II, the fast orbit feedback (FOFB) will stabilise the beam using 252 beam position monitors and two actuator arrays of 252 slow and 138 fast correctors. We previously proposed an approach based on the generalised singular value decomposition (GSVD), a two-matrix factorisation, to decouple the system into two-input modes controlled by both slow and fast correctors, and single-input modes controlled by slow correctors alone. This approach assumed identical dynamics for all correctors within each array. However, recent developments have shown that variations in vessel geometries and cooling channels introduce significant differences in corrector bandwidths, particularly for the slow correctors in the horizontal plane. Specifically, Diamond-II will have at least three distinct types of slow correctors in the horizontal plane. To address this, we extend the GSVD-based approach with balancing input filters to incorporate multiple slow corrector arrays with different dynamics. We also introduce a new regularisation matrix that preserves controller properties between the original and mode spaces for any choice of regularisation parameter. We analyse the resulting control system and present simulation results from preliminary Diamond-II data, demonstrating that the control specifications are met.H. Kim, H. Studholme, I. Kempf  University of OxfordS. Banerjee, L. Bobb  Diamond Light SourceW. Heath  Bangor UniversityCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+THCG002Automation with Bayesian optimization in the Karabo SCADA systemAutomation within the control system environment is a strategic goal at the European XFEL facility for various reasons: staff can be allocated more efficiently, procedures can be standardized to increase data quality, operator errors are minimized, and less experienced users can operate instruments. Prime candidates for automation are often recurring procedures during facility operation, such as beam-alignment tasks. Therein, a set of motors/mirrors is moved to optimize a characteristic property of the system at hand, such as the beam intensity or the beam position. This type of problem can be described more generally as the optimization of an expensive-to-evaluate, and often multivariate black-box function. A well-established and efficient method to address such problems is Bayesian Optimization (BO). In this contribution a software is presented, which uses BO to automate the setup of scientific instrumentation, and which is highly adaptable towards a broad range of use-cases. The software is implemented within the Karabo supervisory control and data acquisition system and uses the botorch library for BO.F. Sohn, D. Ferreira de Lima, D. Doblas-Jimenez, L. Gelisio, M. Izquierdo, P. Grychtol, P. Zalden, P. Bhardwaj, S. Birnsteinova, S. Hauf  European X-Ray Free-Electron LaserCite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+THCG003Design of a robust controller based on loop-shaping for quick-scanning monochromator1172Quick-scanning Double Crystal Monochromator (QDCM) is core equipment of the Quick-scanning X-ray Absorption Fine Structure (QXAFS) experimental method. To realize the sub-second temporal resolution of QXAFS method, QDCM is responsible for achieving a reproducible oscillatory movement of monochromator crystals with a given frequency and amplitude around Bragg angle. A new robust controller design method is proposed for QDCM system. This controller, based on the loop-shaping principle in frequency-domain, considers the effect of nonlinearities and uncertainties in low frequency region and the suppression of vibration mode in high frequency region. The results are shown to demonstrate the feasibility of this method for the QDCM fast-scan seeking.Z. Yue, G. Li, G. Lei, X. Deng, H. Liang, L. Zheng, Y. Lu  Institute of High Energy PhysicsPaper: THCG003DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-THCG003About:  Received: 07 Sep 2025 — Revised: 24 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+THCG004Energy optimal predictive controller for chiller-based cooling plants of accelerator facilities1176Cooling plants are energy-intensive systems which enable ideal thermodynamical conditions for the smooth operation of accelerator facilities. Among this class of plants, chilled water production systems, used to bring cooling water from high to low temperatures, are commonly found. The automatic control system of such plant is usually complex due to the large number of correlated control inputs available, rendering it particularly challenging to minimize its energy consumption when solely relying on conventional control methods (e.g., PID and/or if-based logic). In 2024, CERN's Engineering department partnered with the university Politecnico di Milano to develop an energy optimal model-predictive controller (MPC) for one of the critical chilled water production plants used for the cooling of CERN's flagship accelerator, the Large Hadron Collider. This 18-month collaboration is well underway, and this paper explores the motivational and organizational aspects of the project, as well as highlights the technical solution proposed, the challenges faced to date, and how these were overcome. Simulation-based results are presented for a detailed performance comparison between MPC and the currently used rule-based logic controller. Finally, the architecture of controls and operator interface for the MPC deployment in the real plant are discussed, in view of extending this optimal control solution to numerous similar systems at CERN.D. Monteiro, N. Bunijevac  European Organization for Nuclear ResearchA. La Bella, L. Boca de Giuli, L. Nigro  Politecnico di MilanoPaper: THCG004DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-THCG004About:  Received: 06 Sep 2025 — Revised: 24 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+THCG005PETRA-IV FOFB System Integration Test Setup1183​The PETRA-IV Fast Orbit Feedback (FOFB) system will be a large-scale Multi-Input Multi-Output (MIMO) control system, utilizing 790 Beam Position Monitors (BPM) and 560 Fast Corrector Magnets (FCM) to maintain the desired orbit trajectory. Data acquisition and distribution will be managed across 16 supply areas and connected via an extended star network topology. This contribution focuses on system integration test setups while describing the Model-Based Design (MBD) methodologies that are being used for developing, verifying, and commissioning the complete system step by step. Integration of the components of such a large system must be systematic so that potential issues can be isolated and fixed efficiently. The setups will also be used for the characterization of sensors, actuators, and transmission lines. Subsystem identification is of utmost importance for a comprehensive understanding of the system dynamics, which will guide the design of appropriate filters and control strategies to ensure optimal orbit stabilization performance. The analysis will also precisely assess the overall system latency, which is critical for feedback bandwidth and stability.B. Dursun, A. Eichler, G. Kube, H. Duhme, H. Schlarb, S. Mirza, S. Pfeiffer  Deutsches Elektronen-Synchrotron DESYPaper: THCG005DOI: reference for this paper: 10.18429/JACoW-ICALEPCS2025-THCG005About:  Received: 06 Sep 2025 — Revised: 25 Sep 2025 — Issue date: 26 Sep 2025 Cite: reference for this paper using: BibTeX, LaTeX, Text/Word, RIS, EndNote
+
+
+
+
+

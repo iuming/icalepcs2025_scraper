@@ -1,0 +1,24 @@
+Session: WESV - Speakers Corner (MC13, MC14)
+Session ID: 1245-wesv
+URL: https://meow.elettra.eu/86/session/1245-wesv/index.html
+Scrape time: 2025-09-27 11:26:39
+Paper count: 2
+Available PDFs: 1/2
+================================================================================
+
+1. Paper ID: WESV001
+   Title: Xopt and Badger: a machine learning ecosystem for real-time accelerator control and optimization
+   Page: 1062
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WESV001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WESV001
+   Abstract: Machine learning (ML)-based black-box optimization algorithms have demonstrated significant improvements in accelerator optimization speed, often by orders of magnitude. However, deploying these algorithms in real-time facility control remains challenging due to the specialized expertise and infrast...
+------------------------------------------------------------
+2. Paper ID: WESV003
+   Title: Fermilab's control system development with digital twinControl Systems development is often the last thing considered when designing and building new equipment, e.g. a new detector or superconducting RF LINAC; however when the new equipment is installed, it is the first thing desired to be operational for testing. Due to frequent delays in building new equipment and project deadlines, control system development and testing is often curtailed. A way to alleviate this problem is to simulate the control system, though this will be challenging for complex systems. The Fermilab PIP-II (proton improvement plan - II) project is being constructed at Fermilab to deliver $
+   Page: 800
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/WESV003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WESV003
+   Abstract: \,MeV$ protons of $>1\,MW$ beam power to replace the present LINAC for the remainder of the existing accelerator complex. The new LINAC consists of a warm front end (WFE), 23 superconducting RF cryomodules (of 5 types), and a beam transfer line (BTL) to the existing complex. The accelerator physics ...
+------------------------------------------------------------

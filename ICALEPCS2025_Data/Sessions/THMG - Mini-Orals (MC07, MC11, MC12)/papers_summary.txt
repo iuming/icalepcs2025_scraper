@@ -1,0 +1,88 @@
+Session: THMG - Mini-Orals (MC07, MC11, MC12)
+Session ID: 1263-thmg
+URL: https://meow.elettra.eu/86/session/1263-thmg/index.html
+Scrape time: 2025-09-27 11:28:13
+Paper count: 10
+Available PDFs: 9/10
+================================================================================
+
+1. Paper ID: THMG001
+   Title: Access Control Interlock System Upgrade at ANL/APS
+   Page: 1219
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMG001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG001
+   Abstract: This presentation will describe recent hardware & software updates to the Access Control Interlock System of the Advanced Photon Source at Argonne National Laboratory. Topics of interest will include replacement of outdated PLC hardware, updating EPICS software (deploying Microsoft Excel to build EP...
+------------------------------------------------------------
+2. Paper ID: THMG002
+   Title: The novel and robust design of fast protection system for CSNS-II
+   Page: 1223
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMG002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG002
+   Abstract: The high reliability of the fast protection system(FPS) is crucial for the efficient operation of the entire large-scale scientific facility of Chinese Spallation Neutron Source(CSNS). The construction of the CSNS-II began nearly two years ago. In this new phase, an advanced linear superconducting s...
+------------------------------------------------------------
+3. Paper ID: THMG003
+   Title: The control and safety system for the JULIC neutron platform target stationFor the future high current accelerator-driven neutron source HBS (High Brilliance Neutron Source) at Forschungszentrum Jülich, a prototype for a target station has been developed, which was operated successfully at the JULIC neutron platform and will be relocated to the ARGITU accelerator at ESS Bilbao, in future. A major safety-related feature of the target station is the automatic motorized opening of the shielding gate, which potentially could expose humans to radiation or crushing risks. Based on a risk assessment according to EN ISO
+   Page: 12100
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMG003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG003
+   Abstract: , a safety system hast been designed that fulfills the requirements of the European machinery directive, which is necessary for CE marking. The safety system relies on safety edges, enabling switches, emergency stop switches and an interface to the personal safety system of the accelerator. The func...
+------------------------------------------------------------
+4. Paper ID: THMG004
+   Title: ESS accelerator personnel safety system journey towards steady state operation
+   Page: 1227
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMG004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG004
+   Abstract: The European Spallation Source (ESS) Accelerator Personnel Safety System (ACC PSS) journey towards steady state operation has been a remarkable experience. ACC PSS serves the safety interlock and access control functionalities for the Linac. The safety interlock mitigates various hazards (ionising r...
+------------------------------------------------------------
+5. Paper ID: THMG006
+   Title: Design and performance of the SNS credited beam power limit system
+   Page: 1230
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMG006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG006
+   Abstract: The US Spallation Neutron Source (SNS) is the world’s most powerful pulsed spallation neutron source. The recently completed Proton Power Upgrade (PPU) project doubles the available average beam power from 1.4 to 2.8 MW. However, 0.8 MW of that is intended for a future second target station (STS), w...
+------------------------------------------------------------
+6. Paper ID: THMG007
+   Title: Logging a new era at the APS using BELY
+   Page: 1234
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMG007.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG007
+   Abstract: As the “Dark Year” of Advanced Photon Source Upgrade (APS-U) concludes, a new logbook is essential to document the process of bringing the facility back online. The Best Electronic Logbook Yet (BELY) has been developed and deployed as a solution to fulfill this requirement. This paper dives into the...
+------------------------------------------------------------
+7. Paper ID: THMG011
+   Title: Enhancing user experience through GUIs and helper routines at MOGNO, the micro and nano tomography beamline at SIRIUS
+   Page: 1244
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMG011.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG011
+   Abstract: Since its inception at the first Brazilian synchrotron (UVX), the tomography beamline group has been concerned with the beamline’s usability, recognizing that beamline operation can be a significant challenge for users. This has been carried forward to Mogno* (micro and nano tomography beamline at S...
+------------------------------------------------------------
+8. Paper ID: THMG012
+   Title: A multi-level monitoring interface for the SKA Central Signal Processor using the Taranta synoptic view
+   Page: 1250
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMG012.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG012
+   Abstract: Graphical user interfaces (GUIs) play a critical role in the operation and maintenance of large-scale distributed control systems. In this work, we present a synoptic-based visualization for the Central Signal Processor (CSP) of the SKA (Square Kilometre Array) telescope, developed using Taranta, a ...
+------------------------------------------------------------
+9. Paper ID: THMG013
+   Title: myLog: A modern, integrated logbook for scientific collaboration at European XFEL
+   Page: 1255
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMG013.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG013
+   Abstract: Scientific experiments at large-scale research facilities require flexible and collaborative tools to document, discuss, and track experimental progress. We introduce myLog*, a new logbook solution developed at European XFEL after four years of iterative prototyping and user engagement. Designed to ...
+------------------------------------------------------------
+10. Paper ID: THMG014
+   Title: An Agile/XP software development process for modernizing the accelerator control system at Fermilab
+   Page: 1261
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMG014.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMG014
+   Abstract: Fermilab is undergoing the most ambitious upgrade to its accelerator control system of the 21st century. As part of the ACORN project, hundreds of legacy control system applications written in C/C++ will be re-imagined and developed from the ground up. In addition, applications to support Fermilab’s...
+------------------------------------------------------------

@@ -1,0 +1,142 @@
+{
+  "session_info": {
+    "id": "1243-wemr",
+    "name": "WEMR - Mini-Orals (MC13, MC14, MC15)",
+    "url": "https://meow.elettra.eu/86/session/1243-wemr/index.html",
+    "prefix": "WEMR"
+  },
+  "papers": [
+    {
+      "paper_id": "WEMR001",
+      "title": "Exploring AI-based models in accelerators: a case study of the SOLARIS synchrotron",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The National Synchrotron Radiation Center SOLARIS, third generation light source, is the only synchrotron located in Central-Eastern Europe, in Poland. The SOLARIS Center, with seven fully operational beamlines, serves as a hub for research across a diverse range of disciplines. The most important aspect of such research infrastructure is to provide stable working conditions for the users, operators and the conducted projects. Due to its unique properties, problem complexities, and challenges that require advanced approaches, the problem of anomaly detection and automatic analysis of signals for the beam stability assessment is still a huge challenge that has not been fully developed. To address this problem, different AI-based projects are under discussion and development, i.e. automatic analysis of diagnostic signals on the example of transverse beam profiles or beam position FFT windows classification. The best proposed solution, based on the InceptionV3 architecture, can assess beam quality automatically, based solely on the image itself with 94.1% accuracy and 96.6% precision. Discussion on the current developments and deployments in SOLARIS on that field, both for the accelerator and beamlines, will be covered.M. Piekarski, J. Biernat, M. Mleczko, M. Floras, M. Wrobel  SOLARIS National Synchrotron Radiation Centre",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEMR001.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR001",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "842",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "WEMR002",
+      "title": "Leveraging AI and ML for assisted experiments, data analysis, and virtual agents",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The future of synchrotron beamline operations is poised for a transformative leap with advancements in artificial intelligence (AI) and machine learning (ML). While SOLARIS National Synchrotron Radiation Centre* has yet to integrate these technologies, their potential to revolutionize experiments, data analysis, and user interactions is immense. AI-driven automation promises real-time assistance in optimizing beamline experiments, minimizing manual intervention while enhancing precision. Machine learning algorithms will unlock deeper insights from complex datasets, facilitating faster, more accurate interpretations. Additionally, intelligent virtual agents could redefine how researchers interact with beamline controls, offering predictive guidance and adaptive optimization. As SOLARIS expands its capabilities, embracing AI and ML will position it at the forefront of scientific innovation, ensuring seamless, efficient, and accessible synchrotron research for future generations.M. Szczepanik, M. Piekarski, M. Fałowski  SOLARIS National Synchrotron Radiation Centre",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEMR002.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR002",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "846",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "WEMR003",
+      "title": "Plans and strategy for edge AI/ML at the Electron-Ion Collider at Brookhaven National Laboratory",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Scheduled to begin Operations in 2035, the Electron-Ion Collider (EIC) is being built at Brookhaven National Laboratory (BNL) and will be the only operating particle collider in the United States. It may also be the only large collider built in the world in the next 20-30 years, during the “Age of Artificial Intelligence (AI)”. Recognizing the potential for AI and machine learning (ML) to enhance operations and create more research opportunities, the EIC is being envisioned and designed as a large-scale AI-ready state-of-the-art facility. Specifically, it will support three core areas of AI/ML capabilities, referred to as Edge, End-to-End, and Bottom-Up. Edge capabilities are intended to address what are expected to be some of the most demanding AI/ML applications in the world in terms of timescales by anticipating the infrastructure, hardware, and local compute resources needed for success. At the same time, considerable care must be taken to ensure that these capabilities are manifested in an efficient, safe, and secure Controls ecosystem and Operations environment. We report on our plans and strategy for high-performance edge AI/ML at the EIC.L. Nguyen, J. Jamilkowski, K. Kulmatycski, P. Bachek  Brookhaven National Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEMR003.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR003",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "849",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "WEMR007",
+      "title": "Design of an intelligent inspection system for particle accelerator facilities",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Aiming at the limitations of the traditional manual inspection method for particle accelerator facilities, an intelligent inspection system for particle accelerator facilities based on multi-modal sensors and artificial intelligence technology is provided. Multi-modal sensors can collect various types of data from the accelerator facilities, such as temperature, audio, images, and water leakage information, which provides comprehensive information for a thorough understanding of the equipment status. Artificial intelligence technology is capable of conducting in-depth analysis of massive amounts of data, uncovering fault patterns and rules. Through technologies such as fault modeling and data analysis, it can achieve early warning and diagnosis of faults. The intelligent inspection system for particle accelerator facilities effectively addresses the limitations of traditional inspection methods. It enables real-time monitoring of the accelerator facilities and rapid alarming of abnormalities, significantly improving work efficiency and the operational safety of the equipment. This system provides strong support for the stable operation of particle accelerator facilities.Y. He, K. Xue, L. Wang, M. Li, P. Zhu, W. Huang, X. Lu, X. Wu, Y. Zhang  Institute of High Energy Physics",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEMR007.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR007",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "854",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "WEMR011",
+      "title": "Leveraging local large language models for enhanced log analysis: integrating Ollama into electronic and trouble logging systems",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Modern systems for electronic log keeping and trouble log management generate vast datasets of issues, events, solutions, and discussions. However, extracting actionable insights from this information remains a challenge without advanced analysis tools. This paper introduces an enhancement to two log programs—Electronic Log Keeping (elog) and Trouble Logging (TroubleLog) - used in the RHIC control system at Brookhaven National Laboratory. The enhancement integrates Ollama, an open-source, locally deployed large language model (LLM), to facilitate intelligent log analysis. We present a framework that combines MySQL database queries with Retrieval-Augmented Generation (RAG), enabling users to generate period-based summaries (e.g., daily, weekly) and retrieve topic-specific information- such as issues and solutions - through natural language queries. By indexing log data using vector embeddings and interfacing with Ollama’s API, the system provides accurate, conversational responses while ensuring data privacy by avoiding external data sharing. The paper details implementation aspects, including SQL query optimization and prompt engineering, and evaluates performance using real-world log data sets. Results demonstrate improved usability and significant reductions in manual analysis time. This work the potential of local LLMs in domain-specific log management, offering a scalable and privacy-preserving solution for accelerator control systems.W. Fu, J. Morris, S. Nemesure  Brookhaven National Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEMR011.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR011",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "861",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "WEMR012",
+      "title": "Accelerator digital twin development through simulation modeling and MLOps using the LUME ecosystem at SLAC",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Accelerator digital twins can enable real-time optimization and predictive control helping streamline complex facility operations and reduce setup time. Machine Learning(ML) models can enhance digital twin capabilities by leveraging prior experiments, known parameters, and real-time measurements. These require robust infrastructure and open-source software tools for accurate beam modeling and system integration. SLAC has developed the Lightsource Unified Modeling Environment (LUME) to enable large-scale modeling of X-ray free electron laser performance. The team is developing an ecosystem of tools towards start-to-end simulations for a much broader set of accelerators beyond light sources. LUME components include python wrappers for physics simulation which also work with a snapshot of the current accelerator reading through Kafka. LUME-services offers core infrastructure for model workflows including contextualized file service, model and results databases, and scheduling via Prefect for automated runs. LUME-Model holds the data structures used in the LUME modeling toolset, encapsulating physics simulations and ML models. LUME-EPICS is a dedicated API for serving LUME model variables with EPICS. MLflow is being integrated to manage the full machine learning lifecycle. This infrastructure is currently being developed and deployed at SLAC, alongside collaborators from other laboratories (especially LBNL). Here we provide an overview of the LUME ecosystem and example use cases.G. Bhardwaj, A. Edelen, S. Miskovich, L. Lewis, E. Williams, C. Bisegni, J. Bellister, C. Mayes, R. Roussel  SLAC National Accelerator Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEMR012.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR012",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "866",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "WEMR013",
+      "title": "Integrating CODAC in ITER Plant Simulator",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The use of Digital Control Systems (DCS) with process simulators for engineering purpose, control system validation, virtual commissioning, or operator training is increasingly demanded in large and increasingly complex industrial projects. Coupling a DCS with a process simulator requires to support specific functionalities: ability to operate on a simulated time basis and to save/restore states to load different scenarios starting point, or to jump back in time, which is traditionally achieved by emulating or simulating the DCS. The ITER Control, Data Access and Communication (CODAC) system uses EPICS at its core, which is not designed to operate with such constraints. In the frame of the ITER Plant Simulator project, we leveraged advanced Linux features (libfaketime, namespaces, and CRIU) combined with a custom interface between CODAC and the simulator to meet these requirements. This approach allows integration of a wide range of CODAC tools (HMI, Archive, Alarms, Logbook, Operations Sequencer), synchronized with the simulator, with a lightweight and efficient solution.R. Balp  ITERR. Lange  ITER Organization",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEMR013.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR013",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "869",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "WEMR014",
+      "title": "BOLT: beamline operations and learning testbed for EPICS and Bluesky integrationThe Beamline Operations and Learning Testbed (BOLT) is a portable, cost-effective platform developed at the Advanced Light Source, inspired by a similar device developed at Diamond Light Source, to test experimental control systems without disrupting user operations. BOLT simulates a beamline endstation with minimal hardware (two motors, one detector) while implementing the complete EPICS/ Bluesky software stack. This testbed serves two purposes: firstly, developers can prototype new control software, user interfaces, and infrastructure layouts, e.g. virtualizing beamline computers, and secondly, beamline scientists and users can safely explore new developments and provide feedback before production deployment. This approach is intended to improve usability and accelerate adoption. To help lower the barrier of entry for facilities interested in adoption, we will open-source CAD models, wiring diagrams, and bill of materials. In terms of experimental technique, BOLT implements photogrammetry (",
+      "authors": [],
+      "institutions": [],
+      "abstract": "D reconstruction from images), conceptually similar to tomography but using reflected rather than transmitted signals. We demonstrate the system running on a terminal-based EPICS/ Bluesky integration, a browser-based interface developed in-house and presented in a separate contribution, as well as the traditional LabVIEW-based ALS controls system. By creating a safe learning environment, BOLT aims to accelerate the adoption of open-source controls tools across the synchrotron community.J. Mahl  Advanced Light Source, Lawrence Berkeley National LaboratoryS. De Leon, M. Garces, L. Yang, M. Keller, K. Lazarski, D. English, A. Hexemer, D. McReynolds  Lawrence Berkeley National Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEMR014.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR014",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "3",
+      "pdf_available": false
+    },
+    {
+      "paper_id": "WEMR015",
+      "title": "Scheduler for cooling and ventilation plants: feedback on easy and low cost method for energy savings",
+      "authors": [],
+      "institutions": [],
+      "abstract": "In industrial engineering, scheduling is a well-established strategy for optimizing resource use and minimizing operational costs. At CERN's Engineering department, the Cooling and Ventilation group has implemented an automatic scheduling solution to reduce electricity consumption by selectively shutting down plants during nights and weekends, when their operation is not required. Given that CV systems account for a significant share of CERN's total electricity use, even simple scheduling strategies can yield substantial energy savings - up to 75% in some cases. This paper presents the motivation, methodology, and preliminary results of scheduler deployments across multiple CV plants between 2023 and 2025, including recent pilots at Point 5 of the Large Hadron Collider (LHC). Two types of scheduler conditions were implemented: calendar-based (e.g., operating only during working hours) and temperature-based (e.g., starting only when zone temperature thresholds are exceeded). Operational safety was carefully assessed - a CO₂ measurement campaign was conducted at Point 5 to confirm compliance with environmental and safety requirements. Preliminary results from several sites show significant reduction in consumption without compromising performance. This low-cost approach demonstrates how simple digital solutions can lead to impactful energy savings in large-scale technical infrastructures.N. Bunijevac, D. Monteiro  European Organization for Nuclear Research",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEMR015.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR015",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "874",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "WEMR017",
+      "title": "Designing the High-Dynamic Double Crystal Monochromators (HD-DCM-Lite) control system for fast energy scans and beam sub-nanometer stability at SIRIUSTwo new High-Dynamic Double Crystal Monochromators (HD-DCM-Lite) have been successfully deployed on the SAPUCAIA (SAXS) and QUATI (quick-EXAFS) beamlines at SIRIUS. Building on previous work, that introduced the dynamic modeling and initial stabilization control strategies*, this paper details the mechatronic architecture, commutation schemes, and control strategies that enabled these systems to meet stringent operational requirements during online beamline validation. The contributions of this work can be summarized in three key areas: (i) the development of commutation rules that enable closed-loop motion control of the",
+      "authors": [],
+      "institutions": [],
+      "abstract": "-phase brushless rotary stages; (ii) the control approach for coordinated motion of two goniometers to achieve single-degree-of-freedom movement; and (iii) the design of controllers for the high-bandwidth Short-Stroke system. At SAPUCAIA, the HD-DCM-Lite achieved sub-5 nrad RMS parallelism stability in the pitch direction, essential for ultra-low-noise scattering experiments. At QUATI, the system was able to reach high-speed energy scanning while maintaining the beam in fixed-exit condition, crucial for quality assurance in time-resolved spectroscopy. These results highlight the HD-DCM-Lite as a state-of-the-art mechatronic platform. Experimental data on crystal and beam stabilities during online operation confirm the effectiveness of the designed control system and commutation strategies.J. Silva Furtado, T. Silva Soares, G. Oehlmeyer Brunheira, G. de Albuquerque  Brazilian Synchrotron Light LaboratoryM. Saveri Silva, H. Fernandes  Brazilian Center for Research in Energy and MaterialsR. Bacurau  Universidade Estadual de Campinas (UNICAMP)",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEMR017.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEMR017",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "3",
+      "pdf_available": false
+    }
+  ],
+  "paper_count": 10,
+  "scrape_time": "2025-09-27 11:24:33"
+}

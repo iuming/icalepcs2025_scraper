@@ -1,0 +1,64 @@
+Session: THMR - Mini-Orals (MC06, MC09)
+Session ID: 1264-thmr
+URL: https://meow.elettra.eu/86/session/1264-thmr/index.html
+Scrape time: 2025-09-27 11:28:38
+Paper count: 7
+Available PDFs: 7/7
+================================================================================
+
+1. Paper ID: THMR001
+   Title: Secure EPICS PVAccess deployment framework for external scientific networks integration using Kerberos, LDAPS, and PKI at SLAC
+   Page: 1264
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMR001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMR001
+   Abstract: We present a Secure EPICS PVAccess (SPVA) deployment framework developed at SLAC to enable authenticated, encrypted and authorized access to control systems from external scientific networks. In Phase 1, SPVA has been deployed to connect HPC clients and services on SLAC’s Scientific External Network...
+------------------------------------------------------------
+2. Paper ID: THMR002
+   Title: EPICS diffractometer control with HKL calculations
+   Page: 1267
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMR002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMR002
+   Abstract: The relationships of diffraction momentum coordinates with Cartesian position coordinates at User Facility beamlines with EPICS controls is discussed. The EPICS IOC computes relations between real space and reciprocal diffraction space motors for various four circle and six circle diffractometer geo...
+------------------------------------------------------------
+3. Paper ID: THMR003
+   Title: Status of HEPS beamline control system
+   Page: 1272
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMR003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMR003
+   Abstract: HEPS (High Energy Photon Source) will be the first high-energy (6 GeV) synchrotron radiation light source in China, which is mainly composed of accelerator, beamlines and end-stations. Phase I of the project includes 14 user beamlines and one test beamline. Construction of HEPS began in June 2019 an...
+------------------------------------------------------------
+4. Paper ID: THMR004
+   Title: Design and control of liquid sample delivery systems at LCLS
+   Page: 1278
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMR004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMR004
+   Abstract: The Linac Coherent Light Source (LCLS) at SLAC National Accelerator Laboratory is a pioneering X-ray free-electron laser that provides researchers with the ability to investigate matter at atomic and molecular scales with unprecedented temporal and spatial resolution. Its applications span a wide ra...
+------------------------------------------------------------
+5. Paper ID: THMR005
+   Title: The LCLS-II modular optical delivery system: lessons learned
+   Page: 1282
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMR005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMR005
+   Abstract: The LCLS-II optical delivery system supports multiple interaction points across multiple experiment hutches using only a handful of laser sources. This reduces financial burden and space usage at the cost of increased complexity for the optical laser systems. To ameliorate this complexity, each inte...
+------------------------------------------------------------
+6. Paper ID: THMR008
+   Title: EPICS in practice at LCLS
+   Page: 1286
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMR008.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMR008
+   Abstract: At LCLS, EPICS plays a central role in our controls architecture. IOCs are used to interface directly or indirectly with almost all experimental hardware supporting our heterogenous requirements. EPICS network protocols are used for making devices available over network, data acquistion, and securit...
+------------------------------------------------------------
+7. Paper ID: THMR010
+   Title: Signal response and analysis of large micro channel plate driven delay line detectors
+   Page: 1291
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THMR010.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THMR010
+   Abstract: For soft X-ray spectroscopy beamlines, delay line detectors are often the main system for detecting the photons from the sample and hence also a component determining the overall beamline performance as it might be a limiting factor of both measurement speed, noise, artifacts, and resolution. As suc...
+------------------------------------------------------------

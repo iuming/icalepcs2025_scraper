@@ -1,0 +1,56 @@
+Session: MODG - MC08 Diverse Device Control and Integration
+Session ID: 1234-modg
+URL: https://meow.elettra.eu/86/session/1234-modg/index.html
+Scrape time: 2025-09-27 11:16:31
+Paper count: 6
+Available PDFs: 6/6
+================================================================================
+
+1. Paper ID: MODG001
+   Title: The CBXFEL control system: bringing new technologies into the SLAC LCLS accelerator control system
+   Page: 117
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MODG001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MODG001
+   Abstract: The Cavity-Based Free Electron Laser (CBXFEL) project is proposing to produce a recirculating X-ray cavity and deploy it to the SLAC LCLS (Linac Coherent Light Source) Hard X-ray (HXR) undulator line. The objective of the project is to demonstrate multi-pass gain and to eventually increase peak brig...
+------------------------------------------------------------
+2. Paper ID: MODG002
+   Title: Open source EtherCAT motion control, ECMC, at PSI
+   Page: 123
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MODG002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MODG002
+   Abstract: The open-source EtherCAT* motion control EPICS module, ECMC*, is now being extensively deployed at the Paul Scherrer Institute (PSI), with the number of motion axes currently exceeding 600. ECMC is used across PSI facilities, particularly for the ongoing upgrade of the Swiss Light Source (SLS 2.0), ...
+------------------------------------------------------------
+3. Paper ID: MODG004
+   Title: A scalable approach to camera integration at NIF
+   Page: 130
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MODG004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MODG004
+   Abstract: The Integrated Computer Control System (ICCS) at the National Ignition Facility (NIF) manages devices essential to fusion ignition experiments, including 488 specialized cameras supporting beam alignment, target alignment, cryogenic layering, optics damage inspection, collision avoidance, and other ...
+------------------------------------------------------------
+4. Paper ID: MODG005
+   Title: Design and commissioning of position control for the high-dynamic cryogenic sample stage of the SAPOTI nanoprobe at the CARNAÚBA beamline (SIRIUS)
+   Page: 135
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MODG005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MODG005
+   Abstract: SAPOTI is the second cryogenic nanoprobe station recently installed and under commissioning at the CARNAÚBA* beamline at SIRIUS, designed for multi-analytical X-ray techniques, including 2D and 3D ptychographic imaging. A high-dynamic mechatronic system** aimed to provide sample positioning at singl...
+------------------------------------------------------------
+5. Paper ID: MODG007
+   Title: A centralized and standardized approach to low-voltage DC power
+   Page: 143
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MODG007.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MODG007
+   Abstract: Modern accelerator facilities like the Linac Coherent Light Source (LCLS) demand highly reliable and maintainable control system infrastructure to ensure uninterrupted operation and rapid fault recovery. To meet these requirements, LCLS has implemented a centralized, standardized low-voltage DC (LVD...
+------------------------------------------------------------
+6. Paper ID: MODG008
+   Title: Advanced polarization and energy control for APPLE-II type undulator beamlines at MAX-IV
+   Page: 147
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MODG008.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MODG008
+   Abstract: Precise control of photon beam properties is essential for modern synchrotron beamlines, particularly those utilizing APPLE-II type undulators. This paper presents the control system architecture developed at MAX-IV by using IcePAP drivers and TANGO control system, to achieve advanced polarization a...
+------------------------------------------------------------

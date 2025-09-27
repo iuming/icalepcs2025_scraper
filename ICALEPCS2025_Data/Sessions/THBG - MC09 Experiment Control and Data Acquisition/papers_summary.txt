@@ -1,0 +1,56 @@
+Session: THBG - MC09 Experiment Control and Data Acquisition
+Session ID: 1259-thbg
+URL: https://meow.elettra.eu/86/session/1259-thbg/index.html
+Scrape time: 2025-09-27 11:27:18
+Paper count: 6
+Available PDFs: 4/6
+================================================================================
+
+1. Paper ID: THBG001
+   Title: ESRF's software strategy for high-throughput detectors: parallel and scalable data acquisition with real-time processing.
+   Page: 1116
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THBG001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THBG001
+   Abstract: The ESRF EBS upgrade dramatically increased the X-ray photon flux for the beamlines, thereby opening up new experimental opportunities but also requiring faster and more advanced 2D detectors. At ESRF, detectors are integrated to LIMA, a framework that provides unified control and acquisition Tango ...
+------------------------------------------------------------
+2. Paper ID: THBG002
+   Title: FELIX, the ATLAS readout system: from LHC Run
+   Page: 3
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THBG002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THBG002
+   Abstract: to Run 41122After being successfully deployed to read out a subset of the ATLAS detectors during LHC Run 3 (2022-2026), FELIX will serve all ATLAS detectors in LHC Run 4 (2030-2033). FELIX is a router between custom serial links from front-end ASICs and FPGAs to data collection and processing compon...
+------------------------------------------------------------
+3. Paper ID: THBG003
+   Title: Comparison of distributed DAQ software frameworks for the high-throughput TUPI detectorTimepix-based Ultra-fast Photon Imaging (TUPI) is a photon-counting hybrid detector family proposed to fulfill the requirements of ORION's (Brazil's planned BSL-
+   Page: 4
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THBG003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THBG003
+   Abstract: laboratory) tender and hard X-rays beamlines. The first detector model is planned to use an arrangement of 3x3 Timepix4 ASICs to provide 1344x1536 pixel images (55 μm pixel pitch) at 16-bit dynamic range, with expected acquisition rates up to 4kHz in frame-based mode. However, the hardware can reach...
+------------------------------------------------------------
+4. Paper ID: THBG004
+   Title: The Karabo middlelayer API and motion control systems at European XFEL
+   Page: 1127
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THBG004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THBG004
+   Abstract: Karabo is a device-based distributed control system toolkit used to implement the control and data acquisition systems of European XFEL. A feature of Karabo is its middlelayer (MDL) API - a powerful, flexible and easy-to-use asynchronous Python API which can be used to implement Karabo devices. Such...
+------------------------------------------------------------
+5. Paper ID: THBG005
+   Title: hklpy
+   Page: 2
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/THBG005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THBG005
+   Abstract: - 2nd generation Bluesky diffractometer controlsBluesky (1) enables experimental science at the lab-bench or facility scale. Diffractometers are specialized devices to probe the crystallography of a sample. A new Python package, hklpy2 (2), provides practical use of diffractometers, interfacing an u...
+------------------------------------------------------------
+6. Paper ID: THBG006
+   Title: Enhancing efficiency in high-resolution
+   Page: 2
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/THBG006.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-THBG006
+   Abstract: D mapping: arbitrary geometry scanning for µXRD/SAXS and µXRF at MAX IV1135Advanced materials exhibit complex hierarchical architectures across multiple length scales, characterized by spatially heterogeneous chemical element distributions. Comprehensive understanding of such materials necessitates ...
+------------------------------------------------------------

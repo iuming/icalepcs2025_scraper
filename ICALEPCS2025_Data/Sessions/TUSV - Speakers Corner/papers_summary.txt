@@ -1,0 +1,16 @@
+Session: TUSV - Speakers Corner
+Session ID: 1255-tusv
+URL: https://meow.elettra.eu/86/session/1255-tusv/index.html
+Scrape time: 2025-09-27 11:22:49
+Paper count: 1
+Available PDFs: 0/1
+================================================================================
+
+1. Paper ID: TUSV001
+   Title: Nanoprobe diffraction and scattering method - BCDI, ptychography, roboticsA new Nanoprobe beamline is under construction at the ANSTO Australian Synchrotron. The
+   Page: 100
+   PDF Status: ✗ Not available
+   PDF URL: https://meow.elettra.eu/86/pdf/TUSV001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-TUSV001
+   Abstract: m-long beamline aims to achieve 60 nm-resolution X-ray fluorescence microscopy and correlated 10 nm-ptychography. In addition, the Nanoprobe will implement nanobeam diffraction and scattering methods, including Bragg coherent diffractive imaging (BCDI) and ptychography. To record the diffraction fro...
+------------------------------------------------------------

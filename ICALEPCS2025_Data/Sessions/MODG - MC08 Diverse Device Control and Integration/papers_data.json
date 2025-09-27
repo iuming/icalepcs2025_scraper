@@ -1,0 +1,90 @@
+{
+  "session_info": {
+    "id": "1234-modg",
+    "name": "MODG - MC08 Diverse Device Control and Integration",
+    "url": "https://meow.elettra.eu/86/session/1234-modg/index.html",
+    "prefix": "MODG"
+  },
+  "papers": [
+    {
+      "paper_id": "MODG001",
+      "title": "The CBXFEL control system: bringing new technologies into the SLAC LCLS accelerator control system",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The Cavity-Based Free Electron Laser (CBXFEL) project is proposing to produce a recirculating X-ray cavity and deploy it to the SLAC LCLS (Linac Coherent Light Source) Hard X-ray (HXR) undulator line. The objective of the project is to demonstrate multi-pass gain and to eventually increase peak brightness of the produced X-ray beam. To support this novel application, new electronics and control system architectures have been adopted and integrated into the LCLS accelerator control system. This includes nanoscale precision multi-axis motion control, high-precision in-vacuum temperature control, high-speed and high-resolution USB cameras, and high-speed digitizers. Moreover, the existing accelerator network, vacuum, timing, and machine protection system (MPS) control systems were expanded to support the new devices. This paper describes the main requirements to be met, how the technologies were integrated into the accelerator control system, and the main lessons learned.M. Montironi, A. Lutman, A. Halavanau, A. Le, A. Shetty, C. Curtis, D. Sanchez, D. Zhu, G. Lanza, H. Nuhn, J. Mock, M. Balcazar, M. Dunning, N. Balakrishnan, S. Karimian, S. Saraf, T. Thayer, W. Lewis, X. Permanyer, Z. Huang  SLAC National Accelerator LaboratoryD. Shu, M. White, R. Lindberg, S. Stein, Y. Shvyd'ko  Argonne National Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/MODG001.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-MODG001",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "117",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "MODG002",
+      "title": "Open source EtherCAT motion control, ECMC, at PSI",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The open-source EtherCAT* motion control EPICS module, ECMC*, is now being extensively deployed at the Paul Scherrer Institute (PSI), with the number of motion axes currently exceeding 600. ECMC is used across PSI facilities, particularly for the ongoing upgrade of the Swiss Light Source (SLS 2.0), as well as in SwissFEL and HIPA. The scale and diversity of motion control and data acquisition (DAQ) applications have driven the development of many new features in ECMC. Recent developments include support for PVT (Position-Velocity-Time) motion profiles for advanced fly scanning applications, along with beam-synchronous data acquisition capabilities. A concept for flexible and mobile motion control solutions has also been introduced, aiming to support beamline common-pool equipment and facilitate the integration of user-provided motors. Efforts have also focused on improving user-friendliness, defining best practices, streamlining commissioning, and simplifying troubleshooting processes. This contribution highlights the ongoing development and deployment of ECMC within the complex motion control environments at PSI.A. Sandström, A. Acerbo, E. Divall, F. Maier, I. Mohacsi, T. Celcer, X. Wang  Paul Scherrer Institute",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/MODG002.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-MODG002",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "123",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "MODG004",
+      "title": "A scalable approach to camera integration at NIF",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The Integrated Computer Control System (ICCS) at the National Ignition Facility (NIF) manages devices essential to fusion ignition experiments, including 488 specialized cameras supporting beam alignment, target alignment, cryogenic layering, optics damage inspection, collision avoidance, and other key processes. These heterogeneous camera systems, sourced from multiple vendors, use varied bus technologies and Windows-based proprietary SDKs, posing challenges to integrate into a unified control architecture. To address this, ICCS adopted a diskless Front End Processor (FEP) platform using Linux and open-source camera control libraries. Leveraging a network-booted Linux environment and community-supported video drivers, ICCS integrated diverse vendor hardware while enabling rapid adoption of new camera models. Consolidating multiple cameras onto single FEPs improved maintainability and reliability through strategic grouping. Open-source libraries also position NIF as a contributor to the broader controls community. This modernization demonstrates a systematic approach to integrating dissimilar hardware components across a high-stakes facility. By bridging various proprietary protocols, consolidating scattered device controls, and leveraging community-supported software, ICCS achieves a maintainable, expandable architecture for key imaging and streaming functions.B. Hackel, A. Barnes, C. Estes, D. Tucker, J. Vaher, V. Gopalan  Lawrence Livermore National Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/MODG004.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-MODG004",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "130",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "MODG005",
+      "title": "Design and commissioning of position control for the high-dynamic cryogenic sample stage of the SAPOTI nanoprobe at the CARNAÚBA beamline (SIRIUS)",
+      "authors": [],
+      "institutions": [],
+      "abstract": "SAPOTI is the second cryogenic nanoprobe station recently installed and under commissioning at the CARNAÚBA* beamline at SIRIUS, designed for multi-analytical X-ray techniques, including 2D and 3D ptychographic imaging. A high-dynamic mechatronic system** aimed to provide sample positioning at single-nanometer resolution was developed using a decoupled architecture, force actuators, high-speed and high-accuracy metrology and a dynamic filter for reaction forces. This paper presents the design and implementation of XYZ positioning controller, the fly-scan operation for imaging and results from initial technical commissioning. First, the sample stage mechatronic architecture is overviewed. Next, control strategy based on feedback and trajectory feedforward is detailed, followed by the system identification procedure and design of controllers using loop-shaping and model inversion techniques. Implementation in a real-time digital controller, along with fly-scan trajectories and triggering scheme for detectors are discussed. Finally, in-situ performance in stability, trajectory tracking and imaging reconstruction are demonstrated with experimental results.G. Oehlmeyer Brunheira, A. Piccino Neto, J. Silva Furtado, R. Geraldes, T. Silva Soares  Brazilian Synchrotron Light LaboratoryV. Bomfim Falchetto  Brazilian Center for Research in Energy and Materials, Brazilian Synchrotron Light Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/MODG005.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-MODG005",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "135",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "MODG007",
+      "title": "A centralized and standardized approach to low-voltage DC power",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Modern accelerator facilities like the Linac Coherent Light Source (LCLS) demand highly reliable and maintainable control system infrastructure to ensure uninterrupted operation and rapid fault recovery. To meet these requirements, LCLS has implemented a centralized, standardized low-voltage DC (LVDC) power distribution architecture that supports mission-critical subsystems, including vacuum controls, system PLCs, and other essential control components. The architecture features dual-voltage distribution—24V DC for PLCs and select vacuum systems, and 48V DC for powering motors. At its core are intelligent DC circuit breakers that offer integrated protection, real-time monitoring, and remote control. These breakers are integrated with IOCs (Input/Output Controllers) and are fully manageable via the EPICS control system. This integration enables remote power cycling, fault isolation, and system recovery without requiring physical access, significantly improving uptime and maintainability. The standardized LVDC infrastructure reduces system complexity and supports modular scalability. Integrating with the control system enables advanced diagnostics and continuous monitoring. This talk will review the current LVDC implementation at LCLS, explore the challenges involved in designing DC systems for new applications, and outline planned enhancements and future developments.D. Kameswaran  SLAC National Accelerator Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/MODG007.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-MODG007",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "143",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "MODG008",
+      "title": "Advanced polarization and energy control for APPLE-II type undulator beamlines at MAX-IV",
+      "authors": [],
+      "institutions": [],
+      "abstract": "Precise control of photon beam properties is essential for modern synchrotron beamlines, particularly those utilizing APPLE-II type undulators. This paper presents the control system architecture developed at MAX-IV by using IcePAP drivers and TANGO control system, to achieve advanced polarization and energy manipulation. The system implements the BLUES (Beamline Universal Polarization Mode) framework, allowing dynamic control of both helical and inclined polarization states through synchronized phase motor settings. Central to this approach is the use of parametric lookup tables to define non-linear motion trajectories for the undulator’s gap and phase axes. This system enables linear energy ramps, supporting constant eV/s scans crucial for high-resolution spectroscopy and imaging techniques, taking full advantage of the high flux provided by fourth-generation light sources and improving data collection efficiency without compromising the stability or quality of the photon beam. Integration between the beamline and accelerator control systems allows for the complex coordination required to manage polarization settings. To ensure electron beam stability during undulator motion, the control system integrates feedforward correction loops that compensate for orbit and optics distortions induced by gap and phase changes. This approach offers a scalable and precise method for enhancing beamline capabilities, tailored specifically for the challenges posed by APPLE-II undulators.L. Zhu, B. Bertrand, C. Takahashi, H. Tarawneh, M. Holz, M. Lindberg, Á. Freitas  MAX IV Laboratory",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/MODG008.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-MODG008",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "147",
+      "pdf_available": true
+    }
+  ],
+  "paper_count": 6,
+  "scrape_time": "2025-09-27 11:16:31"
+}

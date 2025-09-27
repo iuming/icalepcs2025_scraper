@@ -1,0 +1,16 @@
+Session: WECR - MC03 Control System Sustainment and Management
+Session ID: 1241-wecr
+URL: https://meow.elettra.eu/86/session/1241-wecr/index.html
+Scrape time: 2025-09-27 11:23:40
+Paper count: 1
+Available PDFs: 1/1
+================================================================================
+
+1. Paper ID: WECR003
+   Title: Achieving sustainment: from daily operations to long-term strategic planning
+   Page: 758
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/WECR003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-WECR003
+   Abstract: Particle accelerator facilities support a wide array of applications and vary greatly in type, purpose, size, construction cost, and both the sources and levels of operational funding. While the lifespan of each accelerator is shaped by a range of technical and organizational factors, many continue ...
+------------------------------------------------------------

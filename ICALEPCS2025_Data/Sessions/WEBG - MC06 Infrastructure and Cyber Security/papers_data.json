@@ -1,0 +1,38 @@
+{
+  "session_info": {
+    "id": "1238-webg",
+    "name": "WEBG - MC06 Infrastructure and Cyber Security",
+    "url": "https://meow.elettra.eu/86/session/1238-webg/index.html",
+    "prefix": "WEBG"
+  },
+  "papers": [
+    {
+      "paper_id": "WEBG004",
+      "title": "TIPPSS for navigating a changing cybersecurity landscape at the Electron-Ion Collider and other scientific research facilities",
+      "authors": [],
+      "institutions": [],
+      "abstract": "The Electron-Ion Collider (EIC) aims to unlock the secrets of the strong nuclear force and revolutionize our understanding of the fundamental structure of visible matter. It is being built at Brookhaven National Laboratory (BNL) and could possibly be the only large collider built in the world in the next 20-30 years, during the “Age of AI”. This creates the very unique opportunity for a complete AI/ML lifecycle of a large-scale state-of-the-art scientific research facility, but also many challenges, as this lifecycle overlaps with a rapidly changing cybersecurity landscape. Standards, regulations, and guidance are likely to be released (and then possibly revised) at the same time that design, construction, and then finally operations of the EIC must proceed. We present the use of the new Trust, Identity, Privacy, Protection, Safety, and Security (TIPPSS) framework from the IEEE/UL 2933 TIPPSS standard as a framework for scientific research facilities. This will enable us to design and build a safe and secure infrastructure, and robust trust and identity architecture, to protect the scientific instrument ecosystem as we enable “AI readiness” and AI/ML deployment (especially at scale) in the face of increasing cybersecurity challenges, using the EIC as a case study.L. Nguyen, J. Jamilkowski, K. Kulmatycski  Brookhaven National LaboratoryF. Hudson  Columbia University",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEBG004.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEBG004",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "706",
+      "pdf_available": true
+    },
+    {
+      "paper_id": "WEBG005",
+      "title": "Cyber Secure Experimental Physics and Industrial Control SystemSecure PVAccess (SPVA) brings production-grade cybersecurity to the Experimental Physics and Industrial Control System (EPICS) framework by encapsulating the PVAccess protocol within Transport Layer Security (TLS). It integrates X.",
+      "authors": [],
+      "institutions": [],
+      "abstract": "certificate-based authentication with common laboratory-wide services such as Kerberos and LDAP, and delivers a full certificate authority, management, and distribution solution. Leveraging this robust authentication layer, Secure PVAccess extends the existing EPICS Security model to enforce true Process Variable (PV) access control based on verified peer identities, attributes, and connection modes. We describe the overall architecture, key design decisions, software components, current status, envisioned future capabilities, and the collaborative effort driving this initiative.G. McIntyre, E. Williams, G. White  SLAC National Accelerator LaboratoryI. Finch  Science and Technology Facilities CouncilJ. Einstein-Curtis  RadiaSoft (United States)K. Kasemir  Oak Ridge National LaboratoryL. Dalesio  EPIC ConsultingM. Davidsaver  Osprey Distributed Control Systems LLC",
+      "pdf_url": "https://meow.elettra.eu/86/pdf/WEBG005.pdf",
+      "doi": "https://doi.org/10.18429/JACoW-ICALEPCS2025-WEBG005",
+      "received_date": "",
+      "accepted_date": "",
+      "page_number": "509",
+      "pdf_available": false
+    }
+  ],
+  "paper_count": 2,
+  "scrape_time": "2025-09-27 11:23:14"
+}

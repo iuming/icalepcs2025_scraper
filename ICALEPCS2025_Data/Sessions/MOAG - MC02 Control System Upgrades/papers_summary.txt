@@ -1,0 +1,48 @@
+Session: MOAG - MC02 Control System Upgrades
+Session ID: 1229-moag
+URL: https://meow.elettra.eu/86/session/1229-moag/index.html
+Scrape time: 2025-09-27 11:15:38
+Paper count: 5
+Available PDFs: 5/5
+================================================================================
+
+1. Paper ID: MOAG001
+   Title: Status of the APS Accelerator Controls Following Its Major Upgrade
+   Page: 1
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOAG001.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOAG001
+   Abstract: During the APS Upgrade project's dark time, the original storage ring was replaced with a brand new, state-of-the-art ring, and the accelerator controls system. Although the APS injector controls system remained unchanged, its storage ring controls has been fully redesigned with significant moderniz...
+------------------------------------------------------------
+2. Paper ID: MOAG002
+   Title: Design and development of Diamond-II accelerator control system
+   Page: 9
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOAG002.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOAG002
+   Abstract: Diamond light source is a 3rd-generation synchrotron light source that has been operating since 2007. The existing accelerator control system is based on EPICS V3, and a mixture of VME hardware, PCs and embedded devices. An upgrade of Diamond to Diamond-II is now in the construction phase with insta...
+------------------------------------------------------------
+3. Paper ID: MOAG003
+   Title: Upgrade and modernization of the CSNS accelerator control system towards CSNS-II
+   Page: 14
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOAG003.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOAG003
+   Abstract: The CSNS-II project, launched on 1st January 2024, aims to significantly enhance the beam power from 100 kW to 500 kW. The current accelerator control system, commissioned in 2018, was designed based on hardware and software platforms finalized in 2012. Over time, these systems have begun to exhibit...
+------------------------------------------------------------
+4. Paper ID: MOAG004
+   Title: SLS
+   Page: 2
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOAG004.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOAG004
+   Abstract: .0 beamline upgrade experience: navigating modernization, legacy, and commissioning constraints18After successfully reaching the key milestones of the SLS 2.0 machine upgrade, focus and prioritization have shifted to the beamline upgrades. These have been structured into three distinct phases. In th...
+------------------------------------------------------------
+5. Paper ID: MOAG005
+   Title: Upgrading Fermilab’s accelerator controls with ACORN
+   Page: 23
+   PDF Status: ✓ Available
+   PDF URL: https://meow.elettra.eu/86/pdf/MOAG005.pdf
+   DOI: https://doi.org/10.18429/JACoW-ICALEPCS2025-MOAG005
+   Abstract: The Fermilab Accelerator Complex is the largest national user facility in the Office of High Energy Physics (DOE/HEP) program and the only national user facility operating at Fermilab. Fermilab serves as the host to the Long Baseline Neutrino Facility/Deep Underground Neutrino Experiment (LBNF/DUNE)...
+------------------------------------------------------------
