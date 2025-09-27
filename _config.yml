@@ -1,0 +1,6 @@
+theme: jekyll-theme-cayman
+title: ICALEPCS2025 Conference Data Scraper
+description: Web scraper for extracting papers and abstracts from ICALEPCS2025 conference
+show_downloads: true
+github:
+  repository_url: https://github.com/iuming/icalepcs2025_scraper
